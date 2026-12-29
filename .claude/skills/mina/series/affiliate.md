@@ -13,6 +13,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP04 | `ep04-black-ruffle/` | `affiliate-goc-04` (fb-233) 15,1 s | váy đen 3 tầng bèo, tay voan | cửa căn hộ, nhảy tại chỗ | chốt 15,96 s, cả 2 clip đạt lượt đầu |
 | EP05 | `ep05-red-varsity/` | `affiliate-goc-05` (fb-207) 11,6 s | romper ren đen lót kín + áo bóng chày satin đỏ | hiên nhà cột vàng, lan can trắng | chốt 14,4 s; d2 gen lại 1 lần; tập đầu áp chân dài |
 | EP06 | `ep06-sky-blue/` | `affiliate-goc-06` (fb-249) 10 s | váy skater trễ vai xanh da trời (reel đen) | phòng khách căn hộ, nhảy tay | chốt 9,9 s, 1 clip, đạt lượt đầu |
+| EP07 | `ep07-cream-ruffle/` | `affiliate-goc-07` (fb-255) 8,3 s | set peplum bèo kem tay loe + short phồng | shop quần áo, nhảy tay | chốt 8,3 s, 1 clip, đạt lượt đầu |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -48,6 +49,9 @@ nhiều khung trùng / đỉnh đều mỗi ~0,6 s → **không gửi video mẫ
 ## Bài học EP06 — reel nhảy tay quay nửa người
 Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần thấy chân dài: khung đầu GPT toàn thân, rồi **thu + dời mẫu nét cho trùng người trong khung đầu**
 (ffmpeg scale + crop + pad nền đen; ghép thử lên khung đầu để kiểm) → Muse giữ toàn thân, bám đúng nhịp. Dựng: đo độ trễ so với reel (~0,06 s) rồi cắt bù đầu clip cho khớp nhạc.
+
+- EP07: nền reel rối/có bảng tên, logo → xóa vùng nền khỏi mẫu nét; người mẫu tiến sát máy → thu dần mẫu nét để cỡ người không đổi (`scripts/khop_net_ep07.py`).
+- Nhạc reel ngắn hoặc ngắt giữa chừng → đo khoảng lặng, nối lùi đúng số nhịp chẵn (8 nhịp), crossfade 0,02 s.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
