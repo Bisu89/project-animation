@@ -58,13 +58,19 @@ def _wait_audio(task_id, timeout_s=600):
     sys.exit(f"task {task_id} chưa xong sau {timeout_s} giây")
 
 
-def tts(voice, text, out, model="eleven_multilingual_v2", stability=0.5, similarity=0.75, style=0.0, speed=1.0):
+def tts(voice, text, out, model="eleven_multilingual_v2", stability=0.5, similarity=0.75, style=0.0, speed=1.0, language_code="en",
+        provider="elevenlabs", pitch=0, vol=1.0):
     body = {
         "text": text,
         "model_id": model,
-        "language_code": "en",
+        "language_code": language_code,
         "voice_settings": {"stability": stability, "similarity_boost": similarity, "style": style, "speed": speed},
     }
+    if provider == "minimax":
+        # giọng MiniMax trên vibi (vd giọng VBee nhân bản): cùng endpoint, thêm provider; model web dùng là speech-2.8-hd;
+        # cài đặt chỉ có speed (0.5-2), pitch (-12..12), vol (lấy theo web app vibi, 2026-11-26)
+        body.update(provider="minimax", model_id=model if model.startswith("speech-") else "speech-2.8-hd",
+                    voice_settings={"speed": speed, "pitch": pitch, "vol": vol})
     req = urllib.request.Request(API.format(voice=voice), data=json.dumps(body).encode("utf-8"), method="POST",
                                  headers={"xi-api-key": api_key(), "Content-Type": "application/json",
                                           "Accept": "audio/mpeg",
@@ -93,9 +99,13 @@ def main():
     ap.add_argument("--similarity", type=float, default=0.75)
     ap.add_argument("--style", type=float, default=0.0)
     ap.add_argument("--speed", type=float, default=1.0)
+    ap.add_argument("--language", default="en", help="Language code, e.g. en or ko")
+    ap.add_argument("--provider", default="elevenlabs", help="elevenlabs (mặc định) hoặc minimax")
+    ap.add_argument("--pitch", type=int, default=0, help="chỉ cho minimax, -12..12")
+    ap.add_argument("--vol", type=float, default=1.0, help="chỉ cho minimax")
     a = ap.parse_args()
     text = a.text if a.text else open(a.text_file, encoding="utf-8").read().strip()
-    tts(a.voice, text, a.out, a.model, a.stability, a.similarity, a.style, a.speed)
+    tts(a.voice, text, a.out, a.model, a.stability, a.similarity, a.style, a.speed, a.language, a.provider, a.pitch, a.vol)
     print("đã lưu", a.out)
 
 

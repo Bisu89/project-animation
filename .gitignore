@@ -5,7 +5,6 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Node / Remotion (in case the skill folder is used as a test project)
 node_modules/
 out/
 _frames/
@@ -40,35 +39,11 @@ renders/
 checkvideo/
 
 # AI pictures kept next to the scripts, archived old versions and scratch dumps (large / local)
-content/zs-ep*/scene[0-9][0-9].png
-content/zs-ep*/old_v1/
-content/zs-ep*/image/
-content/zs-ep*/_*.txt
-
-# placeholder/AI pictures for the survival episodes (large, generated locally)
-demo-project/public/zs-ep*/images/
-demo-project/public/zs-ep*/.voice_cache/
 
 # ready-to-upload videos with their title/description files
 publish/
 
-# ancient-battles series: AI pictures, keyed sprites, voice cache (generated locally, large)
-demo-project/public/anc-*/images/
-demo-project/public/anc-*/action/
-demo-project/public/anc-*/.voice_cache/
-content/anc-*/images/
-content/anc-*/action/
-
-content/zs-ep*/action/
-demo-project/public/zs-ep*/action/
-
 # generated media kept next to the sources (pictures, sprites, layers, voice caches): large, made locally, not source
-demo-project/public/*/images/
-demo-project/public/*/action/
-demo-project/public/*/sprites/
-demo-project/public/*/layers/
-demo-project/public/*/.voice_cache/
-demo-project/public/anc-sfx/
 content/*/images/
 content/*/image/
 content/*/action/
@@ -84,3 +59,16 @@ content/*/*/video/
 content/*/*/*/anh/
 content/*/*/*/video/
 content/*/*/_v*/
+
+# nhac goc tai tu Suno (nang, tai lai duoc)
+*.opus
+
+# file nen de chuyen/gui (tao lai duoc, rat nang) - khong commit
+*.zip
+
+# thu vien tam cua cong cu doc tai lieu
+.tmp-document-libs/
+# Anh Mina: chi giu tren may
+content/mina-*/anh-web/
+content/mina-chung/cu/
+content/mina-*/models/*.png

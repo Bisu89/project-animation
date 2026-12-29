@@ -1,0 +1,5 @@
+﻿stt,doan,luu_tai,khung_dau,khung_cuoi,anh_tham_chieu,video_mau,prompt,am_thanh,dung_giay,che_do,cat_tu,cat_den,chuyen_canh
+1,d1,video/d1.mp4,d1-khung-dau.png,,mina-taichi-mau-v4-truoc.png;mina-taichi-mau-v4.png,mau-d1-00-107.mp4,,,,,0.3,9.9,
+2,d2,video/d2.mp4,@cuoi:1,,mina-taichi-mau-v4-truoc.png;mina-taichi-mau-v4.png,mau-d2-110-210.mp4,,,,,0,9.9,mo
+3,d3,video/d3.mp4,@cuoi:2,,mina-taichi-mau-v4-truoc.png;mina-taichi-mau-v4.png,mau-d3-210-313.mp4,,,,,0,9.9,mo
+4,d4,video/d4.mp4,@cuoi:3,,mina-taichi-mau-v4-truoc.png;mina-taichi-mau-v4.png,mau-d4-318-364.mp4,,,,,0,7.8,mo
