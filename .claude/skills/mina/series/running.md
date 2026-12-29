@@ -6,7 +6,7 @@ Mina chạy bộ, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [..
 |---|---|---|---|---|---|
 | EP01 Night Track Run | `ep01-night-track/` | `running-goc-01` (fb-126) 14,8 s selfie liền cảnh | sân vận động ban đêm | áo thun chạy + short navy | **chốt** 2026-12-28, 19,6 s, nhạc gốc; mặt 0,69/0,62 |
 | EP02 Lakeside Run | `ep02-lakeside-run/` | `running-goc-02` (fb-235) 12,2 s quay chậm, liền cảnh | công viên ven hồ, liễu | áo lửng trắng phối đen + quần ôm trắng (`mina-running-white-*`, chân đã kéo dài) | **chốt** 2026-12-29, 9,4 s, nhạc gốc: 1 clip đạt ngay lượt 1, chạy mềm; mặt 0,46; mẫu nét `scripts/net_ep02.py` nguyên tốc độ, không lặp |
-| EP03 Mountain Run Day | `ep03-mountain-run-day/` | `running-goc-03` (fb-234) 5 cảnh riêng | đường đèo buổi sáng, có người chạy/đạp xe mờ xa | áo lửng đen dài tay cổ cao + legging đen viền phản quang (`mina-running-black-*`) | bản thử 14,75 s chờ chốt 2026-12-29; 3/3 clip đạt lượt đầu, mặt 0,69 / nghiêng / 0,57 |
+| EP03 Mountain Run Day | `ep03-mountain-run-day/` | `running-goc-03` (fb-234) 5 cảnh riêng | đường đèo buổi sáng, có người chạy/đạp xe mờ xa | áo lửng đen dài tay cổ cao + legging đen viền phản quang (`mina-running-black-*`) | **CHỐT 2026-12-29**, 14,75 s; 3/3 clip đạt lượt đầu, mặt 0,69 / nghiêng / 0,57 |
 | ~~Run Like You Fly~~ | — | fb-223 làm lại | đường ven sông hoàng hôn | áo trắng tay lỡ + biker hồng (`mina-running-pink-*`) | **BỎ** 2026-12-29: dáng không có điểm nhấn, cảnh vắng người, ghép đoạn tệ |
 | ~~6 Running Drills~~ | — | fb-223, 6 bài bổ trợ quay ngang | công viên ven sông bình minh | áo trắng + biker hồng (`mina-running-blush-*`) | **BỎ** 2026-12-29, động tác cứng |
 
@@ -21,6 +21,11 @@ Series này Mina phải có **đôi chân dài, thon, săn**, nhìn ra ngay ở 
   `python scripts/chan_dai.py <vào> <ra> <y gấu quần> <y cổ chân> 1.27` (y tính 0..1; chỉ giãn đùi + bắp chân, mặt/thân/giày giữ nguyên) → dùng ảnh đó cho GPT khung đầu và Muse.
 - **Đo:** đáy quần → gót ≥ ~54 % chiều cao (không đo từ cạp quần: cạp cao thì lúc nào cũng "đạt"). Soi lại tỉ lệ ở khung đầu và clip.
 - Ảnh mẫu cũ (`mina-running-blue-*`, `mina-running-blush-*`) làm trước luật này → muốn dùng lại đồ thì gen lại bản chân dài.
+
+## Tủ đồ chủ dự án đã chọn lưu (2026-12-29) — `content/mina-running/models/anh/`, đủ trước/sau, chân đã kéo dài, dùng ngay
+- **`mina-running-zip-*`** (bộ A): áo lửng trắng dài tay khóa kéo + legging đen viền trắng. Dùng ở EP04. Nền sau lưng phải tối hơn áo.
+- **`mina-running-yellow-*`** (bộ C): áo thun lửng vàng chanh + quần biker đen. Để dành tập chạy nhẹ; tránh nước rút/nâng gối cao vì quần dễ co lên.
+- Prompt đồ: `scripts/tao_do_ep04.py`. **Bài học:** cả bộ một màu (cobalt) bị chê "đồ nhìn không ổn lắm" → phối hai màu, có đường may và nếp vải; gửi 3 phương án đồ mặt trước cho chọn rồi mới vẽ khung đầu.
 
 ## CÔNG THỨC ĐANG TỐT NHẤT (EP02 Lakeside, chủ dự án khen "ổn đấy", 1 clip đạt ngay lượt 1)
 1. **Chọn reel:** chạy thật, quay chậm, liền một mạch không cắt, máy tele đi ngang theo người.

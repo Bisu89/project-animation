@@ -197,6 +197,10 @@ Lưới 2 khung/giây so với đoạn mẫu + dò nhát cắt `scene>0.15` + cr
   Ghi trong báo cáo clip nào đã cắt đầu bao nhiêu.
 - Đổi hẳn thành người khác → `--lam-lai --sua "she must be recognisable as the woman in the close-up face reference…"`.
 - Lỗi giữa chừng → giữ đoạn đầu sạch, gen clip mới `@cuoi` từ giây đó (Style EP02: d1 0–4,0 + d3).
+- **Soi ĐẦU clip xem có đoạn đứng im không — BẮT BUỘC mọi clip, mọi series** (chủ dự án chê 2026-12-29, Dance EP04:
+  "đoạn đầu bị đứng xem cắt đi"; hay bị ở clip bắt đầu từ ảnh GPT): Muse thường giữ nguyên tư thế của ảnh khung đầu
+  ~0,5–1,2 s rồi mới vào động tác. Soi 8–12 fps 3 s đầu; khung gần như y hệt nhau → `cat_tu` = lúc bắt đầu động thật.
+  Bài theo nhạc (nhảy, gym, nhảy dây): **cắt nhạc cùng một mốc** (`-ss`) để nhịp không lệch.
 - Muse hay đứng yên 2–3 s cuối clip cuối → cắt, giữ ~1,5 s thế kết; cắt ~0,25 s đầu nếu có nhát cắt. Không độn hành động thừa.
 - Clip đạt thì `cat_den=9.9` (clip `@cuoi` bắt đầu `0.04`).
 
@@ -210,6 +214,7 @@ Chữ: `C\:/Windows/Fonts/seguibl.ttf`, trắng viền đen 55 %, căn giữa; 2
 Kiểm khung có chữ: không tràn mép, không đè đầu/mũ. Nhạc reel người khác → nhắc rủi ro Content ID.
 
 ## 8. Chốt và dọn
+- **Kiểm reel gốc trước tiên:** `ls content/video-mau/fb/NN_*` phải trống. Còn sót → so trùng (`cmp`) với `goc/` rồi xóa luôn, không hỏi lại; bỏ dòng `NN` ở `links.txt`, ghi `DA-DUNG.md` (chủ dự án nhắc 2026-12-29 vì EP05 Affiliate, EP03 Running bị `cp` thay vì `mv`).
 `video/ep0N-thu.mp4` → thư mục đăng của series (`<series>-ep0N-<tên>.mp4`), xóa `video/` + `anh/` của tập và ảnh scratchpad.
 Giữ: CSV, `muse-chat.json`, `scripts/`, `models/`, `goc/`, `nhac/`, `STATUS.md`. Cập nhật STATUS + bảng tập trong file series.
 
