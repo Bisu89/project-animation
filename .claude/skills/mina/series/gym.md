@@ -56,9 +56,10 @@ Mina tập lại **trọn bài, đúng thứ tự** reel gym/tập tại nhà, c
 **GPT vẽ máy chạy "steep incline" thành cầu trượt** → ghi "gentle realistic incline, deck slightly raised (8–10°), never a steep ramp".
 **Đọc reel kỹ đoạn đầu ở 10 fps** khi có nhòe chuyển cảnh: lưới 2 fps bỏ sót động tác ngắn (EP16 đứng xoạc trên thành máy, chủ dự án phải chỉ ra).
 
-- Chat Gym hiện tại (từ EP20): `https://muse.ai/thread/e14fe45a-1b99-4080-9a5c-efbfc086bc6d` (profile-5/9340); EP17–19 ở 2e6ad858.
+- Chat Gym hiện tại (từ EP21): `https://muse.ai/thread/7943024a-6ced-4fa8-9189-3e06efc6d986` (profile-5/9340); EP20 e14fe45a, EP17–19 2e6ad858.
 - Reel đi bộ/máy chạy ngắn: giữ ~1 lần ngoái/tạo dáng với camera; nhiều lần quay lại = lặp, chủ dự án chê (EP18), và mặt chính diện hay trôi tròn.
 - Hook Gym: chủ dự án muốn **tạo dáng rõ 3–3,5 s rồi vào bài** (EP19), không chỉ vén tóc cười.
 - Sửa clip đầu mà muốn giữ clip nối sau: gen lại d1 với `khung_cuoi` = khung đầu d2 (+ khung đó làm ref chỗ cho ảnh GPT) — tiết kiệm 1 lượt gen (EP19).
 - **LUẬT CẢ SERIES (chủ dự án 2026-12-29): quay sau lưng thì Mina KHÔNG quay đầu lại nhìn camera** — cứ để quay lưng, mặt hướng về trước (máy/gương), không cần thấy mặt → tránh luôn lỗi mặt. Áp dụng cả ảnh khung lẫn prompt Muse (ghi "she never turns her head back toward the camera"). Luật này thắng câu "khung đầu phải thấy rõ mặt / không chụp sau lưng" trong SKILL.md chung: với Gym, khung quay lưng là được. Hook tạo dáng nhìn camera thì đặt máy góc trước/3/4 trước. Muse tự thêm ngoái lại → cắt.
 - Bench press nằm: ghi rõ người nằm giữa ghế, thanh đòn trên giữa ngực (không trên mặt/cổ), góc ngang thuần (EP20 ảnh lỗi lần 1).
+- **Máy tập lạ: cắt 1 khung máy (ít người) từ reel làm ảnh ref cho GPT** ("SAME machine as the reference") — EP21 GPT tự vẽ máy squat thường thay cho máy hip abduction, chủ dự án chê "2 máy khác hẳn". Góc máy bám reel (trừ góc cận soi mông thì lùi ra toàn thân).

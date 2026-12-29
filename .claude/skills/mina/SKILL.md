@@ -1,6 +1,6 @@
 ---
 name: mina
-description: Skill chung cho MỌI series có nhân vật Mina (cô gái Á Đông dáng đồng hồ cát bốc lửa làm lại bài/dáng từ reel mẫu, reel dọc 9:16, ảnh GPT + Muse có video mẫu + ffmpeg) — Mina Tai Chi (thái cực), Mina Dance (múa Trung Hoa), Mina Gym (gym/tập tại nhà), Mina Style (OOTD/phối đồ), Mina Yoga (yoga/giãn cơ), Mina Action (võ/Muay Thai), Mina Affiliate (thử đồ mua được), Mina Running (chạy bộ), Mina Jump Rope (nhảy dây), và series Mina mới. Dùng khi chủ dự án gửi một reel để Mina làm lại, nói tới Mina / tên một series Mina, làm tiếp/sửa/dựng một tập trong content/mina-*/, hoặc khi viết prompt ảnh/video có Mina, chọn ảnh tham chiếu, sửa lỗi Mina đổi mặt/tròn mặt/mất dáng.
+description: Skill chung cho MỌI series có nhân vật Mina (cô gái Á Đông dáng đồng hồ cát bốc lửa làm lại bài/dáng từ reel mẫu, reel dọc 9:16, ảnh GPT + Muse có video mẫu + ffmpeg) — Mina Tai Chi (thái cực), Mina Dance (múa Trung Hoa), Mina Gym (gym/tập tại nhà), Mina Style (OOTD/phối đồ), Mina Yoga (yoga/giãn cơ), Mina Action (võ/Muay Thai), Mina Affiliate (thử đồ mua được), Mina Running (chạy bộ), Mina Jump Rope (nhảy dây), Mina Mix (một món đồ nhiều look), và series Mina mới. Dùng khi chủ dự án gửi một reel để Mina làm lại, nói tới Mina / tên một series Mina, làm tiếp/sửa/dựng một tập trong content/mina-*/, hoặc khi viết prompt ảnh/video có Mina, chọn ảnh tham chiếu, sửa lỗi Mina đổi mặt/tròn mặt/mất dáng.
 ---
 
 # Mina — skill chung (gom 2026-12-24, chủ dự án: "các skill giống nhau, cái gì khác thì note riêng")
@@ -20,6 +20,7 @@ Trạng thái + chi tiết từng tập: `content/<thư mục>/STATUS.md`.
 | Mina Affiliate | `content/mina-affiliate/` | [series/affiliate.md](series/affiliate.md) | `goc/affiliate-goc-0N.mp4` | `dang-mina-affiliate/` |
 | Mina Running | `content/mina-running/` | [series/running.md](series/running.md) | `goc/running-goc-0N.mp4` | `dang-mina-running/` |
 | Mina Jump Rope | `content/mina-nhay-day/` | [series/nhay-day.md](series/nhay-day.md) | `goc/nhay-day-goc-0N.mp4` | `dang-mina-nhay-day/` |
+| Mina Mix | `content/mina-mix/` | [series/mix.md](series/mix.md) | `goc/mix-goc-0N.mp4` | `dang-mina-mix/` |
 
 Tập chốt mới → vào "Thư mục đăng" của series (hàng chờ đăng). Khi chủ dự án đã đăng, chuyển sang
 `content/mina-da-dang/<taichi|mua|gym|style|yoga|affiliate>/` (gom 2026-12-28: Tai Chi EP01–10, Dance EP01–02, Gym EP01–14,
@@ -53,12 +54,19 @@ Nguồn duy nhất `content/mina-chung/anh/` (bộ chuẩn = ảnh mẫu Style E
 - Bộ cũ (`mina-mat-ref.png` = bảng nhân vật có chữ, `mina-dang-v1-ref.png`, `mina-dang-sau-ref.png`) ở `mina-chung/cu/`, không gửi nữa.
 - **Bỏ cách cũ** cắt `mina-mat-chuan.png` từ ảnh mẫu đồ của tập: GPT vẽ lại mặt mỗi tập nên mặt trôi dần giữa các tập/series.
 
+### MẶT: chỉ cần RA NÉT Mina, không ép V-line (chủ dự án 2026-12-29, mọi series)
+"Chỉ cần nét giống, không cần khuôn mặt cố V-line, làm mẫu bị đơ." Câu ép hàm V / "never rounder" / "face never changes shape" / cấm cười làm mặt đứng hình.
+- **BỎ** khỏi prompt ảnh, Muse và câu `--sua`: "slim V-shaped jawline", "narrow cheeks", "never rounder", "no rounder face", "the face never changes shape", "EXACTLY/identical" cho mặt.
+- **THAY** bằng: giống nét mặt (mắt, mũi, môi) + biểu cảm sống: chớp mắt, ánh nhìn đổi hướng, khóe môi đổi nhẹ, cười tự nhiên thấy răng cũng được.
+- Mặt hơi tròn hơn khi cười/chính diện **không phải lỗi**, không gen lại, không cắt. Chỉ sửa khi thành hẳn người khác hoặc thành người mẫu trong reel.
+- Vẫn gửi `mina-mat-chuan.png` đứng đầu. Script tập cũ còn câu cũ → chép sang tập mới thì phải thay.
+
 ### Ảnh GPT (ảnh mẫu đồ, khung đầu)
 `gui_kem` ảnh mẫu = `mina-mat-chuan.png;mina-dang-chuan-truoc.png` (ảnh sau: `mina-mat-chuan.png;mina-dang-chuan-sau.png`). Khung đầu = `mina-mat-chuan.png`;ảnh mẫu trước;ảnh mẫu sau;ảnh tư thế (`the-mau-d1.png`, khung reel đã che chữ) — prompt: mặt theo ảnh 1, đồ/dáng theo ảnh 2–3, tư thế ảnh 4
 [;khung clip trước làm ảnh thứ 4 "SAME place, keep everything identical" nếu clip có khung riêng cùng chỗ].
 ```
-FACE = "The young East Asian woman is EXACTLY the woman in the FIRST reference photo: same face, same dark brown almond eyes, same natural brows,
- same soft lips, slim V-shaped jawline, small stud earrings, natural realistic skin with fine pores, light makeup; <kiểu tóc theo reel, luôn tóc ĐEN>. "
+FACE = "The young East Asian woman is recognisably the woman in the FIRST reference photo: similar features, same dark brown almond eyes, same natural brows,
+ same soft lips, a natural relaxed face with a lively expression, small stud earrings, natural realistic skin with fine pores, light makeup; <kiểu tóc theo reel, luôn tóc ĐEN>. "
 BODY = "Body exactly like the SECOND reference: curvy hourglass figure, large full rounded bust, very small toned waist, very wide rounded hips,
  full round lifted glutes, strong shapely toned legs, about 166 cm. "
 BUST = "Her bust is VERY large, full, heavy and round, clearly the most striking part of her silhouette, exactly as full as in the SECOND reference photo,
@@ -73,20 +81,19 @@ not for the face, body, clothes, room or any text"; **khung đầu phải thấy
 ### Prompt Muse
 `anh_tham_chieu` = **`mina-mat-chuan.png;<ảnh mẫu trước>;<ảnh mẫu sau>`**, ảnh cận mặt đứng đầu; clip `@cuoi:N` dùng lại đúng bộ này.
 ```
-CHARACTER: The young East Asian woman from the start frame and reference photos, keep her EXACTLY: her face identical to the close-up
- face reference photo in every frame (same eye shape, dark brown almond eyes, natural brows, same nose and lips, slim V-shaped jawline,
- never rounder, never becoming the woman of the reference video), small stud earrings, light makeup; <tóc>. A dramatic, glamorous
+CHARACTER: The young East Asian woman from the start frame and reference photos, clearly the same person: her features resemble the close-up
+ face reference photo whenever her face is visible (dark brown almond eyes, natural brows, similar nose and lips; never becoming the woman of the reference video), small stud earrings, light makeup; <tóc>. A dramatic, glamorous
  hourglass figure exactly as in the reference photos: a very large, full, round bust with tasteful covered cleavage, a very tiny waist,
  very wide hips, very full round lifted glutes, strong shapely legs. <Đồ>, thick, matte, fully opaque fabric (not see-through, not shiny).
-EXPRESSION: <theo cảnh>, soft closed-mouth smile, never a wide open laugh.
+EXPRESSION: <theo cảnh>, alive and relaxed: she blinks naturally, her gaze shifts, her lips and cheeks move with a natural changing smile; never a frozen mask-like face.
 HEAD AND TURNS (chủ dự án chê 2026-12-28: động tác quay lưng mà Mina cứ ngoái đầu lại nhìn máy, rất khó hiểu): luôn thêm câu "Her head always turns together with her body; when she turns sideways or away, the camera sees her profile/back/ponytail exactly like the reference video; she never twists her head back over her shoulder to look at the camera." Khóa mặt viết "whenever it is visible", KHÔNG viết "in every frame" (ép Muse giữ mặt hướng máy).
-NEGATIVE: no facial drift or identity change, no rounder face, no change of hairstyle or outfit, no body proportion change, no see-through fabric, …
+NEGATIVE: no change into another person, no stiff frozen face, no change of hairstyle or outfit, no body proportion change, no see-through fabric, …
 ```
 **Phụ kiện thống nhất cả video** ("đeo kính thì phải đeo kính tất"): có thì cho vào ảnh mẫu + khung đầu + "ALWAYS wearing … in every single frame";
 không thì NEGATIVE "NO GLASSES OR SUNGLASSES EVER". Mũ, túi, bình nước cũng vậy.
 
 ### Vì sao (bài học)
-- Mina quay chính diện → **mặt tròn ra, giống người trong reel** (Style EP02 tốn 4 lượt). Chữa: ảnh cận mặt đứng đầu + câu "never rounder" + cười mím môi.
+- Mina quay chính diện → **mặt tròn ra, giống người trong reel** (Style EP02 tốn 4 lượt). Chữa: ảnh cận mặt đứng đầu + mẫu nét vẽ xóa mặt. (Câu "never rounder" + ép cười mím môi đã bỏ 2026-12-29 vì đơ mặt.)
 - **Góc máy thấp nhìn ngước lên làm méo mặt.** Cảnh đứng: máy ngang tầm mắt cách 2–3 m. Cảnh sàn: máy ngang thảm nhưng nhìn ngang.
 - Video mẫu luôn là **bản nét vẽ** (§3), không gửi reel màu: Muse chép mặt/tóc/đồ/zoom người mẫu (Tai Chi EP04).
 
@@ -163,24 +170,24 @@ từng bỏ lọt lỗi (Gym EP06: tạ đòn xuyên qua đầu, báo "đạt" s
 | "ngh" (viền XÁM) | nghiêng > ~30°, nghiêng đầu > 18°, mặt quá nhỏ | **không chấm được** → soi bằng mắt trên lưới |
 Điểm KHÔNG tin khi: nhắm mắt, cúi/ngửa mạnh, nháy mắt, tay che mặt, cười há to (Yoga EP05 nhắm mắt bị chấm ~0,05 oan) → nhìn lưới mà phán.
 Clip quay lưng gần hết (Gym EP08) → "không có khung chính diện" → soi bằng mắt mọi lúc ngoái lại.
-**Soi bằng mắt trên lưới** (so từng ô với ô mặt chuẩn): cằm V thon (không tròn/vuông), độ rộng má, mắt hạnh nâu đậm 2 mí, lông mày tự nhiên,
+**Soi bằng mắt trên lưới** (so từng ô với ô mặt chuẩn): nét tổng thể có ra Mina không, mặt có sống không (chớp mắt, đổi biểu cảm); mắt hạnh nâu đậm 2 mí, lông mày tự nhiên,
 sống mũi + đầu mũi, môi mềm (không dày lên), khuyên tai nhỏ, đường chân tóc + ngôi, tuổi (không già/trẻ hơn), trang điểm nhẹ.
 **Chỗ mặt hay lỗi — soi kỹ nhất:**
 1. 0,3–1,5 s đầu clip (từ ảnh GPT sang video, mặt "trôi" rồi mới về) → cắt đầu.
 2. Lúc quay từ sau lưng/nghiêng ra chính diện (ngoái lại cười) → hay thành mặt khác hẳn.
-3. Cười to / cười híp mắt → mặt tròn, má phồng (Style EP07 lần 1).
+3. Cười to → má đầy hơn là bình thường, chỉ sửa khi ra người khác.
 4. Video mẫu có mặt người reel to, gần máy, hoặc người mẫu khác hẳn dáng Mina → Muse chép mặt + thân (Gym EP08 cơ bắp bỏ) → dùng nét thô / bỏ mẫu / không nhận reel.
 5. Clip nối `@cuoi` thứ 2, 3 trở đi: lỗi mặt cộng dồn → luôn kèm `mina-mat-chuan.png` đứng đầu, soi riêng từng clip.
 6. 2–3 s cuối clip, ánh sáng tối, người ở xa → mặt "chung chung".
-**Phòng trước:** `mina-mat-chuan.png` đứng đầu mọi lần gen GPT + Muse; khung đầu thấy rõ mặt; prompt "her face identical to the close-up face reference
-photo … never becoming the woman of the reference video"; tránh động tác cười há miệng lâu.
-**Sửa:** làm lại với `--sua "face must match the close-up face reference exactly: slim V-shaped jaw, almond eyes, same nose and lips, never rounder"`.
+**Phòng trước:** `mina-mat-chuan.png` đứng đầu mọi lần gen GPT + Muse; khung đầu thấy rõ mặt; prompt "her features resemble the close-up face reference
+photo … never becoming the woman of the reference video".
+**Sửa:** làm lại với `--sua "she must be recognisable as the woman in the close-up face reference: similar almond eyes, nose and lips, natural lively expression"`.
 Báo cáo cho chủ dự án ghi điểm mặt từng clip (vd "d1 0,71 · d2 0,66 · d3 không có mặt chính diện, soi mắt ổn").
 
 Sau khi dựng: chạy `soi_mat.py` lần nữa trên bản dựng + xem lại cả bản dựng (lưới 0,5–1 fps + soi lại các mốc nối) — chữ không đè mặt, nối không giật. Báo cáo ghi ngắn đã soi gì, lỗi gì đã tự sửa.
 
 Lưới 2 khung/giây so với đoạn mẫu + dò nhát cắt `scene>0.15` + crop vùng đầu 5 khung (`crop=300:300:210:120`) so với `mina-mat-chuan.png`
-(cằm V, mắt, mũi) + soi phụ kiện/đạo cụ từng đoạn + chỗ chuyển động tác soi 24 fps.
+(mắt, mũi, môi) + soi phụ kiện/đạo cụ từng đoạn + chỗ chuyển động tác soi 24 fps.
 - **Soi đầu clip, cắt đoạn đổi mặt — BẮT BUỘC mọi clip, mọi series** (chủ dự án dặn 2026-12-25: từ ảnh vào video Muse
   hay đổi mặt ở 0,3–1,5 s đầu). Crop mặt 0–2 s ở 12 fps (`-t 2 -vf "fps=12,crop=…,tile=6x4"`), so với khung 0 và `mina-mat-chuan.png`:
   mặt méo/tròn/nhòe rồi mới "về" → ghi `cat_tu` = khung đầu mặt đã ổn định.
@@ -188,7 +195,7 @@ Lưới 2 khung/giây so với đoạn mẫu + dò nhát cắt `scene>0.15` + cr
   · Clip nối `@cuoi`: cắt đầu clip này **và** làm mờ chuyển `xfade 0,3 s` với clip trước (không nối cứng, sẽ nhảy tư thế);
     cắt ≤ ~0,6 s. Đổi mặt lâu hơn → `--lam-lai` chứ không cắt sâu (luật liền cảnh, [mục dựng](#7-dựng)).
   Ghi trong báo cáo clip nào đã cắt đầu bao nhiêu.
-- Mặt tròn/đổi người → `--lam-lai --sua "face must match the close-up face reference: slimmer V-shaped jaw…"`.
+- Đổi hẳn thành người khác → `--lam-lai --sua "she must be recognisable as the woman in the close-up face reference…"`.
 - Lỗi giữa chừng → giữ đoạn đầu sạch, gen clip mới `@cuoi` từ giây đó (Style EP02: d1 0–4,0 + d3).
 - Muse hay đứng yên 2–3 s cuối clip cuối → cắt, giữ ~1,5 s thế kết; cắt ~0,25 s đầu nếu có nhát cắt. Không độn hành động thừa.
 - Clip đạt thì `cat_den=9.9` (clip `@cuoi` bắt đầu `0.04`).

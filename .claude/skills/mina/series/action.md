@@ -7,7 +7,10 @@ Trạng thái: `content/mina-action/STATUS.md`.
 | Tập | Thư mục | Reel | Bối cảnh | Đồ | Kết quả |
 |---|---|---|---|---|---|
 | EP01 Hip Mobility | `ep01-first-round/` | `action-goc-01` (fb-176) 23,9 s, hook đá cao + 4 bài giãn hông | phòng tập võ ban ngày, gương + giá găng, bao cát treo | croptop ống hồng không dây + short Muay Thai đen (`mina-action-pinkmt-*`) | **chốt** 2026-12-28, 39,6 s, 4/4 clip đạt lượt đầu |
+| EP02 Bag Work | `ep02-bag-work/` | `action-goc-03` (fb-195) 15,1 s | phòng tập EP01 | như EP01 | **chốt** 2026-12-29, 13,8 s montage 7 đoạn |
 | EP03 Bottle Kick (hài) | `ep03-bottle-kick/` | `action-goc-04` (fb-198) 13,7 s, đá tháp 3 chai trúng tủ gỗ | vườn chuối, tủ gỗ cao | như EP01 | **chốt** 2026-12-29, 11 s, 1 clip gen lại 1 lần |
+| EP04 Kick Harder in 3 Moves | `ep04-harder-kicks/` | `action-goc-05` (fb-199) 19,9 s, hook đá bao + 3 bài | phòng MMA tối, lưới sắt, thảm xanh | croptop ống TRẮNG (`mina-action-whitemt-*`) | **chốt** 2026-12-29, 24,4 s |
+| EP05 Wait for the Last Kick | `ep05-last-kick/` | `action-goc-06` (fb-224) 11,5 s phô kỹ thuật đá, máy thấp | phòng tối, 3 đèn đĩa tròn, bao đứng đen | croptop ống đen + quần LỤA ĐEN ống suông rộng gấu hở (`mina-action-blacksilk-*`) | **chốt** 2026-12-29, 16,6 s, 3/3 clip đạt lượt đầu |
 | (để dành EP02) | — | `action-goc-02` (fb-160) 14,0 s Muay Thai đối đích với HLV → chuyển sang đánh bao cát | | | reel đã nhận |
 
 ## Đặc thù series
@@ -44,3 +47,15 @@ Chat riêng của series (series mới = chat mới), cấu hình `content/mina-
 - Mẫu nét vẽ còn chữ/vạt vải trên quần → Muse chép sang quần Mina; xóa chi tiết đồ khỏi bản nét, hoặc ghi "the drawing shows different shorts; ignore them".
 - Mẫu ghép 2 đoạn reel → clip nhảy dáng đúng chỗ ghép; chèn REPLAY chậm 0,5× vào đó để che (`scripts/dung_ep03.py`). Replay lặp khung thật, không dùng minterpolate blend (bóng mờ chồng chân).
 - Hài: beat tắt đúng lúc va để nghe tiếng "cộp" + tiếng hét, vào lại sau replay.
+
+## Bài học EP04
+- Mẫu nét ngắn (~2,4 s) + prompt "exactly like the reference video" → Muse tự lặp mẫu, nhảy hình, bỏ khung đầu. Ghi "shows just ONE sample rep; never loop it", hoặc bỏ mẫu nếu đòn dễ tả bằng lời.
+- Lật ngang mẫu để mọi đòn hướng về bao trong khung đầu.
+- `lam_nhac_goc.py phonk 9.931 N` mới ra 145 BPM; đoạn ngắn hơn làm BPM gấp đôi. Cắt cảnh theo phách 60/145 s.
+
+## Bài học EP05
+- "Quần lụa ống rộng" = ống suông xòe, gấu hở; KHÔNG bo cổ chân. Ghi rõ "wide straight palazzo legs, open hems, no cuffs".
+- Quần ống rộng khi đá: ghi "always two separate trouser legs, never a skirt" và "hem slides no further than mid-calf"; vải đục. Đồ đen trên nền tối: thêm viền sáng (rim light).
+- Đổi đồ trên khung đã duyệt: gửi khung cũ làm ảnh cuối, "change ONLY her trousers" → giữ nguyên dáng, mặt, phòng.
+- Nhảy xoay đá làm được: ghi "ONE jump, ONE spin, ONE kick, both feet off the ground" + mẫu nét một mạch.
+- Beat tắt lúc giữ dáng / bay người rồi dội lại đúng cú đá (`scripts/dung_ep05.py`).

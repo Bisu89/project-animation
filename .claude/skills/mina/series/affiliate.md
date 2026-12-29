@@ -9,6 +9,8 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 |---|---|---|---|---|---|
 | EP01 | `ep01-ivory-satin/` | `affiliate-goc-01` (fb-172) 22,7 s | váy maxi satin trắng ngà cúp ngực lưng trần (reel có cape lụa — BỎ) | đường nhựa đời thường, nắng chiều | chốt 16,58 s; gen lại cả 2 clip vì lỗi "đi tại chỗ" |
 | EP02 | `ep02-red-tweed/` | `affiliate-goc-02` (fb-200) 14,0 s | set tweed đỏ: váy ngắn cổ vuông + áo khoác viền ngọc trai, găng đen, túi trắng | phòng thay đồ tủ kính, đèn ấm | chốt 14,3 s, cả 2 clip đạt lượt đầu |
+| EP03 | `ep03-*/` | `affiliate-goc-03` (fb-159) | 2 váy ngắn: lụa olive viền ren · satin kem cổ V | trong nhà | chốt 15,5 s, mở bằng kéo khóa |
+| EP04 | `ep04-black-ruffle/` | `affiliate-goc-04` (fb-233) 15,1 s | váy đen 3 tầng bèo, tay voan | cửa căn hộ, nhảy tại chỗ | chốt 15,96 s, cả 2 clip đạt lượt đầu |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -23,6 +25,18 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 Affiliate dùng **câu BUST đầy đủ của [../SKILL.md](../SKILL.md)** (VERY large, full, round bust · very wide hips · full round
 lifted glutes), **KHÔNG** dùng luật "vòng 1 tự nhiên" của Style — luật đó chỉ cho Mina Style. Vẫn giữ giới hạn cứng:
 đồ kín, vải dày không xuyên thấu, khung toàn thân hoặc nửa người, không cận soi vòng 1/vòng 3.
+
+## MINA CHÂN DÀI — mọi tập từ EP05 (chủ dự án 2026-12-29: "học running, áp mẫu chân dài cho toàn series")
+Áp nguyên mục "MINA CHÂN DÀI" trong [running.md](running.md): câu tả chân (~172 cm, bỏ "about 166 cm"), prompt Muse + NEGATIVE,
+**bước kéo chân bắt buộc** trên ảnh mẫu đồ đứng thẳng bằng `content/mina-running/scripts/chan_dai.py <vào> <ra> <y gấu quần> <y cổ chân> 1.27`,
+đo đáy quần → gót ≥ ~54 % chiều cao. Ảnh mẫu EP01–04 làm trước luật này → dùng lại đồ thì gen lại bản chân dài.
+- Áp chân dài thì CHỈ đổi câu tả chân, giữ nguyên phần vóc dáng của series: EP05 lấy cả câu dáng của Running + jumpsuit phom công sở có đai → "vòng 1 phẳng lỳ, đồ không ổn". Chọn đồ có cúp/đường may tạo phom, chiết eo; vải dày, lót kín.
+- Váy dài/váy xòe che đùi: kéo từ gấu váy xuống cổ chân, đừng kéo qua tà váy (méo bèo, hoa văn).
+- Máy ngang hông/ngực, lùi xa đủ thấy trọn giày; không quay từ trên xuống.
+
+## Bài học EP04
+- Khung đầu: KHÔNG gửi khung màu của reel làm ảnh tư thế — GPT chép luôn váy và dáng người mẫu. Tả tư thế bằng lời.
+- Cắt đoạn Muse lặp theo số nhịp nhạc chẵn; chỗ cắt nắn hình bằng optical flow 5 khung (`scripts/dung_ep04.py`), không bóng ma như xfade.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
@@ -44,7 +58,7 @@ Nếu một reel hợp cả hai kênh thì ưu tiên gán cho kênh nào ít t�
   đang tự mua tự dùng.
 
 ## Muse
-**Profile-5 / 9340**, side chat series `https://muse.ai/thread/c9315e29-b8a8-4b8b-ab34-12d067daf627` (tạo 2026-12-28 ở EP01;
+**Profile-5 / 9340**, side chat series `https://muse.ai/thread/14008832-31dc-458c-91da-831a9a041838` (tạo 2026-12-29 ở EP04, chat cũ đã chết;
 `muse_auto` tự tạo khi `url` để trống). Cấu hình `content/mina-affiliate/muse/muse-chat.json` — chép sang mỗi tập.
 `video_spec` phải có, thiếu là ra clip sai khung.
 Dùng chung profile với Gym/Style → **chờ series kia chạy xong mới chạy** (một profile một lượt `muse_auto`).
