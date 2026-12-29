@@ -16,7 +16,7 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP10 | `ep10-rice-terraces/` | 8,0 s liền cảnh, võ nhanh có đá chân thẳng đứng, 1 clip nét vẽ | ruộng bậc thang sương sớm, nhà gỗ | v9 trắng (mới, bộ mặt chuẩn); 1 lượt gen đạt, mặt 0,47; Muse tự chèn 1 nhát cắt gần ở cú đá (1,42 s) → để nguyên; d1 0–9,3 ×1,18 → 7,84 s |
 | EP11 | `ep11-lantern-bamboo/` | 13,2 s liền cảnh, thái cực nhanh đêm (fb 143), chữ "TaiChi" góc trái trên | sân trúc đêm đèn lồng | v10 xanh nhạt (kiểu đồ reel, dáng chuẩn EP06/v7) — 2 clip (reel 0–6,6 / 6,6–13,2), mỗi clip 1 lượt đạt; d2 thêm luật HEAD AND TURNS (chủ dự án chê ngoái đầu khi quay lưng); d1 0–9,9 + d2 0,04–9,2, ×1,43 → 13,2 s; **chốt 2026-12-28** |
 | EP12 | `ep12-rain-pavilion/` | 23,4 s liền cảnh, múa quạt áo trắng sân khấu đen (fb 28) | đình gỗ giữa hồ sen, mưa ngoài mái | v11 trắng bay + quạt, giày trắng, ôm dáng (chủ dự án sửa); 3 clip mỗi clip 1 lượt; d1 0–8,5, d2 0,04–7,7 (Muse lia máy + nhảy hình 7,75), d3 0,04–9,0; ×1,06; lỗi nhỏ: thoáng 2 quạt ~0,5 s ở 19,2 s → chủ dự án "khá tốt", giữ; **chốt 2026-12-29** |
-| EP13 | `ep13-river-town/` | 29,4 s liền cảnh, thái cực nhanh đêm đồ đen, máy cầm tay (fb 48), chữ TaiChi + bảng hiệu 太古汇 → tô trắng 31% trên ở mẫu nét vẽ | bến sông cổ trấn đêm đèn lồng | v12 = kiểu v11 lụa hồng nhạt (chủ dự án chọn); 3 clip 0–9,8 / 9,8–19,6 / 19,6–29,4; đang chạy |
+| EP13 | `ep13-river-town/` | 29,4 s liền cảnh, thái cực nhanh đêm đồ đen, máy cầm tay (fb 48), chữ TaiChi + bảng hiệu 太古汇 → tô trắng 31% trên ở mẫu nét vẽ | bến sông cổ trấn đêm đèn lồng | v12 = kiểu v11 lụa hồng nhạt (chủ dự án chọn); 3 clip 0–9,8 / 9,8–19,6 / 19,6–29,4, mỗi clip 1 lượt; d1 0–9,9, d2 0,04–9,9, d3 0,08–8,2 (nhảy hình 8,25); ×0,93; động tác mượt nhưng **mặt trôi dần qua @cuoi** (clip 3 thành cô khác) → chủ dự án "chốt tạm" 2026-12-29 |
 
 Bối cảnh chưa dùng (gợi ý 2026-12-29): Trương Gia Giới cột đá + biển mây; Vạn Lý Trường Thành thu lá đỏ; thuyền tre sông Ly Giang núi đá vôi;
 rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
@@ -35,11 +35,14 @@ rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải
 5. **Prompt**: CHARACTER (luật mặt mới "resemble … whenever visible") · PROP · SCENE · LIGHT · CAMERA cố định · SHOTS 4 nhịp đúng thứ tự mẫu ·
    PHYSICS · EXPRESSION sống · **HEAD AND TURNS** · RULES · NEGATIVE với HOP = đúng số cú nhảy/đá của reel (không cấm hết như hồi EP02).
    Copy script tập gần nhất (`tao_gen_ep12.py`/`ep13`), **sửa tên file CSV đầu ra** (EP13 từng ghi đè `gen-anh-ep12.csv`).
-6. **Chạy**: clip 1 → xem (sheet so reel/clip cùng nhịp + cắt cảnh + soi_mat) → điền `CUT` → clip kế `@cuoi`. Mỗi clip tối đa 1 lần gen lại.
+6. **Chạy**: clip 1 → xem (sheet so reel/clip cùng nhịp + cắt cảnh + soi mặt rõ so clip 1) → điền `CUT` (cắt ở khung mặt rõ) → **ảnh nối sửa mặt** → clip kế. Mỗi clip tối đa 1 lần gen lại.
    EP10–EP13: mọi clip đạt lượt đầu. Điểm soi_mat 0,1–0,3 ở thái cực là bình thường (nhòe, nghiêng) — chỉ xem khung rõ mặt.
 7. **Cắt**: bỏ khúc giữ dáng cuối clip (thường từ ~8,5 s); Muse đôi khi tự lia máy/nhảy hình cuối clip → cắt trước điểm nhảy (EP12 d2 7,7).
 8. **Dựng**: `ghep-v1.csv` (`chuyen_canh=mo`) → ghep.py → `setpts=PTS/(dài hình ÷ dài nhạc)` + nhạc gốc fade 0,8 s + loudnorm → `video/epNN-thu.mp4`.
 9. **Chốt**: chuyển vào `dang/`, ghi dòng bảng, rồi **liệt kê và HỎI** trước khi xóa `video/` + `anh/`.
+**Mặt trôi qua chuỗi @cuoi (EP13, chủ dự án: "động tác mượt nhưng mặt thay đổi liên tục")**: từ tập sau, khung đầu clip 2+ KHÔNG dùng `@cuoi` thô mà
+dùng ảnh GPT sửa mặt: gửi `mina-mat-chuan.png;<tap>-clipN-cuoi.png`, prompt "Recreate the SECOND photo EXACTLY … change ONLY her face to the FIRST"
+(mẫu: `ep13-river-town/gen-anh-noi.csv`; script dùng dict `KD`), + khối FACE LOCK. Luật đầy đủ: SKILL.md §2 "KHÓA MẶT qua chuỗi clip".
 Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đá (EP10), thoáng 2 quạt 0,5 s (EP12), nhòe mặt khi xoay.
 
 ## Khác các series khác

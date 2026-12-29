@@ -12,7 +12,7 @@ Trạng thái + chi tiết từng tập: `content/<thư mục>/STATUS.md`.
 | Series | Thư mục | Ghi chú riêng | File gốc reel | Thư mục đăng |
 |---|---|---|---|---|
 | Mina Tai Chi | `content/mina-taichi/` | [series/taichi.md](series/taichi.md) | `goc/taichi-goc-0N.mp4` | `dang/` |
-| Mina Dance | `content/mina-mua/` | [series/mua.md](series/mua.md) | `goc/mua-goc-0N.mp4` | (trong `video/`) |
+| Mina Dance | `content/mina-mua/` | [series/mua.md](series/mua.md) | `goc/mua-goc-0N.mp4` | `dang-mina-mua/` |
 | Mina Gym | `content/mina-gym/` | [series/gym.md](series/gym.md) | `goc/gym-goc-0N.mp4` | `dang-mina-gym/` |
 | Mina Style | `content/mina-style/` | [series/style.md](series/style.md) | `goc/style-goc-0N.mp4` | `dang-mina-style/` |
 | Mina Yoga | `content/mina-yoga/` | [series/yoga.md](series/yoga.md) | `goc/yoga-goc-0N.mp4` | `dang-mina-yoga/` |
@@ -60,6 +60,21 @@ Nguồn duy nhất `content/mina-chung/anh/` (bộ chuẩn = ảnh mẫu Style E
 - **THAY** bằng: giống nét mặt (mắt, mũi, môi) + biểu cảm sống: chớp mắt, ánh nhìn đổi hướng, khóe môi đổi nhẹ, cười tự nhiên thấy răng cũng được.
 - Mặt hơi tròn hơn khi cười/chính diện **không phải lỗi**, không gen lại, không cắt. Chỉ sửa khi thành hẳn người khác hoặc thành người mẫu trong reel.
 - Vẫn gửi `mina-mat-chuan.png` đứng đầu. Script tập cũ còn câu cũ → chép sang tập mới thì phải thay.
+
+### KHÓA MẶT qua chuỗi clip (chủ dự án 2026-12-29, Tai Chi EP13: "động tác mượt nhưng mặt thay đổi liên tục")
+Khóa **danh tính** (vẫn là Mina), không khóa **hình dạng** (luật trên vẫn giữ: không V-line, mặt hơi đầy khi cười không phải lỗi).
+Nguyên nhân trôi: clip `@cuoi` lấy khung cuối clip trước làm khung đầu → lệch mặt nhỏ ở mỗi clip **cộng dồn**, clip 3 thành cô khác.
+1. **Ảnh nối sửa mặt** cho mọi clip thứ 2 trở đi của chuỗi liền cảnh (thay `@cuoi` thô): sau khi xem clip N, gen GPT
+   `gui_kem = mina-mat-chuan.png;<tap>-clipN-cuoi.png`, prompt: "Recreate the SECOND reference photo EXACTLY: same framing, camera, pose and limb positions,
+   outfit, place, light, fabric motion. Change ONLY her face: clearly the woman of the FIRST reference photo (same eyes, brows, nose, lips), natural expression,
+   keeping the head angle of the SECOND photo. Sharp, no motion blur on the face." → `dN+1-khung-dau.png`. Chỉ tốn 1 ảnh GPT, không tốn lượt Muse.
+   Seam ảnh nối ↔ clip trước gần như trùng → mờ chuyển `mo` 0,25 s là liền. Mẫu: `content/mina-taichi/ep13-river-town/gen-anh-noi.csv`.
+2. **Chọn điểm cắt clip N ở khung mặt rõ** (không nhòe, không quay lưng hẳn) để ảnh nối có mặt thấy được; tránh cắt giữa cú xoay nhanh.
+3. **Khối FACE LOCK** trong prompt Muse (sau CHARACTER): "She is the same woman from the first to the last frame; through every fast turn and strike her
+   features stay those of the close-up face reference (same eyes, brows, nose, lips), never becoming a different girl or the woman of the reference video."
+   Không thêm chữ về hàm/má/độ tròn.
+4. **Soi**: so khung rõ mặt của clip mới với clip 1 và ảnh chuẩn (không chỉ điểm soi_mat). Clip N+1 đã thành người khác → đó là lượt gen lại duy nhất, chạy từ ảnh nối sửa mặt.
+5. Chuỗi phải chạy **lần lượt** (xem clip N → ảnh nối → clip N+1); không xếp hàng nhiều clip `@cuoi` một lúc.
 
 ### Ảnh GPT (ảnh mẫu đồ, khung đầu)
 `gui_kem` ảnh mẫu = `mina-mat-chuan.png;mina-dang-chuan-truoc.png` (ảnh sau: `mina-mat-chuan.png;mina-dang-chuan-sau.png`). Khung đầu = `mina-mat-chuan.png`;ảnh mẫu trước;ảnh mẫu sau;ảnh tư thế (`the-mau-d1.png`, khung reel đã che chữ) — prompt: mặt theo ảnh 1, đồ/dáng theo ảnh 2–3, tư thế ảnh 4
@@ -118,7 +133,7 @@ dễ kéo về hướng này). Quyến rũ = dáng, đường cong, thần thái
 ## 4. Chia clip + prompt
 - Clip Muse 10 s; chia đoạn **9–10,7 s**, cắt ở chỗ tư thế rõ (không giữa cú xoay/bật), gộp các động tác cùng dụng cụ/cùng chỗ;
   chủ dự án muốn **ít clip** ("có cần chia nhiều cảnh thế không").
-- Reel **liền một cảnh** → clip 1 khung GPT, clip sau `khung_dau=@cuoi:N`. Reel **cắt cảnh giữa bài** → mỗi clip một khung GPT riêng.
+- Reel **liền một cảnh** → clip 1 khung GPT, clip sau = **ảnh nối sửa mặt** từ khung cuối clip trước (xem §2 KHÓA MẶT qua chuỗi clip; `@cuoi:N` thô chỉ cho chuỗi 2 clip ngắn khi mặt clip trước còn chuẩn). Reel **cắt cảnh giữa bài** → mỗi clip một khung GPT riêng.
 - Muse hay chép nhát cắt/crossfade của reel — thường để nguyên (giống nhịp reel); lật hướng người 1 khung → cắt bỏ thành nhát cắt.
 - Cấu trúc prompt (`muse-video/prompt.md`): CHARACTER · SCENE "Exactly as the start frame…" · LIGHT · CAMERA (cố định, toàn thân,
   không zoom/cận) · PROP nếu có (một vật liền, giữ màu/độ dài, "never bends, splits, duplicates or disappears") ·

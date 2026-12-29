@@ -8,6 +8,7 @@ Việc dở: `content/mina-mua/STATUS.md`.
 | EP01 Đôn Hoàng | `ep01-donhoang/` | `mua-goc-01` 24,7 s, 3 đoạn | hang Đôn Hoàng, bích họa, đôn gỗ | thủy tụ trắng ngà + đai đỏ | chốt 2026-12-22 |
 | EP02 Lụa xanh | `ep02-lua-xanh/` | `mua-goc-02` (bỏ 7 s đầu) 45,7 s, 5 đoạn | sân chùa đỏ, hành lang đèn lồng, không khán giả | áo kem ôm + quần đen + dải lụa xanh | chốt 2026-12-22 |
 | EP03 Áo đỏ | (đã xóa) | (đã xóa) | — | đồ đỏ `mina-do-mau-truoc/sau.png` (còn) | **bỏ 2026-12-28** |
+| EP04 Phố đêm | `ep04-pho-dem/` | `mua-goc-04` 29 s, 3 đoạn | phố đêm ven sông, 3 nền | polo lửng vàng + chân váy đen `mina-pho-mau-truoc/sau.png` | chốt 2026-12-29 |
 
 Bối cảnh để dành: cầu đá hồ sen, rừng phong đỏ, tuyết Tử Cấm Thành, hồ đóng băng, sân thượng mái ngói phố cổ, đình mưa, sảnh đèn lồng đỏ.
 Ảnh mẫu: `mina-mua-mau-truoc/sau.png` (thủy tụ), `mina-lua-mau-truoc/sau.png` (kem + quần đen), `mina-mua-the-thuytu.png` (thế múa).
