@@ -1,0 +1,88 @@
+# Mina Affiliate — ghi chú riêng (`content/mina-affiliate/`)
+
+Mina thử/mặc lại **đồ phổ thông mua được** từ reel mẫu, hướng tới gắn link affiliate sau này.
+Mở series 2026-12-28. Phần chung: [../SKILL.md](../SKILL.md); gần nhất là [style.md](style.md) — **sản xuất y hệt Style**
+(2 clip Muse 10 s, máy cầm tay ngang tầm mắt, mẫu nét vẽ thô cho d1, d2 không gửi mẫu).
+Trạng thái: `content/mina-affiliate/STATUS.md`.
+
+| Tập | Thư mục | Reel | Đồ | Bối cảnh | Kết quả |
+|---|---|---|---|---|---|
+| EP01 | `ep01-ivory-satin/` | `affiliate-goc-01` (fb-172) 22,7 s | váy maxi satin trắng ngà cúp ngực lưng trần (reel có cape lụa — BỎ) | đường nhựa đời thường, nắng chiều | chốt 16,58 s; gen lại cả 2 clip vì lỗi "đi tại chỗ" |
+| EP02 | `ep02-red-tweed/` | `affiliate-goc-02` (fb-200) 14,0 s | set tweed đỏ: váy ngắn cổ vuông + áo khoác viền ngọc trai, găng đen, túi trắng | phòng thay đồ tủ kính, đèn ấm | chốt 14,3 s, cả 2 clip đạt lượt đầu |
+
+## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
+"Tạm thời chưa chú trọng, tập trung xây follower đã."
+- **KHÔNG chữ bán hàng, KHÔNG CTA, KHÔNG giọng đọc, KHÔNG giá** trên video — dựng sạch như Style từ EP08
+  (không `drawtext`); kế hoạch gửi duyệt cũng không đề xuất chữ.
+- Vẫn **ghi nhật ký sản phẩm từng tập** vào `content/mina-affiliate/SAN-PHAM.md` (tập, món đồ, mô tả, link shop nếu
+  chủ dự án có) để sau này bật affiliate thì gắn link ngay, không phải xem lại video đoán món đồ.
+- Giai đoạn 2 (khi chủ dự án nói bật bán): thêm hook 2 s + tên món + một dòng CTA cuối (kiểu chữ như Gym, 70 px y=48),
+  link để ở caption bài đăng. Chưa làm cho tới khi có yêu cầu rõ ràng.
+
+## Vòng 1 + vòng 3 phải "đủ wow" (chủ dự án 2026-12-28, EP01)
+Affiliate dùng **câu BUST đầy đủ của [../SKILL.md](../SKILL.md)** (VERY large, full, round bust · very wide hips · full round
+lifted glutes), **KHÔNG** dùng luật "vòng 1 tự nhiên" của Style — luật đó chỉ cho Mina Style. Vẫn giữ giới hạn cứng:
+đồ kín, vải dày không xuyên thấu, khung toàn thân hoặc nửa người, không cận soi vòng 1/vòng 3.
+
+## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
+| | Mina Style | Mina Affiliate |
+|---|---|---|
+| Mục tiêu | phối đồ đẹp, cảm hứng | **món đồ mua được**, người xem muốn "mua y hệt" |
+| Đồ | có thể "cháy hơn" reel (corset, xẻ đùi, cổ V sâu) | đồ **mua được, gần đúng reel** (kiểu dáng không tự nâng cấp); nhưng **vóc dáng thì để wow** — xem mục trên |
+| Bối cảnh | ngoại cảnh đẹp (núi, biển, ruộng sen, phố Pháp) | **đời thường**: phố nhà, quán cà phê, hành lang chung cư, cửa hàng, trong nhà |
+| Khung hình | toàn thân tạo dáng | toàn thân + **ít nhất một đoạn thấy rõ chi tiết đồ** (dáng áo, cạp quần, chất vải) ở khung nửa người — vẫn KHÔNG cận soi vòng 1/vòng 3 |
+| Chữ | không (từ EP08) | không (giai đoạn 1) |
+
+Nếu một reel hợp cả hai kênh thì ưu tiên gán cho kênh nào ít tập chờ hơn và nói rõ trong plan, **không làm một reel cho cả hai series**.
+
+## Sản phẩm thật và tính trung thực
+- Chỉ dựng cảnh Mina **mặc/di chuyển** — không tạo cảnh "đánh giá", "dùng 1 tháng thấy", không nói hộ chất lượng
+  món đồ mà không ai kiểm chứng được.
+- **Không chép logo/nhãn hiệu thật** vào ảnh GPT hay prompt Muse (Muse bóp méo chữ, lại thành giả mạo thương hiệu):
+  đồ tả bằng kiểu dáng/màu/chất vải, không tả tên hãng. Cần khoe nhãn thì gắn **ảnh thật của shop**, không để Muse vẽ.
+- Nhân vật là AI: khi chủ dự án bật bán hàng thì caption/mô tả kênh nên nói rõ, không để người xem tưởng là người thật
+  đang tự mua tự dùng.
+
+## Muse
+**Profile-5 / 9340**, side chat series `https://muse.ai/thread/c9315e29-b8a8-4b8b-ab34-12d067daf627` (tạo 2026-12-28 ở EP01;
+`muse_auto` tự tạo khi `url` để trống). Cấu hình `content/mina-affiliate/muse/muse-chat.json` — chép sang mỗi tập.
+`video_spec` phải có, thiếu là ra clip sai khung.
+Dùng chung profile với Gym/Style → **chờ series kia chạy xong mới chạy** (một profile một lượt `muse_auto`).
+
+## Bài học EP01 — máy phải ĐỨNG YÊN
+Viết CAMERA kiểu "máy lùi theo cô, GIỮ NGUYÊN khoảng cách và khuôn hình" → Muse giữ nguyên cỡ người trong khung →
+Mina **bước tại chỗ như trên máy chạy**, tay đơ, váy dài che chân nên nhìn như trôi/đi lùi (chủ dự án: "quá thiếu tự nhiên").
+Luôn viết: máy **đứng yên một chỗ như trên chân máy**, "she really travels through the frame: **BIGGER** when she walks closer,
+**SMALLER** when she walks away"; PHYSICS "REALLY COVERS GROUND … never walks on the spot/never drifts backwards", gót chạm đất rõ,
+tay vung theo chân đối diện, vai–hông xoay ngược chiều; NEGATIVE "no walking on the spot, no treadmill, no sliding, no drifting backwards,
+no camera movement, no stiff arms". Thêm 1 động tác thật **trong lúc đang đi** (vuốt tóc mai, lướt tà váy) — không phải động tác đứng lấp.
+
+## Bài học EP01 — cắt đoạn lặp
+Đoạn nào **cỡ người không đổi quá ~2 s** là lặp, cắt bỏ. Nối chỗ cắt bằng **xfade 0,12 s** (0,3 s cho bóng ma hai vị trí
+chồng nhau; cắt cứng thì lộ nhảy).
+
+## Bài học EP02 — reel "thay đồ"
+- Chủ dự án: **bỏ đoạn cởi, thay bằng đoạn MẶC VÀO** từ bộ đồ trong đã mặc sẵn (áo ba lỗ + quần đùi nude kín).
+  Giữ được nhịp "đang chuẩn bị" mà không vướng giới hạn kín đáo và không bị bộ lọc Muse chặn. Prompt ghi rõ
+  "she never takes anything off, nothing is ever removed" + NEGATIVE "no undressing, nothing taken off, no bare underwear shot".
+- Đổi trang phục giữa hai clip → **khung GPT riêng cho clip 2**, đừng bắt Muse mặc áo khoác/đi găng giữa clip.
+- Nối hai cảnh khác trang phục: **chớp trắng 0,14 s** (`fade=…:color=white` hai đầu rồi concat). Crossfade sẽ chồng
+  hai hình khác đồ thành bóng ma.
+- Reel kiểu này quay nửa người/cận mặt, đoạn dùng được chỉ 4–5 s và có chữ + logo → **không gửi video mẫu**, tả bằng lời.
+
+## Dựng
+Như Style: `d1 0–9,9 + d2 0,04–hết`, tăng tốc ≤ ×1,09, `fps=24,scale=1080:1920:flags=lanczos`, không `drawtext`.
+Nhạc gốc reel; reel có lời nói → bài trong `content/mina-gym/nhac/THU-VIEN-NHAC.md` (hoặc `mina-style/nhac/viet-sao-ve-toi.mp3`).
+Chốt → `content/mina-affiliate/dang-mina-affiliate/mina-affiliate-ep0N-<tên>.mp4`; đã đăng → `content/mina-da-dang/affiliate/`.
+
+## Bài học EP03 — sửa mở đầu thì CẮT, đừng gen lại
+
+Chủ dự án muốn hành động chính (kéo khóa váy) là **hình ảnh đầu tiên** của video, không có đoạn dẫn
+vào (đi tới, xoay lưng). Tôi định gen lại clip với khung đầu mới; chủ dự án nhắc:
+*"ah bạn cắt bớt đoạn đầu đi là được mà đâu cần gen lại"*.
+
+Luật: khi mở đầu chưa đúng mà **hình ảnh cần đã có sẵn ở giữa clip**, cắt bỏ phần đầu bằng ffmpeg
+(`-ss`) chứ đừng tốn lượt gen. Chỉ gen lại khi clip thiếu hẳn hành động đó, hoặc mặt/dáng sai.
+
+Cách làm: dựng contact sheet 4–5 fps của clip, tìm khung đầu tiên đã ở đúng tư thế, cắt từ ~0,1 s
+trước khung đó, thêm `afade=t=in:st=0:d=0.3` cho nhạc khỏi vào cụt.

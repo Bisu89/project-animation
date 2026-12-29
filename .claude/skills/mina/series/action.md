@@ -1,0 +1,46 @@
+# Mina Action — ghi chú riêng (`content/mina-action/`)
+
+Mina đánh võ (Muay Thai, boxing, kickboxing) làm lại đòn/bài từ reel mẫu, chữ tên đòn.
+Phần chung: [../SKILL.md](../SKILL.md); gần nhất là [gym.md](gym.md) (bối cảnh thật, chữ, thư viện nhạc).
+Trạng thái: `content/mina-action/STATUS.md`.
+
+| Tập | Thư mục | Reel | Bối cảnh | Đồ | Kết quả |
+|---|---|---|---|---|---|
+| EP01 Hip Mobility | `ep01-first-round/` | `action-goc-01` (fb-176) 23,9 s, hook đá cao + 4 bài giãn hông | phòng tập võ ban ngày, gương + giá găng, bao cát treo | croptop ống hồng không dây + short Muay Thai đen (`mina-action-pinkmt-*`) | **chốt** 2026-12-28, 39,6 s, 4/4 clip đạt lượt đầu |
+| EP03 Bottle Kick (hài) | `ep03-bottle-kick/` | `action-goc-04` (fb-198) 13,7 s, đá tháp 3 chai trúng tủ gỗ | vườn chuối, tủ gỗ cao | như EP01 | **chốt** 2026-12-29, 11 s, 1 clip gen lại 1 lần |
+| (để dành EP02) | — | `action-goc-02` (fb-160) 14,0 s Muay Thai đối đích với HLV → chuyển sang đánh bao cát | | | reel đã nhận |
+
+## Đặc thù series
+- **KHÔNG để nhân vật thứ hai chạm vào Mina** (luật mở series 2026-12-28, chủ dự án chốt "hướng A"): reel võ hầu hết
+  là đối đích với HLV (bắt chân, clinch, ôm) — Muse làm tay chân dính/xuyên vào nhau, đổi mặt Mina theo người kia,
+  và động tác ôm sát dễ bị bộ lọc chặn. Chuyển mọi đòn sang **bao cát treo / bao đứng / đích tự do**, giữ đúng thứ tự
+  đòn và nhịp của reel. Muốn có HLV thì mức tối đa là cầm đích hai tay, đứng cách một bước, không chạm người (chưa thử).
+- **Đạo cụ bao cát**: PROP ghi một bao liền, "one single hanging leather heavy bag on one chain, never splits, duplicates,
+  changes size or disappears"; bao **phải nảy/đung đưa sau mỗi đòn**, không đứng yên khi bị đánh.
+- **PHYSICS đòn võ**: chân trụ xoay trên mũi bàn chân khi đá vòng, hông theo đòn, tay kia luôn giữ cằm, về thế thủ sau mỗi đòn,
+  ~0,8–1,2 s/đòn, không chậm kiểu quay chậm, không trượt chân trên sàn.
+- **Đồ**: kiểu đồ trong reel (áo ôm + short Muay Thai / legging), chân trần hoặc giày boxing theo reel; băng tay/găng thì
+  phải có **ở mọi khung** (ảnh mẫu + khung đầu + "ALWAYS wearing …"), không thì NEGATIVE cấm hẳn.
+- **Camera** cố định ngang ngực, cách ~3 m, toàn thân + cả bao trong khung; không zoom, không cận.
+- Chữ: hook 2 s + tên đòn (TEEP · KNEE · HIGH KICK), kiểu chữ như Gym (70 px y=48).
+- Nhạc: nhạc gốc reel; thay thì lấy bài ⭐ 130–145 BPM trong `content/mina-gym/nhac/THU-VIEN-NHAC.md`.
+- Video mẫu: nét **mịn**; reel có HLV → phải **tô trắng/làm mờ người HLV** trong bản nét vẽ, nếu che không nổi thì bỏ mẫu cho clip đó
+  và tả đòn bằng lời.
+
+## Muse
+**profile-8 / 9343** (profile-7 bị xóa 2026-12-28 vì lỗi mạng). Chat EP01: `https://muse.ai/thread/4f170201-f7cf-4900-8237-d3c1a17d1771`.
+Chat riêng của series (series mới = chat mới), cấu hình `content/mina-action/muse/muse-chat.json` — chép sang mỗi tập.
+`video_spec` phải có, nếu thiếu sẽ ra clip sai khung.
+
+## Bài học EP01
+- Reel võ **một mình** (giãn hông/bổ trợ, đánh bao) chạy rất êm trên Muse: 4/4 clip đạt lượt đầu, không đổi mặt, không phải cắt đầu clip.
+- **Croptop ống không dây** vẫn giữ nguyên vị trí ở tư thế sàn nếu prompt ghi "stays firmly in place over her chest and ribs and NEVER slips down or rolls" + NEGATIVE "no top slipping down, no underwear look".
+- Reel có chữ "Exercise N" đặt **ngay trên đầu người tập, vị trí đổi theo từng bài** → đo riêng từng đoạn rồi `drawbox` trắng, đừng dùng một dải chung.
+- Đoạn mẫu ngắn (4–5 s) thì `-stream_loop 1` cho đủ ~10 s, hợp với bài lặp rep.
+- **Nhạc reel dính bản quyền thật** (EP01, fb-176) → thay bằng beat tự tổng hợp `scripts/lam_nhac_goc.py` (phonk 145 BPM được chọn; đặt số giây mỗi đoạn = mốc chuyển clip).
+
+## Bài học EP03 (hài, 1 clip)
+- Ghi rõ "chỉ đá MỘT lần, trước đó chân ở thấp, cách xa đạo cụ": không ghi thì Muse đá thử xuyên qua chai rồi đá lại.
+- Mẫu nét vẽ còn chữ/vạt vải trên quần → Muse chép sang quần Mina; xóa chi tiết đồ khỏi bản nét, hoặc ghi "the drawing shows different shorts; ignore them".
+- Mẫu ghép 2 đoạn reel → clip nhảy dáng đúng chỗ ghép; chèn REPLAY chậm 0,5× vào đó để che (`scripts/dung_ep03.py`). Replay lặp khung thật, không dùng minterpolate blend (bóng mờ chồng chân).
+- Hài: beat tắt đúng lúc va để nghe tiếng "cộp" + tiếng hét, vào lại sau replay.

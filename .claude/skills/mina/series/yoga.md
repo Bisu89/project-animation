@@ -1,0 +1,35 @@
+# Mina Yoga — ghi chú riêng (`content/mina-yoga/`)
+
+Mina tập lại tư thế/bài yoga từ reel mẫu, chữ tên tư thế/cấp độ. Phần chung: [../SKILL.md](../SKILL.md);
+gần nhất là [gym.md](gym.md) (bối cảnh nhà thật, chữ, thư viện nhạc). Trạng thái: `content/mina-yoga/STATUS.md`.
+
+## Cách series chạy (mở 2026-12-24)
+Chủ dự án gửi reel yoga (thường `content/video-mau/fb/NN_<id>.mp4`) → chép vào `goc/yoga-goc-0N.mp4`,
+tách nhạc vào `nhac/nhac-goc-0N.m4a` **và** vào thư viện chung `content/mina-gym/nhac/thu-vien/fb-NN.m4a` (+1 dòng bảng).
+1. Lưới 2 khung/giây + dò nhát cắt → viết plan (bảng giây/tư thế/clip, đồ, bối cảnh, nhạc, chữ) → **chờ duyệt**.
+2. Gen ảnh mẫu đồ (chính diện + 3/4 sau, `models/gen-anh.csv`) + khung đầu d1 (`ep0N-<tên>/gen-anh.csv`) → gửi duyệt.
+3. Muse: d1 có mẫu nét vẽ; clip sau `@cuoi:N`, không gửi mẫu (tả bằng lời) nếu là cảnh liền.
+4. Dựng ffmpeg một lệnh → `video/ep0N-thu.mp4` → chủ dự án "chốt" → `dang-mina-yoga/mina-yoga-ep0N-<tên>.mp4`, dọn `video/` + `anh/`.
+
+## Đặc thù yoga
+- **Tư thế sàn (nằm, plank, chống tay) dễ hỏng trên Muse**: tay/chân nhập vào nhau, thừa chi, cổ tay gập ngược,
+  người trượt trên thảm. PHYSICS luôn ghi: "supporting hand flat under the shoulder, fingers spread, wrist straight;
+  bottom foot edge stays planted on the mat; exactly two arms and two legs, limbs never merge or cross through each other;
+  slow controlled transitions ~1–2 s". Kiểm từng khung chỗ chuyển tư thế (soi 24 fps).
+- Máy **thấp, đặt trên sàn ngang hông, toàn thân, cố định** (như reel) — người nằm ngang khung dọc nên nằm nửa dưới,
+  nửa trên là tường/phòng (chỗ đặt chữ/ô tư thế mục tiêu).
+- Đồ kiểu reel (bra thể thao + legging cạp cao), "thick, matte, fully opaque, not see-through, not shiny"; kín, không cận
+  soi vòng 1/vòng 3 — tư thế nằm nghiêng/mở hông dễ kéo về hướng này, khung luôn toàn thân.
+- **Tư thế lộn ngược (chống cẳng tay/tay, trồng chuối)** (EP04): bụng hở + vòng 1/vòng 3 lớn → Muse làm **bụng phồng/méo, áo bra lộn ngược trông như đồ lót** ở đoạn chân chụm thẳng đứng; sửa prompt không ăn. Cách: áo che kín bụng (ba lỗ bó sơ vin) ngay từ ảnh mẫu, hoặc cắt bỏ đoạn chụm chân thẳng (chủ dự án chốt bản cắt). Khung GPT hay quay sang chính diện → ghi "seen from her SIDE… (NOT from the front)".
+- Reel hay có **ảnh "tư thế mục tiêu"** dán trên (tượng thần, tranh) → **không chép ảnh đó** (tranh người khác, hình tôn giáo);
+  thay bằng ô ảnh tĩnh của chính Mina ở tư thế cuối (lấy khung từ clip của mình).
+- **Làm mẫu nét vẽ cho Muse** (EP01): soi khung đầu (reel hay có 1–3 khung ảnh bìa = tư thế cuối → `-ss` bỏ qua),
+  tìm viền đen letterbox và ô ảnh dán; tô trắng (`drawbox ... color=white:t=fill`) mọi thứ ngoài dải người tập + thảm
+  (cả vân sàn dưới thảm). Dùng nét **mịn** (`gblur=2, edgedetect 0.03/0.10, dilation×2`), không dùng nét thô — tư thế sàn
+  bị dính tay chân. Khung đầu GPT đặt người đúng dải dọc như mẫu. Đoạn mẫu đúng 10,0 s, kiểm `scene>0.15` không có nhát cắt.
+- Reel yoga thường ngắn (~10 s) → theo luật `mina-gym`: kéo lên ~20 s bằng 2 clip 10 s; clip 2 = "trả thưởng" (đạt tư thế mục tiêu
+  đầy đủ / giữ thở), không lặp động tác. Nhạc gốc quá ngắn → bài chậm trong thư viện (`mina-gym/nhac/THU-VIEN-NHAC.md`, BPM ~65–90).
+
+## Nhân vật
+Theo SKILL.md §2 (dáng `mina-dang-v1-ref.png`; bản cũ `mina-dang-ref.png` / `mina-dang-sau-ref.png` chép từ Mina Gym).
+Ảnh mẫu đồ từng tập: `models/anh/mina-yoga-<màu>-truoc/sau.png`.
