@@ -232,6 +232,7 @@ Kiểm khung có chữ: không tràn mép, không đè đầu/mũ. Nhạc reel n
 - **Kiểm reel gốc trước tiên:** `ls content/video-mau/fb/NN_*` phải trống. Còn sót → so trùng (`cmp`) với `goc/` rồi xóa luôn, không hỏi lại; bỏ dòng `NN` ở `links.txt`, ghi `DA-DUNG.md` (chủ dự án nhắc 2026-12-29 vì EP05 Affiliate, EP03 Running bị `cp` thay vì `mv`).
 `video/ep0N-thu.mp4` → thư mục đăng của series (`<series>-ep0N-<tên>.mp4`), xóa `video/` + `anh/` của tập và ảnh scratchpad.
 Giữ: CSV, `muse-chat.json`, `scripts/`, `models/`, `goc/`, `nhac/`, `STATUS.md`. Cập nhật STATUS + bảng tập trong file series.
+- **Thư mục đăng theo ngày** (chủ dự án 2026-12-29, mọi series): chép thêm BẢN SAO bản chốt sang `content/dang_<ngày><tháng>/<series>/` (ngày chốt, vd `dang_2912/gym/`; tên series ngắn: action, affiliate, gym, mua, nhay-day, running, style, taichi, yoga, mix) và thêm khối vào `CAPTION.txt` của thư mục series đó: caption gốc reel (lấy `og:title` qua `html_tab_an()` trong `scripts/tai_video_fb.py`, tab ẩn Chrome 9340) + 1 caption tiếng Việt + 1 tiếng Anh (câu mở theo chữ hook trong video, 1 câu hỏi tương tác, 5 hashtag). Đăng xong: bản chính chuyển sang `mina-da-dang/<series>/`; thư mục ngày đăng hết thì xóa (hỏi trước).
 
 ## Lỗi vặt
 `ffmpeg -frames:v 1` đặt sau `-i`; `print()` tiếng Việt chạy `python -X utf8`; drawtext đường dẫn font trong Git Bash dễ hỏng escape → dùng `font=Arial`
