@@ -12,6 +12,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP03 | `ep03-*/` | `affiliate-goc-03` (fb-159) | 2 váy ngắn: lụa olive viền ren · satin kem cổ V | trong nhà | chốt 15,5 s, mở bằng kéo khóa |
 | EP04 | `ep04-black-ruffle/` | `affiliate-goc-04` (fb-233) 15,1 s | váy đen 3 tầng bèo, tay voan | cửa căn hộ, nhảy tại chỗ | chốt 15,96 s, cả 2 clip đạt lượt đầu |
 | EP05 | `ep05-red-varsity/` | `affiliate-goc-05` (fb-207) 11,6 s | romper ren đen lót kín + áo bóng chày satin đỏ | hiên nhà cột vàng, lan can trắng | chốt 14,4 s; d2 gen lại 1 lần; tập đầu áp chân dài |
+| EP06 | `ep06-sky-blue/` | `affiliate-goc-06` (fb-249) 10 s | váy skater trễ vai xanh da trời (reel đen) | phòng khách căn hộ, nhảy tay | chốt 9,9 s, 1 clip, đạt lượt đầu |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -43,6 +44,10 @@ lifted glutes), **KHÔNG** dùng luật "vòng 1 tự nhiên" của Style — lu
 Reel có đoạn nhanh–chậm theo nhịp (velocity edit, nhiều khung lặp) → Muse chép nguyên kiểu giật vào clip. Trước khi làm mẫu nét, đo chênh lệch khung của reel:
 nhiều khung trùng / đỉnh đều mỗi ~0,6 s → **không gửi video mẫu** cho đoạn đó, tả bằng lời + "EVEN, constant, real-life speed, no speed ramps, no sudden jumps".
 Đoạn kết clip trước đứng yên lâu → đặt `cat_den` để `@cuoi` lấy khung lúc vừa vào thế.
+
+## Bài học EP06 — reel nhảy tay quay nửa người
+Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần thấy chân dài: khung đầu GPT toàn thân, rồi **thu + dời mẫu nét cho trùng người trong khung đầu**
+(ffmpeg scale + crop + pad nền đen; ghép thử lên khung đầu để kiểm) → Muse giữ toàn thân, bám đúng nhịp. Dựng: đo độ trễ so với reel (~0,06 s) rồi cắt bù đầu clip cho khớp nhạc.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
