@@ -38,6 +38,11 @@ lifted glutes), **KHÔNG** dùng luật "vòng 1 tự nhiên" của Style — lu
 - Khung đầu: KHÔNG gửi khung màu của reel làm ảnh tư thế — GPT chép luôn váy và dáng người mẫu. Tả tư thế bằng lời.
 - Cắt đoạn Muse lặp theo số nhịp nhạc chẵn; chỗ cắt nắn hình bằng optical flow 5 khung (`scripts/dung_ep04.py`), không bóng ma như xfade.
 
+## Bài học EP05 — reel dựng giật theo nhạc
+Reel có đoạn nhanh–chậm theo nhịp (velocity edit, nhiều khung lặp) → Muse chép nguyên kiểu giật vào clip. Trước khi làm mẫu nét, đo chênh lệch khung của reel:
+nhiều khung trùng / đỉnh đều mỗi ~0,6 s → **không gửi video mẫu** cho đoạn đó, tả bằng lời + "EVEN, constant, real-life speed, no speed ramps, no sudden jumps".
+Đoạn kết clip trước đứng yên lâu → đặt `cat_den` để `@cuoi` lấy khung lúc vừa vào thế.
+
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
 |---|---|---|

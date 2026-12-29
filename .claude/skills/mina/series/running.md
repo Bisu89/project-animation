@@ -6,6 +6,8 @@ Mina chạy bộ, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [..
 |---|---|---|---|---|---|
 | EP01 Night Track Run | `ep01-night-track/` | `running-goc-01` (fb-126) 14,8 s selfie liền cảnh | sân vận động ban đêm | áo thun chạy + short navy | **chốt** 2026-12-28, 19,6 s, nhạc gốc; mặt 0,69/0,62 |
 | EP02 Lakeside Run | `ep02-lakeside-run/` | `running-goc-02` (fb-235) 12,2 s quay chậm, liền cảnh | công viên ven hồ, liễu | áo lửng trắng phối đen + quần ôm trắng (`mina-running-white-*`, chân đã kéo dài) | **chốt** 2026-12-29, 9,4 s, nhạc gốc: 1 clip đạt ngay lượt 1, chạy mềm; mặt 0,46; mẫu nét `scripts/net_ep02.py` nguyên tốc độ, không lặp |
+| EP03 Mountain Run Day | `ep03-mountain-run-day/` | `running-goc-03` (fb-234) 5 cảnh riêng | đường đèo buổi sáng, có người chạy/đạp xe mờ xa | áo lửng đen dài tay cổ cao + legging đen viền phản quang (`mina-running-black-*`) | bản thử 14,75 s chờ chốt 2026-12-29; 3/3 clip đạt lượt đầu, mặt 0,69 / nghiêng / 0,57 |
+| ~~Run Like You Fly~~ | — | fb-223 làm lại | đường ven sông hoàng hôn | áo trắng tay lỡ + biker hồng (`mina-running-pink-*`) | **BỎ** 2026-12-29: dáng không có điểm nhấn, cảnh vắng người, ghép đoạn tệ |
 | ~~6 Running Drills~~ | — | fb-223, 6 bài bổ trợ quay ngang | công viên ven sông bình minh | áo trắng + biker hồng (`mina-running-blush-*`) | **BỎ** 2026-12-29, động tác cứng |
 
 ## MINA CHÂN DÀI — bắt buộc mọi tập sau EP01 (chủ dự án dặn 2026-12-29)
@@ -31,6 +33,27 @@ Series này Mina phải có **đôi chân dài, thon, săn**, nhìn ra ngay ở 
 - **Còn yếu:** mặt 0,46, hơi đầy ở giây 2–3; máy tiến gần theo mẫu dù prompt dặn giữ trọn người → nửa sau bàn chân ra khỏi khung. Muốn thấy trọn chân thì thu nhỏ hình trong video mẫu ở đoạn sau (chưa thử).
 - Chữ: đầu y=170, cuối y=56 (máy gần, mũ lên cao); soi khung có chữ để không đè mũ.
 
+## Bài học EP03 Mountain Run Day (3 cảnh riêng, 3/3 clip lượt đầu)
+- Reel nhiều **cảnh quay riêng** thì được (cắt cảnh thật, theo phách nhạc); chỉ tránh reel phải ghép động tác trong cùng một cảnh.
+- **Người ở nền làm được:** GPT vẽ sẵn 2 người chạy + 1 người đạp xe, xa, mờ, quay lưng; prompt "keep moving slowly AWAY … never turn round, come closer, merge or multiply" → không méo.
+- Đồ đen nổi dáng nhờ viền phản quang bạc dọc sườn + nắng xiên viền sáng.
+- **Mẫu nét phải dài ~10 s.** Mẫu 5,8 s (139 khung) → Muse kéo giãn ra 240 khung, lặp ~100 khung, xem bị khựng. Chữa: bỏ khung lặp, phát 24 fps (`scripts/dung_ep03.py`, hàm `that`).
+- Mặt nghiêng đầu ~40° thì `soi_mat.py` chấm ~0,2 dù đúng Mina: so với điểm của chính khung đầu.
+- Người đầy khung thì trên đầu hết chỗ → chữ đặt y=1500 (ngang ống chân), không che mặt/eo/hông.
+- Soi nhanh: `bash scripts/soi_clip.sh <clip> <thư mục ra>`.
+
+## Bài học tập bỏ Run Like You Fly (reel bài bổ trợ: chủ dự án chê lần hai, 2026-12-29)
+- **QUAN TRỌNG NHẤT: dáng phải là điểm nhấn** (chủ dự án: "quan trọng nhất là body không có điểm nhấn, v3 không hợp với series", 2026-12-29). EP03 hỏng vì áo dài tay lỡ che hết eo, quần dài giữa đùi, người nhỏ trong khung, quay ngang phẳng suốt 10 s.
+  Chuẩn = EP02: áo lửng thể thao hở eo + quần ôm cạp cao ngắn trên giữa đùi (vẫn kín, dày), góc 3/4 trước rồi vòng dần sang ngang, máy tiến gần dần, người cao ~75–85 % khung, nắng xiên tạo khối eo–hông–chân, màu đồ nổi khỏi nền.
+  Kiểm ngay ở ảnh mẫu và khung đầu: nhìn 1 giây có thấy eo thon, hông, chân dài không? Không thì sửa đồ/góc, chưa chạy Muse. Vẫn theo giới hạn SKILL.md (đồ kín, không cận soi bộ phận).
+- **Cảnh vắng người nhìn "quá AI"** (chủ dự án chê EP03: "gần như không có người thì quá AI", 2026-12-29). Từ nay bỏ câu "Nobody else" trong prompt ảnh + video; cho vài người đi bộ/đạp xe/ngồi ghế ở xa, mờ nền, mỗi người làm việc riêng,
+  không nhìn máy, không lại gần Mina; nền có vật thật (ghế đá, cột đèn, xe đạp, cây lướt qua tiền cảnh). Tránh hoàng hôn hồng hoàn hảo + bãi trống + lan can lặp lại. Chưa thử với Muse: soi kỹ người nền có méo không.
+- **Không nhận reel nhiều bài bổ trợ/ghép nhiều đoạn nữa.** Hai lần làm fb-223 đều bị chê (lần 1 cứng, lần 2 "tệ quá"). Chỉ nhận reel chạy thật liền một mạch, 1 clip, theo công thức EP02; reel kiểu khác thì nói rõ rủi ro trước khi lên plan.
+- Động tác khác chạy thường (chân sáo, nâng cao đùi) **phải có mẫu nét**: chỉ tả lời thì Muse chỉ chạy bình thường. Mẫu = đoạn reel làm chậm 1,5×, không lặp, tách người khỏi nền (`scripts/bo-fly/net_ep03_d2.py`); prompt ghi "She does them on the spot, but the woman in this clip always travels forward".
+- Mẫu ghép 2 đoạn reel → Muse chép cả chỗ ghép thành nhảy khung (3,92 và 7,46 s). Cứ dò `do_giat.py` rồi cắt bỏ; tốt hơn là mỗi clip một động tác.
+- Nối các đoạn chạy: **cắt thẳng ở cặp khung trùng pha chân** (`scripts/bo-fly/do_noi_ep03.py` dò cặp + tỉ lệ phóng khớp cỡ người). Mờ chồng và nội suy đều ra bóng chân đôi.
+- Gối nâng cao: GPT hay vẽ quần biker co lên bẹn ở chân trước → soi khung đầu, sửa ảnh trước khi chạy Muse.
+
 ## Khác các series khác (EP01: 2/2 clip đạt lượt đầu)
 - **Máy selfie di chuyển cùng Mina**: máy cách một sải tay, ngang tầm mắt, cùng tốc độ; người giữ chỗ trong khung, nền trôi ra sau. Điện thoại không bao giờ hiện trong hình; tay phải cầm máy, chỉ tay trái tự do.
 - `video_spec` không có câu "No camera movement" (khác Action).
@@ -48,4 +71,4 @@ Series này Mina phải có **đôi chân dài, thon, săn**, nhìn ra ngay ở 
 - Chữ tên bài đặt ở khoảng trời trống trên đầu (y≈505), đừng đè tán lá (y=48).
 
 ## Muse
-chrome-profile-9 / cổng 9344 (`muse-auto/1-dang-nhap-chrome-9.bat`), chat `https://muse.ai/thread/f4e1667e-783a-4bb9-9b2c-275755f40bc6` (từ EP02) (`muse/muse-chat.json`).
+Từ EP03: chrome-profile-5 / cổng 9340 (`muse-auto/1-dang-nhap-chrome-5.bat`), chat `https://muse.ai/thread/acf737d7-c4d2-4d24-b5df-c824bc7289d6`. Trước đó profile-9/9344 (`muse/muse-chat.json`).

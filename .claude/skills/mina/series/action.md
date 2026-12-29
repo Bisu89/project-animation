@@ -11,6 +11,7 @@ Trạng thái: `content/mina-action/STATUS.md`.
 | EP03 Bottle Kick (hài) | `ep03-bottle-kick/` | `action-goc-04` (fb-198) 13,7 s, đá tháp 3 chai trúng tủ gỗ | vườn chuối, tủ gỗ cao | như EP01 | **chốt** 2026-12-29, 11 s, 1 clip gen lại 1 lần |
 | EP04 Kick Harder in 3 Moves | `ep04-harder-kicks/` | `action-goc-05` (fb-199) 19,9 s, hook đá bao + 3 bài | phòng MMA tối, lưới sắt, thảm xanh | croptop ống TRẮNG (`mina-action-whitemt-*`) | **chốt** 2026-12-29, 24,4 s |
 | EP05 Wait for the Last Kick | `ep05-last-kick/` | `action-goc-06` (fb-224) 11,5 s phô kỹ thuật đá, máy thấp | phòng tối, 3 đèn đĩa tròn, bao đứng đen | croptop ống đen + quần LỤA ĐEN ống suông rộng gấu hở (`mina-action-blacksilk-*`) | **chốt** 2026-12-29, 16,6 s, 3/3 clip đạt lượt đầu |
+| EP06 He said girls can't kick | `ep06-he-said/` | `action-goc-07` (fb-174) 13,8 s đá liên hoàn vào hình nộm | phòng taekwondo sáng tường xanh, thảm xanh/hồng, hình nộm cao su xám không mặt | như EP05 | **chốt** 2026-12-29, 15,9 s, d1 gen lại 1 lần |
 | (để dành EP02) | — | `action-goc-02` (fb-160) 14,0 s Muay Thai đối đích với HLV → chuyển sang đánh bao cát | | | reel đã nhận |
 
 ## Đặc thù series
@@ -59,3 +60,9 @@ Chat riêng của series (series mới = chat mới), cấu hình `content/mina-
 - Đổi đồ trên khung đã duyệt: gửi khung cũ làm ảnh cuối, "change ONLY her trousers" → giữ nguyên dáng, mặt, phòng.
 - Nhảy xoay đá làm được: ghi "ONE jump, ONE spin, ONE kick, both feet off the ground" + mẫu nét một mạch.
 - Beat tắt lúc giữ dáng / bay người rồi dội lại đúng cú đá (`scripts/dung_ep05.py`).
+
+## Bài học EP06
+- Đá mà vật không rung, chân quét ngang phía trước → bỏ mẫu nét, ghi khối IMPACT: chân đập vào mặt GẦN của hình nộm, DỪNG ở đó rồi bật về, không quét qua trước/sau; nộm nghiêng ra xa rồi nảy lại (`scripts/tao_gen_ep06.py`).
+- Người nhỏ trong khung → mặt nhòe, điểm mặt thấp; khung đầu cắt gần cho rõ mặt, vẫn chừa chỗ cho cú đá.
+- Hình nộm cao su xám không mặt: Muse không làm nó sống (3/3 clip).
+- Cú nhảy xoay có thể xoay xong mà không trúng gì → soi 15–20 fps trước khi dựng, cắt bỏ.

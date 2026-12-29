@@ -8,6 +8,7 @@ Mina nhảy dây, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [..
 | EP02 Coral Court | `ep02-coral-court/` | `nhay-day-goc-02` (fb-212) 10,6 s | sân mái tôn xanh, bậc bê tông, nắng chiều | croptop thể thao không tay cam san hô + short đen | **chốt** 2026-12-29, 14,3 s từ 1 clip, đạt lượt đầu; mặt ~0,33 |
 | EP03 Seaside | `ep03-seaside/` | `nhay-day-goc-03` (fb-173) 10,5 s | lối đi ven biển, hoàng hôn | váy tennis trắng không tay + quần short trong | **chốt** 2026-12-29, 14,1 s từ 1 clip, đạt lượt đầu; mặt ~0,32 |
 | EP04 Night Gym Flow | `ep04-night-gym-flow/` | `nhay-day-goc-04` (fb-179) 31,5 s, lấy 14,3–24,3 s | phòng gym tối, đèn dài | croptop kem dài tay quai hồng + legging cobalt, dây hồng đậm | **chốt** 2026-12-29, 14,6 s từ 1 clip, đạt lượt đầu; mặt ~0,28 |
+| EP05 Morning Loft Flow | `ep05-morning-loft-flow/` | `nhay-day-goc-05` (fb-236) 35,9 s, ghép 13,0–19,8 + 26,4–29,6 s | loft sáng, cửa kính, sàn gỗ | croptop racerback + quần đạp xe đỏ rượu, dây đen | **chốt** 2026-12-29, 13,9 s từ 1 clip, đạt lượt đầu; mặt ~0,33 |
 
 ## Khác các series khác
 - **1 clip 10 s liền cảnh**, khung GPT + video gốc bản nét vẽ (nén cả bài vào 10 s).
@@ -19,8 +20,11 @@ Mina nhảy dây, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [..
 - Có chữ: hook 2,4 s + một dòng kết.
 - **Mặc váy thì bỏ cú đá chân**: EP03 váy tốc, quần trong co ngắn → cắt đoạn đó, mở bằng cú bắt chéo tay. Dây sáng màu bị chìm trên nền trời nhạt → tập sau chọn dây màu đậm.
 - **Reel freestyle dài** (EP04): chọn đoạn 10 s quay mặt về máy, tránh xoay người; vung dây một tay thì Muse làm mất cán, đứt dây → bỏ đoạn đó.
-- **Nền reel rối/tối**: edgedetect thường không đọc được → `scripts/net_tach_nen.py` (tách người + dây, che mặt). Ngưỡng màu trong đó đang chỉnh cho quần xanh + dây hồng, reel khác phải sửa.
+- **Nền reel rối/tối**: edgedetect thường không đọc được → `scripts/net_tach_nen.py` (tách người + dây, che mặt). Ngưỡng màu trong đó đang chỉnh cho quần xanh + dây hồng, reel khác phải sửa. Tham số cuối `xanh` / `vang` chọn bộ màu; chiều cao khung cắt phải là số chẵn.
+- **Ghép 2 đoạn reel thành 10 s mẫu** được, nếu chỗ ghép cùng tư thế (EP05).
+- **Khung GPT quay ngược hướng reel** → lật ngang bản nét vẽ, không cần gen lại ảnh.
+- **Không có chỗ nối khớp** → mở bằng khung gần 1,16 lần rồi đổi sang toàn cảnh đúng pha dây/chân; đoạn nhìn thẳng vào máy làm hook.
 - Prompt ảnh/clip tả dáng thể thao tự nhiên; không nhấn vòng 1/vòng 3, không tả dao động ngực, áo luôn có quai chắc.
 
 ## Muse
-profile-9 / 9344, chat `https://muse.ai/thread/e4b9b381-4fd2-4d84-ad17-8e4afc0c5310` (`muse/muse-chat.json`). "Lỗi máy chủ" → chạy lại trực tiếp trong chat, đừng hẹn giờ.
+profile-9 / 9344, chat `https://muse.ai/thread/0528ab48-bc57-4883-b1fe-521684a53bf9` (`muse/muse-chat.json`). "Lỗi máy chủ" → chạy lại trực tiếp trong chat, đừng hẹn giờ.
