@@ -51,3 +51,5 @@ Profile-5 / 9340, tài khoản mới từ 2026-12-24, chat series `https://muse.
 (tài khoản cũ hết lượt tuần 2026-12-24 → `url_het_tuan_2026_12_24`; profile-7 hết lượt 2026-12-23 → `url_profile7`).
 Từ EP07 chạy được trên **profile-7 / 9342** (tài khoản mới, cùng máy với Gym): chat Style **từ EP17 trên profile-5 / 9340** `https://muse.ai/thread/d73a4840-e0d2-48b9-af02-2266bf7d8749` (tạo chat mới: Muse giao diện mới → bấm "+" cạnh "Side chats", ô "Message"); trước đó profile-7 `88e81b8c…` (từ EP13 d2; chat cũ `8f29845a…`, `621c0780…`, `6537fba7…`). Dùng chung profile-7 với Tai Chi → chờ Tai Chi xong mới chạy; chat profile-5 giữ ở `url_profile5`.
 Profile-5 hay trả clip chậm hơn thời gian chờ → `--chi-tai`.
+
+> **2026-12-29 — KHÓA MẶT qua chuỗi clip:** chỗ nào ghi `@cuoi` trong file này, từ nay clip thứ 2 trở đi dùng **ảnh nối sửa mặt** (GPT dựng lại khung cuối clip trước, chỉ sửa mặt về `mina-mat-chuan.png`) + khối FACE LOCK — xem SKILL.md §2 "KHÓA MẶT qua chuỗi clip".

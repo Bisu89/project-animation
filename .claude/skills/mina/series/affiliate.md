@@ -111,3 +111,5 @@ Luật: khi mở đầu chưa đúng mà **hình ảnh cần đã có sẵn ở 
 
 Cách làm: dựng contact sheet 4–5 fps của clip, tìm khung đầu tiên đã ở đúng tư thế, cắt từ ~0,1 s
 trước khung đó, thêm `afade=t=in:st=0:d=0.3` cho nhạc khỏi vào cụt.
+
+> **2026-12-29 — KHÓA MẶT qua chuỗi clip:** chỗ nào ghi `@cuoi` trong file này, từ nay clip thứ 2 trở đi dùng **ảnh nối sửa mặt** (GPT dựng lại khung cuối clip trước, chỉ sửa mặt về `mina-mat-chuan.png`) + khối FACE LOCK — xem SKILL.md §2 "KHÓA MẶT qua chuỗi clip".

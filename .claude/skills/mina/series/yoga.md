@@ -33,3 +33,5 @@ tách nhạc vào `nhac/nhac-goc-0N.m4a` **và** vào thư viện chung `content
 ## Nhân vật
 Theo SKILL.md §2 (dáng `mina-dang-v1-ref.png`; bản cũ `mina-dang-ref.png` / `mina-dang-sau-ref.png` chép từ Mina Gym).
 Ảnh mẫu đồ từng tập: `models/anh/mina-yoga-<màu>-truoc/sau.png`.
+
+> **2026-12-29 — KHÓA MẶT qua chuỗi clip:** chỗ nào ghi `@cuoi` trong file này, từ nay clip thứ 2 trở đi dùng **ảnh nối sửa mặt** (GPT dựng lại khung cuối clip trước, chỉ sửa mặt về `mina-mat-chuan.png`) + khối FACE LOCK — xem SKILL.md §2 "KHÓA MẶT qua chuỗi clip".
