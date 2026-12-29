@@ -11,6 +11,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP02 | `ep02-red-tweed/` | `affiliate-goc-02` (fb-200) 14,0 s | set tweed đỏ: váy ngắn cổ vuông + áo khoác viền ngọc trai, găng đen, túi trắng | phòng thay đồ tủ kính, đèn ấm | chốt 14,3 s, cả 2 clip đạt lượt đầu |
 | EP03 | `ep03-*/` | `affiliate-goc-03` (fb-159) | 2 váy ngắn: lụa olive viền ren · satin kem cổ V | trong nhà | chốt 15,5 s, mở bằng kéo khóa |
 | EP04 | `ep04-black-ruffle/` | `affiliate-goc-04` (fb-233) 15,1 s | váy đen 3 tầng bèo, tay voan | cửa căn hộ, nhảy tại chỗ | chốt 15,96 s, cả 2 clip đạt lượt đầu |
+| EP05 | `ep05-red-varsity/` | `affiliate-goc-05` (fb-207) 11,6 s | romper ren đen lót kín + áo bóng chày satin đỏ | hiên nhà cột vàng, lan can trắng | chốt 14,4 s; d2 gen lại 1 lần; tập đầu áp chân dài |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
