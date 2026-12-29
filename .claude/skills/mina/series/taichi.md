@@ -15,22 +15,39 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP09 | `ep09-desert-gate/` | 37,2 s liền cảnh, Trần thức nhanh, đồ đen sân khấu tối → nét vẽ từ nguồn tăng sáng `eq=gamma=2.2:contrast=1.3`, logo tô trắng `drawbox=x=30:y=40:w=330:h=130` 0,8–7 s, 4 đoạn 0–9/9–18/18–27/27–37,2 | cổng thành sa mạc, nắng chiều | v8 đen (mới, bộ mặt chuẩn); ×1,03 → 37,2 s; điểm soi_mat thấp (~0,2) do nhòe/nghiêng, không phải đổi người |
 | EP10 | `ep10-rice-terraces/` | 8,0 s liền cảnh, võ nhanh có đá chân thẳng đứng, 1 clip nét vẽ | ruộng bậc thang sương sớm, nhà gỗ | v9 trắng (mới, bộ mặt chuẩn); 1 lượt gen đạt, mặt 0,47; Muse tự chèn 1 nhát cắt gần ở cú đá (1,42 s) → để nguyên; d1 0–9,3 ×1,18 → 7,84 s |
 | EP11 | `ep11-lantern-bamboo/` | 13,2 s liền cảnh, thái cực nhanh đêm (fb 143), chữ "TaiChi" góc trái trên | sân trúc đêm đèn lồng | v10 xanh nhạt (kiểu đồ reel, dáng chuẩn EP06/v7) — 2 clip (reel 0–6,6 / 6,6–13,2), mỗi clip 1 lượt đạt; d2 thêm luật HEAD AND TURNS (chủ dự án chê ngoái đầu khi quay lưng); d1 0–9,9 + d2 0,04–9,2, ×1,43 → 13,2 s; **chốt 2026-12-28** |
+| EP12 | `ep12-rain-pavilion/` | 23,4 s liền cảnh, múa quạt áo trắng sân khấu đen (fb 28) | đình gỗ giữa hồ sen, mưa ngoài mái | v11 trắng bay + quạt, giày trắng, ôm dáng (chủ dự án sửa); 3 clip mỗi clip 1 lượt; d1 0–8,5, d2 0,04–7,7 (Muse lia máy + nhảy hình 7,75), d3 0,04–9,0; ×1,06; lỗi nhỏ: thoáng 2 quạt ~0,5 s ở 19,2 s → chủ dự án "khá tốt", giữ; **chốt 2026-12-29** |
+| EP13 | `ep13-river-town/` | 29,4 s liền cảnh, thái cực nhanh đêm đồ đen, máy cầm tay (fb 48), chữ TaiChi + bảng hiệu 太古汇 → tô trắng 31% trên ở mẫu nét vẽ | bến sông cổ trấn đêm đèn lồng | v12 = kiểu v11 lụa hồng nhạt (chủ dự án chọn); 3 clip 0–9,8 / 9,8–19,6 / 19,6–29,4; đang chạy |
 
-Bối cảnh chưa dùng: mưa dưới mái đình. Đăng: `dang/mina-taichi-ep0N-<tên>.mp4`.
+Bối cảnh chưa dùng (gợi ý 2026-12-29): Trương Gia Giới cột đá + biển mây; Vạn Lý Trường Thành thu lá đỏ; thuyền tre sông Ly Giang núi đá vôi;
+rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
+Đăng: `dang/mina-taichi-epNN-<tên>.mp4`; đăng xong chuyển `content/mina-da-dang/taichi/`.
+
+## CÔNG THỨC CHUẨN (rà toàn series 2026-12-29 — chủ dự án: "ghép bản nào cũng khá tốt", giữ nguyên, không sửa vụn)
+1. **Nhận reel**: `mv` → `goc/taichi-goc-NN.mp4`; xóa dòng links.txt, thêm DA-DUNG; nhạc `nhac/nhac-goc-NN.m4a` + thư viện `fb-<số>.m4a`.
+   Contact sheet 1 fps + `select=gt(scene,0.2)` để biết liền cảnh hay có cắt, có chữ/logo/bảng hiệu không.
+2. **Đồ**: chủ dự án hay muốn "giống reel / giống tập trước nhưng đổi màu", luôn **ôm dáng** (áo bó ngực, eo siết, quần cạp cao ôm hông) và
+   **giày trắng**. Gen 2 ảnh mẫu (trước + 3/4 sau) + khung đầu → **gửi duyệt** (auto mode chặn chạy Muse khi chưa có chữ "duyệt/ok").
+   Đạo cụ (quạt…) phải có trong ảnh mẫu + khung đầu + khối PROP.
+3. **Chia đoạn mẫu ≈ 8–10 s/clip** (EP07, EP09, EP12: ×1,0–1,07 — đẹp nhất). Đoạn mẫu ngắn (6,6 s, EP11) → Muse giãn ra 10 s → phải tăng ×1,4.
+   Đặt ranh giới đoạn ở chỗ đứng/tấn, không giữa cú bật/xoay.
+4. **Mẫu nét vẽ**: `scale=540,format=gray,[eq=gamma=2.0–2.2:contrast=1.3 nếu tối],gblur=2,edgedetect=0.03:0.10,dilation×2,negate,scale=720,`
+   **`drawbox` tô trắng ĐẶT SAU negate** (đặt trước thì còn viền khung chữ nhật — EP11). Bảng hiệu sau lưng: tô trắng cả dải trên (~30%, EP13).
+5. **Prompt**: CHARACTER (luật mặt mới "resemble … whenever visible") · PROP · SCENE · LIGHT · CAMERA cố định · SHOTS 4 nhịp đúng thứ tự mẫu ·
+   PHYSICS · EXPRESSION sống · **HEAD AND TURNS** · RULES · NEGATIVE với HOP = đúng số cú nhảy/đá của reel (không cấm hết như hồi EP02).
+   Copy script tập gần nhất (`tao_gen_ep12.py`/`ep13`), **sửa tên file CSV đầu ra** (EP13 từng ghi đè `gen-anh-ep12.csv`).
+6. **Chạy**: clip 1 → xem (sheet so reel/clip cùng nhịp + cắt cảnh + soi_mat) → điền `CUT` → clip kế `@cuoi`. Mỗi clip tối đa 1 lần gen lại.
+   EP10–EP13: mọi clip đạt lượt đầu. Điểm soi_mat 0,1–0,3 ở thái cực là bình thường (nhòe, nghiêng) — chỉ xem khung rõ mặt.
+7. **Cắt**: bỏ khúc giữ dáng cuối clip (thường từ ~8,5 s); Muse đôi khi tự lia máy/nhảy hình cuối clip → cắt trước điểm nhảy (EP12 d2 7,7).
+8. **Dựng**: `ghep-v1.csv` (`chuyen_canh=mo`) → ghep.py → `setpts=PTS/(dài hình ÷ dài nhạc)` + nhạc gốc fade 0,8 s + loudnorm → `video/epNN-thu.mp4`.
+9. **Chốt**: chuyển vào `dang/`, ghi dòng bảng, rồi **liệt kê và HỎI** trước khi xóa `video/` + `anh/`.
+Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đá (EP10), thoáng 2 quạt 0,5 s (EP12), nhòe mặt khi xoay.
 
 ## Khác các series khác
-- Ảnh mẫu đồ (`models/anh/`): v3 (dáng 3/4 sau gốc, lụa ngà đai đỏ), v4 + v4-truoc (lụa satin, đai đỏ), v5b-truoc + v5 (trắng tay loe + palazzo),
-  v6-truoc + v6 (áo dài xẻ tà + quần đen), v7. v5 thường bị chê "chưa đủ wow" — vòng 1 phải đầy như v4/v5b.
+- Ảnh mẫu đồ (`models/anh/`): v4 lụa ngà đai đỏ · v5b trắng palazzo · v6 áo dài xẻ tà + quần đen · v7 kem vạt chéo · v8 đen · v9 trắng cổ tàu ·
+  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
 - Tóc đuôi ngựa cao chun xám.
-- Đoạn có cú bật nhảy: SHOTS ghi "only the one small light hop"; NEGATIVE "no fast or jerky moves, no jumps or kicks". Cú bật nhòe mặt ~0,6 s → để nguyên.
-- Tăng tốc cả video cho khớp nhạc nhìn vẫn tự nhiên tới ×1,2–1,38 (thái cực chậm).
-
-## Dựng (ghep.py)
-`ghep-v1.csv` (copy gen-video, điền `cat_tu/cat_den`, `chuyen_canh=mo`) → `muse-auto/ghep.py` → `video/ghep-hinh.mp4` →
-`ffmpeg -i ghep-hinh.mp4 -i ../nhac/nhac-goc-0N.m4a -map 0:v -map 1:a -c:v copy -af "apad,afade=…,loudnorm=…" -t <dài>`;
-cần tăng tốc thì `-filter:v "setpts=PTS/<tỉ lệ>,fps=24"` và mã hóa lại. Có thể dùng cách ffmpeg một lệnh của SKILL.md.
 
 ## Muse
-Các tập dùng **chung một chat** (chủ dự án chốt 2026-12-22). Profile-5 bị đăng xuất 2026-12-23; chat profile-7 `ce27f391…` mất 2026-12-24
-→ chủ dự án bảo chạy trên **chat Mina Gym profile-7** `https://muse.ai/thread/fb067ee2-b276-4dcc-99e1-99b55247955d` (EP08 3/3 đạt lượt đầu). **EP09 (2026-12-25): profile-7 đổi tài khoản mới** → chat 00037cf4…; **2026-12-28 profile-7 lại đổi tài khoản** → chat Tai Chi mới `https://muse.ai/thread/5e441df6-862b-4251-a8df-ff6d3f9fe3d1` — dùng cho tập sau.
-muse_auto đính kèm từng file một (đẩy cả lô có lúc Muse chỉ giữ 1/4 file).
+Mọi tập dùng **chung một chat Tai Chi**; lấy `muse-chat.json` của tập gần nhất. Hiện: **profile-8/9343**, chat `https://muse.ai/thread/f59527f1-e82e-40fa-8e4f-4cb489bcbcd4`
+(profile-5/-7 đổi tài khoản/bị xóa nhiều lần; chat cũ chết thì để `url` trống cho tool tạo chat mới — "ss mới" = chat Muse mới).
+`upload_wait_ms` 90000 (5 file/tin). Profile đổi tài khoản → tin gửi báo "0/5 không gửi", không mất lượt.
