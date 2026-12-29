@@ -73,10 +73,9 @@ Nếu một reel hợp cả hai kênh thì ưu tiên gán cho kênh nào ít t�
   đang tự mua tự dùng.
 
 ## Muse
-**Profile-5 / 9340**, side chat series `https://muse.ai/thread/14008832-31dc-458c-91da-831a9a041838` (tạo 2026-12-29 ở EP04, chat cũ đã chết;
-`muse_auto` tự tạo khi `url` để trống). Cấu hình `content/mina-affiliate/muse/muse-chat.json` — chép sang mỗi tập.
+**Profile-9 / 9344** từ EP05 (link chat trong `muse-chat.json`, không ghi link vào đây vì repo công khai). Cấu hình `content/mina-affiliate/muse/muse-chat.json` — chép sang mỗi tập.
 `video_spec` phải có, thiếu là ra clip sai khung.
-Dùng chung profile với Gym/Style → **chờ series kia chạy xong mới chạy** (một profile một lượt `muse_auto`).
+Dùng chung profile với Running/Nhảy Dây → **chờ series kia chạy xong mới chạy** (một profile một lượt `muse_auto`).
 
 ## Bài học EP01 — máy phải ĐỨNG YÊN
 Viết CAMERA kiểu "máy lùi theo cô, GIỮ NGUYÊN khoảng cách và khuôn hình" → Muse giữ nguyên cỡ người trong khung →
