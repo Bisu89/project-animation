@@ -3,6 +3,13 @@
 Mina tập lại tư thế/bài yoga từ reel mẫu, chữ tên tư thế/cấp độ. Phần chung: [../SKILL.md](../SKILL.md);
 gần nhất là [gym.md](gym.md) (bối cảnh nhà thật, chữ, thư viện nhạc). Trạng thái: `content/mina-yoga/STATUS.md`.
 
+## LUẬT CẢ SERIES: VÒNG 3 NỔI BẬT (chủ dự án 2026-12-30)
+Mọi tập Yoga: hông rộng + mông đầy, tròn, cao phải là **điểm nhấn số 1** của dáng, ở ảnh mẫu, khung đầu lẫn mọi clip Muse.
+- Ảnh/khung: câu "her hips are VERY wide and her glutes strikingly full, high, round and prominent, the most eye-catching feature/part of the image; the fabric clings smoothly over her hips and glutes".
+- Tư thế che mông (chó úp, quỳ ngồi lên gót…): đặt máy lệch ~20° ra sau lưng để thấy rõ độ tròn, mặt vẫn thấy nghiêng; vải ôm sát hông/mông, chỉ rủ từ gối xuống.
+- Muse hay làm gầy hông/mông so với khung đầu (EP08 bị chê "v3 quá bé") → prompt Muse luôn có "very wide hips and strikingly full, high, round glutes that stand out clearly in profile in every pose" + NEGATIVE "hips and glutes never become smaller or flatter". Soi vòng 3 từng clip so với khung đầu trước khi gửi; nhỏ đi rõ → lượt gen lại duy nhất với `--sua` BODY FIX.
+- Đồ mặc định từ EP11: bộ B croptop đen + quần lụa trắng ống suông (`content/mina-chung/do-mau/`).
+
 ## Cách series chạy (mở 2026-12-24)
 Chủ dự án gửi reel yoga (thường `content/video-mau/fb/NN_<id>.mp4`) → chép vào `goc/yoga-goc-0N.mp4`,
 tách nhạc vào `nhac/nhac-goc-0N.m4a` **và** vào thư viện chung `content/mina-gym/nhac/thu-vien/fb-NN.m4a` (+1 dòng bảng).
