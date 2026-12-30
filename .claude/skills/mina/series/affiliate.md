@@ -53,6 +53,11 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - EP07: nền reel rối/có bảng tên, logo → xóa vùng nền khỏi mẫu nét; người mẫu tiến sát máy → thu dần mẫu nét để cỡ người không đổi (`scripts/khop_net_ep07.py`).
 - Nhạc reel ngắn hoặc ngắt giữa chừng → đo khoảng lặng, nối lùi đúng số nhịp chẵn (8 nhịp), crossfade 0,02 s.
 
+## Bài học EP08 — đồ phải GIỐNG reel
+- Không tự đổi phom, cổ, chất trang trí của món đồ trong reel. EP08 đổi váy suông yếm thêu thành đầm ôm xẻ tà → chủ dự án: "có vẻ như đồ khác ảnh mẫu", gen lại cả bộ.
+- Trước khi viết OUT: xem khung reel rõ nhất, liệt kê từng chi tiết (cổ, dây, yếm, tua, phom thân, độ dài). Gen xong đặt cạnh khung reel so lại rồi mới gửi duyệt.
+- Váy suông vẫn giữ được dáng mà không đổi phom: yếm may cúp cong theo vòng 1, lụa rủ từ vòng 1 qua hông, một tay chống eo gom vải. Chỉ được thêm kín (sườn, ngực).
+
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
 |---|---|---|
