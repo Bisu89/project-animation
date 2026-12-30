@@ -19,6 +19,7 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP13 | `ep13-river-town/` | 29,4 s liền cảnh, thái cực nhanh đêm đồ đen, máy cầm tay (fb 48), chữ TaiChi + bảng hiệu 太古汇 → tô trắng 31% trên ở mẫu nét vẽ | bến sông cổ trấn đêm đèn lồng | v12 = kiểu v11 lụa hồng nhạt (chủ dự án chọn); 3 clip 0–9,8 / 9,8–19,6 / 19,6–29,4, mỗi clip 1 lượt; d1 0–9,9, d2 0,04–9,9, d3 0,08–8,2 (nhảy hình 8,25); ×0,93; động tác mượt nhưng **mặt trôi dần qua @cuoi** (clip 3 thành cô khác) → làm lại clip 3 từ ảnh nối sửa mặt (khung cuối clip 2 trích từ bản cuối giây 20,6) + FACE LOCK → mặt về Mina, ghép lại từ 20,65 s; **chốt 2026-12-29** (luật khóa mặt chạy thật lần đầu, đạt) |
 | EP14 | `ep14-stone-pillars/` | 19,2 s: 0–4,2 tạo dáng cận, cắt, 4,2–19,2 võ toàn thân (fb 33) | đài ngắm Trương Gia Giới, cột đá + biển mây | v13 trắng cổ lọ ôm + quần loe (kiểu reel); 3 clip mỗi clip 1 lượt: d1 cận tạo dáng 0–5,5 (mặt 0,75), d2 khung riêng 0–9,2, d3 ảnh nối sửa mặt 0,04–9,8→8,8; ×1,21; **chốt 2026-12-30** |
 | EP15 | `ep15-great-wall/` | 15,1 s liền cảnh, thái cực nhanh, chữ TaiChi 0,5–3,5 s tô trắng (fb 73) | Vạn Lý Trường Thành mùa thu lá đỏ | v14 áo khoác dài mở ombre xanh xám + áo trong trắng ôm + quần trắng ống rộng; 2 clip mỗi clip 1 lượt: d1 0–9,9, d2 ảnh nối sửa mặt 0,04–8,5; ×1,21; **chốt 2026-12-30** |
+| EP16 | `ep16-maple-temple/` | 18,4 s, reel đổi góc 5,3/10,3/13,4 (fb 74) | sân chùa núi rừng phong đỏ | v15 áo choàng đen dài chấm gót + quần đen, giày trắng; d1 0–9,9 (Muse chép nhát đổi góc, giữ); d2 sau nhát Muse tự cắt 5,0 s thành cô khác → giữ 0–4,1; d3 khung GPT riêng cho reel 13,4–18,4, 0–7,5 (mặt 0,60); ×1,15; **chốt 2026-12-30** |
 
 Bối cảnh chưa dùng (gợi ý 2026-12-29): Trương Gia Giới cột đá + biển mây; Vạn Lý Trường Thành thu lá đỏ; thuyền tre sông Ly Giang núi đá vôi;
 rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
@@ -45,6 +46,7 @@ rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải
 **Mặt trôi qua chuỗi @cuoi (EP13, chủ dự án: "động tác mượt nhưng mặt thay đổi liên tục")**: từ tập sau, khung đầu clip 2+ KHÔNG dùng `@cuoi` thô mà
 dùng ảnh GPT sửa mặt: gửi `mina-mat-chuan.png;<tap>-clipN-cuoi.png`, prompt "Recreate the SECOND photo EXACTLY … change ONLY her face to the FIRST"
 (mẫu: `ep13-river-town/gen-anh-noi.csv`; script dùng dict `KD`), + khối FACE LOCK. Luật đầy đủ: SKILL.md §2 "KHÓA MẶT qua chuỗi clip".
+**Muse chép nhát đổi góc của reel → sau nhát cắt dễ thành cô khác (EP16 d2)**: soi mặt riêng phần sau nhát cắt; hỏng thì giữ phần trước, đoạn sau làm clip mới có khung GPT riêng (reel cắt góc ở đó thì liền nhịp).
 Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đá (EP10), thoáng 2 quạt 0,5 s (EP12), nhòe mặt khi xoay.
 
 ## Khác các series khác
