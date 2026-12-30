@@ -14,6 +14,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP05 | `ep05-red-varsity/` | `affiliate-goc-05` (fb-207) 11,6 s | romper ren đen lót kín + áo bóng chày satin đỏ | hiên nhà cột vàng, lan can trắng | chốt 14,4 s; d2 gen lại 1 lần; tập đầu áp chân dài |
 | EP06 | `ep06-sky-blue/` | `affiliate-goc-06` (fb-249) 10 s | váy skater trễ vai xanh da trời (reel đen) | phòng khách căn hộ, nhảy tay | chốt 9,9 s, 1 clip, đạt lượt đầu |
 | EP07 | `ep07-cream-ruffle/` | `affiliate-goc-07` (fb-255) 8,3 s | set peplum bèo kem tay loe + short phồng | shop quần áo, nhảy tay | chốt 8,3 s, 1 clip, đạt lượt đầu |
+| EP08 | `ep08-pink-satin/` | `affiliate-goc-08` (fb-42) 11,9 s | váy maxi satin hồng suông, yếm trắng thêu tua ngọc | shop váy, xoay + hất tóc | chốt 10 s, 1 clip, vá tóc + kéo cao 9 % |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -57,6 +58,9 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Không tự đổi phom, cổ, chất trang trí của món đồ trong reel. EP08 đổi váy suông yếm thêu thành đầm ôm xẻ tà → chủ dự án: "có vẻ như đồ khác ảnh mẫu", gen lại cả bộ.
 - Trước khi viết OUT: xem khung reel rõ nhất, liệt kê từng chi tiết (cổ, dây, yếm, tua, phom thân, độ dài). Gen xong đặt cạnh khung reel so lại rồi mới gửi duyệt.
 - Váy suông vẫn giữ được dáng mà không đổi phom: yếm may cúp cong theo vòng 1, lụa rủ từ vòng 1 qua hông, một tay chống eo gom vải. Chỉ được thêm kín (sườn, ngực).
+
+- Váy suông từ ngực xuống giấu hết eo, hông → lùi ra xa Mina trông thấp, bè. Lúc nhận reel phải nói rõ rủi ro này ở plan; ưu tiên reel đồ ôm eo hông. Cứu ở khâu dựng: kéo cao 7–9 % rồi cắt bớt tường phía trên.
+- Tay hất tóc nhanh dễ mọc lọn tóc thừa trên đỉnh đầu → soi từng khung lúc hất; máy đứng yên thì vá bằng nền sạch khung trước.
 
 ## Khung đầu phải TỰ NHIÊN, không kiểu catalogue (chủ dự án 2026-12-30: "các ảnh rất thiếu tự nhiên khá cứng")
 - Ảnh mẫu trước/sau nền xám chỉ để Muse nhận đồ; KHUNG ĐẦU quyết định thần thái cả clip → viết prompt riêng, không dùng câu "catalogue / fashion photo / calm soft smile".
