@@ -58,6 +58,12 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Trước khi viết OUT: xem khung reel rõ nhất, liệt kê từng chi tiết (cổ, dây, yếm, tua, phom thân, độ dài). Gen xong đặt cạnh khung reel so lại rồi mới gửi duyệt.
 - Váy suông vẫn giữ được dáng mà không đổi phom: yếm may cúp cong theo vòng 1, lụa rủ từ vòng 1 qua hông, một tay chống eo gom vải. Chỉ được thêm kín (sườn, ngực).
 
+## Khung đầu phải TỰ NHIÊN, không kiểu catalogue (chủ dự án 2026-12-30: "các ảnh rất thiếu tự nhiên khá cứng")
+- Ảnh mẫu trước/sau nền xám chỉ để Muse nhận đồ; KHUNG ĐẦU quyết định thần thái cả clip → viết prompt riêng, không dùng câu "catalogue / fashion photo / calm soft smile".
+- Lấy dáng từ khung reel: tách người + nét vẽ + xóa mặt, gửi làm ảnh tham chiếu thứ 3 "chỉ lấy dáng và khung hình" (`scripts/khung_tu_nhien_ep08.py`, `_ep09.py`). Nhờ vậy mẫu nét cũng trùng người sẵn.
+- Câu cần có: "unposed frame from a casual phone video, not retouched"; giữa chừng một động tác; dồn hông, vai nghiêng, không đối xứng; ngón tay luồn thật vào tóc; môi hé, không cười mẫu; tóc rối vài sợi; vải nhăn, chùng; da có lỗ chân lông; ánh sáng không đều.
+- Máy reel đứng yên → mẫu nét tách người bằng pphumanseg, sạch nền hoàn toàn (`scripts/net_ep08.py`, `net_ep09.py`).
+
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
 |---|---|---|
