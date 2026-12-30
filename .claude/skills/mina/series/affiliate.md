@@ -17,6 +17,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP06 | `ep06-sky-blue/` | `affiliate-goc-06` (fb-249) 10 s | váy skater trễ vai xanh da trời (reel đen) | phòng khách căn hộ, nhảy tay | chốt 9,9 s, 1 clip, đạt lượt đầu |
 | EP07 | `ep07-cream-ruffle/` | `affiliate-goc-07` (fb-255) 8,3 s | set peplum bèo kem tay loe + short phồng | shop quần áo, nhảy tay | chốt 8,3 s, 1 clip, đạt lượt đầu |
 | EP08 | `ep08-pink-satin/` | `affiliate-goc-08` (fb-42) 11,9 s | váy maxi satin hồng suông, yếm trắng thêu tua ngọc | shop váy, xoay + hất tóc | chốt 10 s, 1 clip, vá tóc + kéo cao 9 % |
+| EP09 | `ep09-sage-knit/` | `affiliate-goc-09` (fb-66) 24,8 s | bộ len vặn thừng sage: áo lửng + chân váy ôm cạp gập | showroom túi, giữ tóc + xoay nghiêng + thả tóc | chốt 10 s, 1 clip đạt lượt đầu; **mẫu chuẩn cho cách làm khung đầu tự nhiên** |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
