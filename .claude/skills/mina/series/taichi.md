@@ -1,5 +1,7 @@
 # Mina Tai Chi — ghi chú riêng (`content/mina-taichi/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới, đúng thứ tự, đúng độ dài, nhạc gốc reel. Phần chung: [../SKILL.md](../SKILL.md).
 
 | Tập | Thư mục | Reel | Bối cảnh | Đồ |

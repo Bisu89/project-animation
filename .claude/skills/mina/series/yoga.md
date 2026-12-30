@@ -1,5 +1,7 @@
 # Mina Yoga — ghi chú riêng (`content/mina-yoga/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina tập lại tư thế/bài yoga từ reel mẫu, chữ tên tư thế/cấp độ. Phần chung: [../SKILL.md](../SKILL.md);
 gần nhất là [gym.md](gym.md) (bối cảnh nhà thật, chữ, thư viện nhạc). Trạng thái: `content/mina-yoga/STATUS.md`.
 
@@ -12,8 +14,8 @@ Mọi tập Yoga: hông rộng + mông đầy, tròn, cao phải là **điểm n
 
 ## LUẬT CẢ SERIES: MINA CAO, CHÂN DÀI (chủ dự án 2026-12-30)
 Chủ dự án thấy các tập gần đây Mina "hơi bị thấp". Từ EP14 d2 áp luật chân dài của Running (`series/running.md` mục chân dài):
-- Ảnh GPT: bỏ "about 166 cm", thêm câu LONG legs / high waistline / ~172 cm của running.md; máy ngang hông, cách xa, thấy trọn chân.
-- Muse CHARACTER: "long, slender-toned shapely legs with a high waistline, a tall model-like proportion (about 172 cm), leg length exactly as in the start frame and never shorter"; NEGATIVE thêm "no short legs, shortened legs or stocky proportions".
+- Ảnh GPT: bỏ "about 166 cm", thêm câu LONG legs / high waistline / ~170 cm của running.md; máy ngang hông, cách xa, thấy trọn chân.
+- Muse CHARACTER: "long, slender-toned shapely legs with a high waistline, a tall model-like proportion (about 170 cm), leg length exactly as in the start frame and never shorter"; NEGATIVE thêm "no short legs, shortened legs or stocky proportions".
 
 ## Cách series chạy (mở 2026-12-24)
 Chủ dự án gửi reel yoga (thường `content/video-mau/fb/NN_<id>.mp4`) → chép vào `goc/yoga-goc-0N.mp4`,

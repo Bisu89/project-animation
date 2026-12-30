@@ -1,5 +1,7 @@
 # Mina Action — ghi chú riêng (`content/mina-action/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina đánh võ (Muay Thai, boxing, kickboxing) làm lại đòn/bài từ reel mẫu, chữ tên đòn.
 Phần chung: [../SKILL.md](../SKILL.md); gần nhất là [gym.md](gym.md) (bối cảnh thật, chữ, thư viện nhạc).
 Trạng thái: `content/mina-action/STATUS.md`.

@@ -1,5 +1,7 @@
 # Mina Dance (múa Trung Hoa) — ghi chú riêng (`content/mina-mua/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina múa lại trọn bài (thủy tụ, dải lụa, Đôn Hoàng) ở bối cảnh Trung Hoa mới, đúng thứ tự, đúng độ dài, nhạc gốc. Phần chung: [../SKILL.md](../SKILL.md).
 Việc dở: `content/mina-mua/STATUS.md`.
 

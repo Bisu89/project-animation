@@ -1,5 +1,7 @@
 # Mina Affiliate — ghi chú riêng (`content/mina-affiliate/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina thử/mặc lại **đồ phổ thông mua được** từ reel mẫu, hướng tới gắn link affiliate sau này.
 Mở series 2026-12-28. Phần chung: [../SKILL.md](../SKILL.md); gần nhất là [style.md](style.md) — **sản xuất y hệt Style**
 (2 clip Muse 10 s, máy cầm tay ngang tầm mắt, mẫu nét vẽ thô cho d1, d2 không gửi mẫu).
@@ -31,7 +33,7 @@ lifted glutes), **KHÔNG** dùng luật "vòng 1 tự nhiên" của Style — lu
 đồ kín, vải dày không xuyên thấu, khung toàn thân hoặc nửa người, không cận soi vòng 1/vòng 3.
 
 ## MINA CHÂN DÀI — mọi tập từ EP05 (chủ dự án 2026-12-29: "học running, áp mẫu chân dài cho toàn series")
-Áp nguyên mục "MINA CHÂN DÀI" trong [running.md](running.md): câu tả chân (~172 cm, bỏ "about 166 cm"), prompt Muse + NEGATIVE,
+Áp nguyên mục "MINA CHÂN DÀI" trong [running.md](running.md): câu tả chân (~170 cm, bỏ "about 166 cm"), prompt Muse + NEGATIVE,
 **bước kéo chân bắt buộc** trên ảnh mẫu đồ đứng thẳng bằng `content/mina-running/scripts/chan_dai.py <vào> <ra> <y gấu quần> <y cổ chân> 1.27`,
 đo đáy quần → gót ≥ ~54 % chiều cao. Ảnh mẫu EP01–04 làm trước luật này → dùng lại đồ thì gen lại bản chân dài.
 - Áp chân dài thì CHỈ đổi câu tả chân, giữ nguyên phần vóc dáng của series: EP05 lấy cả câu dáng của Running + jumpsuit phom công sở có đai → "vòng 1 phẳng lỳ, đồ không ổn". Chọn đồ có cúp/đường may tạo phom, chiết eo; vải dày, lót kín.

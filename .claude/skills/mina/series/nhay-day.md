@@ -1,5 +1,7 @@
 # Mina Jump Rope — ghi chú riêng (`content/mina-nhay-day/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina nhảy dây, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [../SKILL.md](../SKILL.md). Trạng thái: `content/mina-nhay-day/STATUS.md`.
 
 | Tập | Thư mục | Reel | Bối cảnh | Đồ | Kết quả |

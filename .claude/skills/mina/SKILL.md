@@ -51,7 +51,7 @@ Cùng kiểu đồ với tập trước → dùng lại ảnh mẫu. Script mỗ
 ### Ảnh gốc — MỘT bộ chung cho mọi series (chủ dự án dặn 2026-12-25: "mỗi series 1 mặt khác nhau")
 Nguồn duy nhất `content/mina-chung/anh/` (bộ chuẩn = ảnh mẫu Style EP09 váy satin đen, chủ dự án chọn; xem README); chép sang `models/anh/` hoặc `ep0N-*/anh/` khi cần, **không tự tạo mặt riêng**:
 - `mina-mat-chuan.png` — ảnh cận mặt chuẩn, **ảnh ĐẦU TIÊN** của mọi lần gen GPT và mọi clip Muse.
-- `mina-dang-chuan-truoc.png` — dáng chính diện; `mina-dang-chuan-sau.png` — dáng 3/4 sau (mặc váy đen → prompt "IGNORE the dress of the SECOND reference").
+- `mina-dang-dai-truoc.png` / `mina-dang-dai-sau.png` — **dáng dùng từ 2026-12-30** (dáng chuẩn kéo dài từ hông, ~7,4 đầu, cao 170 cm chân dài). Bản cũ: `mina-dang-chuan-truoc.png` — dáng chính diện; `mina-dang-chuan-sau.png` — dáng 3/4 sau (mặc váy đen → prompt "IGNORE the dress of the SECOND reference").
 - Bộ cũ (`mina-mat-ref.png` = bảng nhân vật có chữ, `mina-dang-v1-ref.png`, `mina-dang-sau-ref.png`) ở `mina-chung/cu/`, không gửi nữa.
 - **Bỏ cách cũ** cắt `mina-mat-chuan.png` từ ảnh mẫu đồ của tập: GPT vẽ lại mặt mỗi tập nên mặt trôi dần giữa các tập/series.
 
@@ -78,18 +78,22 @@ Nguyên nhân trôi: clip `@cuoi` lấy khung cuối clip trước làm khung đ
 5. Chuỗi phải chạy **lần lượt** (xem clip N → ảnh nối → clip N+1); không xếp hàng nhiều clip `@cuoi` một lúc.
 
 ### Ảnh GPT (ảnh mẫu đồ, khung đầu)
-`gui_kem` ảnh mẫu = `mina-mat-chuan.png;mina-dang-chuan-truoc.png` (ảnh sau: `mina-mat-chuan.png;mina-dang-chuan-sau.png`). Khung đầu = `mina-mat-chuan.png`;ảnh mẫu trước;ảnh mẫu sau;ảnh tư thế (`the-mau-d1.png`, khung reel đã che chữ) — prompt: mặt theo ảnh 1, đồ/dáng theo ảnh 2–3, tư thế ảnh 4
+`gui_kem` ảnh mẫu = `mina-mat-chuan.png;mina-dang-dai-truoc.png` (ảnh sau: `mina-mat-chuan.png;mina-dang-dai-sau.png`; bản kéo dài ~7,4 đầu trong `mina-chung/anh/`, THAY `mina-dang-chuan-*` từ 2026-12-30). Khung đầu = `mina-mat-chuan.png`;ảnh mẫu trước;ảnh mẫu sau;ảnh tư thế (`the-mau-d1.png`, khung reel đã che chữ) — prompt: mặt theo ảnh 1, đồ/dáng theo ảnh 2–3, tư thế ảnh 4
 [;khung clip trước làm ảnh thứ 4 "SAME place, keep everything identical" nếu clip có khung riêng cùng chỗ].
 ```
 FACE = "The young East Asian woman is recognisably the woman in the FIRST reference photo: similar features, same dark brown almond eyes, same natural brows,
  same soft lips, a natural relaxed face with a lively expression, small stud earrings, natural realistic skin with fine pores, light makeup; <kiểu tóc theo reel, luôn tóc ĐEN>. "
-BODY = "Body exactly like the SECOND reference: curvy hourglass figure, large full rounded bust, very small toned waist, very wide rounded hips,
- full round lifted glutes, strong shapely toned legs, about 166 cm. "
-BUST = "Her bust is VERY large, full, heavy and round, clearly the most striking part of her silhouette, exactly as full as in the SECOND reference photo,
- with visible deep cleavage (tasteful, fully covered), above a very tiny cinched waist; her hips are very wide and her glutes are very full, high, round
- and lifted, a dramatic, glamorous, seductive hourglass S-curve that the fitted outfit hugs closely. "
+# DÁNG CHUẨN MỌI SERIES MINA (chủ dự án 2026-12-30: "đồng hồ cát nhưng vẫn đầy đặn, cao 1m7, chân dài, tỷ lệ đầu không bị to"; eo "quá bé đến vô lý" bị chê)
+BODY = "Body proportions and fullness EXACTLY like the woman in the SECOND reference photo (IGNORE the dress of the SECOND reference): a tall, FULL,
+ voluptuous hourglass figure about 170 cm, never slim or skinny: a large full rounded bust, a slim but REALISTIC natural waist in proportion to her
+ ribcage and full figure (never pinched, never wasp-like, never cartoonishly tiny), wide full rounded hips, full round lifted glutes, full soft shapely
+ thighs, soft feminine arms, and VERY LONG legs (legs clearly longer than her torso, hip line at about half her height). Her head is SMALL and in natural
+ proportion to her tall body: about 7.5 head-lengths tall, never big-headed or doll-like. "
+CURVE = "Her hourglass curves are glamorous but believable: the waist-to-hip contrast comes from her wide full hips and full, high, round lifted glutes,
+ not from an unnaturally small waist; the fitted outfit hugs her curves smoothly. "
 ```
-**Mina Style riêng: vòng 1 to nhưng TỰ NHIÊN** (chủ dự án 2026-12-25) — xem `series/style.md`; các series khác giữ câu BUST dưới đây (đồ ít lộ).
+**Không dùng chữ "tiny / very tiny / extremely tiny / cinched / wasp" cho eo ở bất kỳ series nào** (câu BUST cũ có "very tiny cinched waist" đã bỏ). Vòng 1: "large full rounded bust" như BODY; Mina Style riêng vòng 1 TỰ NHIÊN — xem `series/style.md`.
+**Soi mỗi ảnh/clip:** eo cân với khung sườn (không thắt như corset), đầu ~1/7,5 chiều cao, chân dài hơn thân, hông + vòng 3 + đùi đầy.
 **Lộ cơ KHÔNG còn là lỗi** (chủ dự án bỏ quy tắc 2026-12-25, Gym EP09: "bỏ quy tắc lộ cơ đi"): đùi/bắp chân/tay săn có đường cơ như người tập thật là được, không cần ghi "NOT muscular / no visible muscle definition" vào ảnh, khung đầu hay prompt Muse, và không gen lại clip chỉ vì lộ cơ. Vẫn giữ dáng đồng hồ cát và mặt Mina; reel người khoe cơ/gồng thì cân nhắc riêng (Gym EP08 bỏ vì đổi mặt + không hợp series).
 Ảnh mẫu: chính diện dáng chữ S, cười nửa miệng; 3/4 sau ngoái lại qua vai. Khung đầu: "Use the THIRD reference ONLY for the pose …
 not for the face, body, clothes, room or any text"; **khung đầu phải thấy rõ mặt** (ngoái / 3/4 / nghiêng), không chụp sau lưng.
@@ -99,11 +103,12 @@ not for the face, body, clothes, room or any text"; **khung đầu phải thấy
 ```
 CHARACTER: The young East Asian woman from the start frame and reference photos, clearly the same person: her features resemble the close-up
  face reference photo whenever her face is visible (dark brown almond eyes, natural brows, similar nose and lips; never becoming the woman of the reference video), small stud earrings, light makeup; <tóc>. A dramatic, glamorous
- hourglass figure exactly as in the reference photos: a very large, full, round bust with tasteful covered cleavage, a very tiny waist,
- very wide hips, very full round lifted glutes, strong shapely legs. <Đồ>, thick, matte, fully opaque fabric (not see-through, not shiny).
+ A tall (about 170 cm), full, voluptuous hourglass figure exactly as in the start frame: a large full round bust, a slim but realistic natural
+ waist (never pinched or unrealistically tiny), wide full hips, full round lifted glutes, full shapely thighs, very long legs and a small head in natural
+ proportion to her body (about 7.5 head-lengths tall). <Đồ>, thick, matte, fully opaque fabric (not see-through, not shiny).
 EXPRESSION: <theo cảnh>, alive and relaxed: she blinks naturally, her gaze shifts, her lips and cheeks move with a natural changing smile; never a frozen mask-like face.
 HEAD AND TURNS (chủ dự án chê 2026-12-28: động tác quay lưng mà Mina cứ ngoái đầu lại nhìn máy, rất khó hiểu): luôn thêm câu "Her head always turns together with her body; when she turns sideways or away, the camera sees her profile/back/ponytail exactly like the reference video; she never twists her head back over her shoulder to look at the camera." Khóa mặt viết "whenever it is visible", KHÔNG viết "in every frame" (ép Muse giữ mặt hướng máy).
-NEGATIVE: no change into another person, no stiff frozen face, no change of hairstyle or outfit, no body proportion change, no see-through fabric, …
+NEGATIVE: no change into another person, no stiff frozen face, no change of hairstyle or outfit, no body proportion change, no unrealistically tiny or pinched waist, no big head, legs never get shorter, hips and glutes never become smaller or flatter, no see-through fabric, …
 ```
 **Phụ kiện thống nhất cả video** ("đeo kính thì phải đeo kính tất"): có thì cho vào ảnh mẫu + khung đầu + "ALWAYS wearing … in every single frame";
 không thì NEGATIVE "NO GLASSES OR SUNGLASSES EVER". Mũ, túi, bình nước cũng vậy.

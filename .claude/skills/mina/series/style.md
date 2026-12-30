@@ -1,5 +1,7 @@
 # Mina Style — ghi chú riêng (`content/mina-style/`)
 
+**Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
+
 Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist. Từ EP08 KHÔNG chèn chữ. Phần chung: [../SKILL.md](../SKILL.md).
 
 | Tập | Reel | Đồ | Bối cảnh | Kết quả |
@@ -23,11 +25,14 @@ Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist
 | EP17 | `style-goc-17` 10,1 s góc thấp, có chữ | đầm ren gân nude ôm ngắn, tay bồng trễ vai + dây mảnh, cao gót nude | cầu thang xoắn sảnh khách sạn | chốt, 18,13 s, nhạc EP01, mặt 0,63/0,59; vòng 1 tự nhiên lần đầu; profile-5 |
 | EP18 | `style-goc-18` 11,6 s một cảnh | váy maxi lụa xanh xô thơm cổ đổ lót đệm, xẻ tà, áo len kem vắt tay | đồi thông Đà Lạt hoàng hôn | chốt 19,25 s, nhạc 02, mặt 0,57/0,62; dáng mới 170 cm; ảnh nối sửa mặt; profile-5 chat mới 30/12 |
 | EP19 | `style-goc-19` (fb/274) 18,2 s một cảnh | blazer đen lửng trễ vai + corset đỏ rượu chấm bi cổ tim + chân váy đen ngắn xẻ, cao gót đen; bỏ kính/túi/hộp | cầu thang inox nhà phố | chốt 17,67 s, nhạc reel, mặt 0,55/0,71; d1 nét thô; ảnh nối trùng khung → xfade 0,08 |
+| EP20 | `style-goc-20` (fb/169) 29,1 s, cắt cảnh | đầm ren kem ôm dài qua gối + cardigan đen lửng trễ vai, cao gót nude; bỏ túi/đồng hồ | sân hiên cà phê ghế đỏ | chốt 17,4 s (bỏ 2 s đầu), nhạc reel, mặt 0,78/0,64; ảnh nối → xfade 0,08 |
+| EP21 | `style-goc-21` (fb/177) 12,2 s một cảnh | áo hai dây satin đen hở lưng + quần lụa đen ống rộng cạp cao, búi thấp; bỏ kính/túi đỏ/đồng hồ | phố hàng cây Sài Gòn nắng | chốt 18,1 s, nhạc 01 (nhạc reel 12 s), mặt 0,55/0,48 (xa); d1 nét thô, d2 từ khung cuối d1 quay lưng → xfade 0,08 |
 
 ## Vòng 1 TỰ NHIÊN (chủ dự án 2026-12-25; CHỈ series Style — series khác giữ câu BUST cũ của SKILL.md)
 "v1 hơi to quá mất tự nhiên, tập 1 khá ổn, các tập sau không ổn". Từ EP17: KHÔNG viết "VERY large / heavy / most striking / very large full round bust / deep cleavage". Viết: "full but NATURAL and in proportion, EXACTLY the same size as in the SECOND reference photo, never bigger, never exaggerated"; cổ khoét = "a soft natural hint of cleavage". Ảnh dáng chuẩn `mina-dang-chuan-truoc` đã vừa phải, chỉ cần bám đúng nó. Mẫu: `scripts/tao_anh_ep16.py` + `tao_gen_ep16.py` (đã sửa câu). "Cháy hơn" thì cháy bằng kiểu đồ (xẻ, trễ vai, hở eo, corset), không bằng phóng to vòng 1.
 
 ## Dáng cao 170 cm, chân dài, đầu nhỏ (chủ dự án 2026-12-30, từ EP18; mọi ảnh Style)
+**Từ 2026-12-30 dùng BODY + CURVE chung ở SKILL.md §2 (eo thật, không "tiny waist"); riêng vòng 1 Style vẫn giữ câu TỰ NHIÊN ở trên.** Đoạn dưới là lịch sử.
 "Đầu có vẻ to hơn so với thân… do body bé quá so với đầu" → "body đồng hồ cát đầy đặn", "cao tầm 1 m 7, chân dài". Đo (`do_dau`: cao toàn thân ÷ đỉnh đầu→cằm) ảnh dáng chuẩn chung chỉ ~6,5 đầu và GPT chép đúng tỷ lệ đó — thêm câu prompt không ăn (6,3–6,7).
 - Ảnh dáng gửi GPT = **`models/anh/mina-dang-dai-truoc.png` / `-sau.png`** (bản `mina-chung` kéo dài từ hông xuống ×1,34, đầu giữ nguyên ≈ 7,4 đầu), thay `mina-dang-chuan-*`.
 - Câu BODY: "Body curves and fullness EXACTLY like … SECOND reference, including her SMALL head relative to her tall body and her very long legs … a FULL, voluptuous, curvy hourglass (never slim or skinny) … VERY LONG legs … about 170 cm, about 7.5 head-lengths tall (a small head, never big-headed or doll-like)". Mẫu: `scripts/tao_anh_ep20.py`.
