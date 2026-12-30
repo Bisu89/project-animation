@@ -10,6 +10,11 @@ Mọi tập Yoga: hông rộng + mông đầy, tròn, cao phải là **điểm n
 - Muse hay làm gầy hông/mông so với khung đầu (EP08 bị chê "v3 quá bé") → prompt Muse luôn có "very wide hips and strikingly full, high, round glutes that stand out clearly in profile in every pose" + NEGATIVE "hips and glutes never become smaller or flatter". Soi vòng 3 từng clip so với khung đầu trước khi gửi; nhỏ đi rõ → lượt gen lại duy nhất với `--sua` BODY FIX.
 - Đồ mặc định từ EP11: bộ B croptop đen + quần lụa trắng ống suông (`content/mina-chung/do-mau/`).
 
+## LUẬT CẢ SERIES: MINA CAO, CHÂN DÀI (chủ dự án 2026-12-30)
+Chủ dự án thấy các tập gần đây Mina "hơi bị thấp". Từ EP14 d2 áp luật chân dài của Running (`series/running.md` mục chân dài):
+- Ảnh GPT: bỏ "about 166 cm", thêm câu LONG legs / high waistline / ~172 cm của running.md; máy ngang hông, cách xa, thấy trọn chân.
+- Muse CHARACTER: "long, slender-toned shapely legs with a high waistline, a tall model-like proportion (about 172 cm), leg length exactly as in the start frame and never shorter"; NEGATIVE thêm "no short legs, shortened legs or stocky proportions".
+
 ## Cách series chạy (mở 2026-12-24)
 Chủ dự án gửi reel yoga (thường `content/video-mau/fb/NN_<id>.mp4`) → chép vào `goc/yoga-goc-0N.mp4`,
 tách nhạc vào `nhac/nhac-goc-0N.m4a` **và** vào thư viện chung `content/mina-gym/nhac/thu-vien/fb-NN.m4a` (+1 dòng bảng).
