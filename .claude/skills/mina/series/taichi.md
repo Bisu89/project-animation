@@ -18,6 +18,7 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP12 | `ep12-rain-pavilion/` | 23,4 s liền cảnh, múa quạt áo trắng sân khấu đen (fb 28) | đình gỗ giữa hồ sen, mưa ngoài mái | v11 trắng bay + quạt, giày trắng, ôm dáng (chủ dự án sửa); 3 clip mỗi clip 1 lượt; d1 0–8,5, d2 0,04–7,7 (Muse lia máy + nhảy hình 7,75), d3 0,04–9,0; ×1,06; lỗi nhỏ: thoáng 2 quạt ~0,5 s ở 19,2 s → chủ dự án "khá tốt", giữ; **chốt 2026-12-29** |
 | EP13 | `ep13-river-town/` | 29,4 s liền cảnh, thái cực nhanh đêm đồ đen, máy cầm tay (fb 48), chữ TaiChi + bảng hiệu 太古汇 → tô trắng 31% trên ở mẫu nét vẽ | bến sông cổ trấn đêm đèn lồng | v12 = kiểu v11 lụa hồng nhạt (chủ dự án chọn); 3 clip 0–9,8 / 9,8–19,6 / 19,6–29,4, mỗi clip 1 lượt; d1 0–9,9, d2 0,04–9,9, d3 0,08–8,2 (nhảy hình 8,25); ×0,93; động tác mượt nhưng **mặt trôi dần qua @cuoi** (clip 3 thành cô khác) → làm lại clip 3 từ ảnh nối sửa mặt (khung cuối clip 2 trích từ bản cuối giây 20,6) + FACE LOCK → mặt về Mina, ghép lại từ 20,65 s; **chốt 2026-12-29** (luật khóa mặt chạy thật lần đầu, đạt) |
 | EP14 | `ep14-stone-pillars/` | 19,2 s: 0–4,2 tạo dáng cận, cắt, 4,2–19,2 võ toàn thân (fb 33) | đài ngắm Trương Gia Giới, cột đá + biển mây | v13 trắng cổ lọ ôm + quần loe (kiểu reel); 3 clip mỗi clip 1 lượt: d1 cận tạo dáng 0–5,5 (mặt 0,75), d2 khung riêng 0–9,2, d3 ảnh nối sửa mặt 0,04–9,8→8,8; ×1,21; **chốt 2026-12-30** |
+| EP15 | `ep15-great-wall/` | 15,1 s liền cảnh, thái cực nhanh, chữ TaiChi 0,5–3,5 s tô trắng (fb 73) | Vạn Lý Trường Thành mùa thu lá đỏ | v14 áo khoác dài mở ombre xanh xám + áo trong trắng ôm + quần trắng ống rộng; 2 clip mỗi clip 1 lượt: d1 0–9,9, d2 ảnh nối sửa mặt 0,04–8,5; ×1,21; **chốt 2026-12-30** |
 
 Bối cảnh chưa dùng (gợi ý 2026-12-29): Trương Gia Giới cột đá + biển mây; Vạn Lý Trường Thành thu lá đỏ; thuyền tre sông Ly Giang núi đá vôi;
 rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
@@ -48,10 +49,10 @@ Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đ�
 
 ## Khác các series khác
 - Ảnh mẫu đồ (`models/anh/`): v4 lụa ngà đai đỏ · v5b trắng palazzo · v6 áo dài xẻ tà + quần đen · v7 kem vạt chéo · v8 đen · v9 trắng cổ tàu ·
-  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
+  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt · v13 trắng cổ lọ ôm + quần loe · v14 khoác dài ombre xanh xám + trắng · v15 áo choàng dài đen chấm gót xẻ tà. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
 - Tóc đuôi ngựa cao chun xám.
 
 ## Muse
-Mọi tập dùng **chung một chat Tai Chi**; lấy `muse-chat.json` của tập gần nhất. Hiện: **profile-8/9343**, chat `https://muse.ai/thread/f59527f1-e82e-40fa-8e4f-4cb489bcbcd4`
+Mọi tập dùng **chung một chat Tai Chi**; lấy `muse-chat.json` của tập gần nhất. Hiện: **profile-5/9340** (từ 2026-12-30, profile-8 bị đăng xuất), chat mới tạo mỗi lần đổi tài khoản — xem `muse-chat.json` của tập gần nhất
 (profile-5/-7 đổi tài khoản/bị xóa nhiều lần; chat cũ chết thì để `url` trống cho tool tạo chat mới — "ss mới" = chat Muse mới).
 `upload_wait_ms` 90000 (5 file/tin). Profile đổi tài khoản → tin gửi báo "0/5 không gửi", không mất lượt.

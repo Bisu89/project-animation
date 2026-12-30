@@ -31,7 +31,8 @@ Series mới cùng kiểu: tạo `content/<series>/` (`models/ goc/ nhac/ script
 
 ## 1. Cách một tập chạy (giống nhau mọi series)
 Chủ dự án làm nhanh, **không cần quy trình 3 tiêu đề/hook dài**: nhận reel → plan ngắn + ảnh → duyệt → Muse → bản dựng.
-1. Chủ dự án gửi reel (thường `content/video-mau/fb/NN_<id>.mp4`, link gốc ở dòng có số `NN` đầu dòng trong `links.txt`; hoặc `Downloads/FSave.com_Reels_...mp4`). **Giao reel cho tập là CHUYỂN hẳn, mọi series** (chủ dự án dặn 2026-12-24/25: có video gốc trong series thì **xóa video ở path cũ**, tránh trùng): `mv` file sang `goc/<tiền tố>-goc-0N.mp4` — kể cả reel ở `Downloads/` hay chỗ khác, không để lại bản sao; reel từ `video-mau/fb/` thì xóa thêm dòng `NN` khỏi `links.txt` và ghi 1 dòng vào `content/video-mau/fb/DA-DUNG.md` (số, series, tập, file, link). Tập bị bỏ → trả reel về chỗ cũ (`video-mau/fb/` + dòng `links.txt`). Tách nhạc `ffmpeg -i reel -vn -c:a copy nhac/nhac-goc-0N.m4a`
+1. **Dán reel vào là CHUYỂN NGAY vào series** (chủ dự án 2026-12-30): việc đầu tiên, trước cả khi phân tích, là `mv` + `links.txt` + `DA-DUNG.md` + nhạc như dưới, không chờ hỏi hay duyệt.
+   Chủ dự án gửi reel (thường `content/video-mau/fb/NN_<id>.mp4`, link gốc ở dòng có số `NN` đầu dòng trong `links.txt`; hoặc `Downloads/FSave.com_Reels_...mp4`). **Giao reel cho tập là CHUYỂN hẳn, mọi series** (chủ dự án dặn 2026-12-24/25: có video gốc trong series thì **xóa video ở path cũ**, tránh trùng): `mv` file sang `goc/<tiền tố>-goc-0N.mp4` — kể cả reel ở `Downloads/` hay chỗ khác, không để lại bản sao; reel từ `video-mau/fb/` thì xóa thêm dòng `NN` khỏi `links.txt` và ghi 1 dòng vào `content/video-mau/fb/DA-DUNG.md` (số, series, tập, file, link). Tập bị bỏ → trả reel về chỗ cũ (`video-mau/fb/` + dòng `links.txt`). Tách nhạc `ffmpeg -i reel -vn -c:a copy nhac/nhac-goc-0N.m4a`
    **và** lưu vào thư viện chung `content/mina-gym/nhac/thu-vien/fb-NN.m4a` + 1 dòng `THU-VIEN-NHAC.md` (không bao giờ xóa `nhac/`).
 2. Đọc reel: `ffprobe`, lưới 2 khung/giây
    (`-vf "fps=2,scale=200:-2,drawtext=font=Arial:text='%{pts\:flt}':fontsize=20:fontcolor=yellow:box=1:boxcolor=black,tile=10x6"`),
@@ -236,4 +237,4 @@ Giữ: CSV, `muse-chat.json`, `scripts/`, `models/`, `goc/`, `nhac/`, `STATUS.md
 
 ## Lỗi vặt
 `ffmpeg -frames:v 1` đặt sau `-i`; `print()` tiếng Việt chạy `python -X utf8`; drawtext đường dẫn font trong Git Bash dễ hỏng escape → dùng `font=Arial`
-cho ảnh kiểm; Bash `cmd &` chết theo shell → dùng `run_in_background`.
+cho ảnh kiểm; Bash `cmd &` chết theo shell → dùng `run_in_background`. **`xfade` trả về yuv444p** → luôn thêm `format=yuv420p` sau xfade hoặc `-pix_fmt yuv420p` (Style EP18: Windows báo "unsupported encoding settings").

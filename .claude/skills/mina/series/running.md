@@ -7,6 +7,7 @@ Mina chạy bộ, làm lại từ reel mẫu. Mở 2026-12-28. Phần chung: [..
 | EP01 Night Track Run | `ep01-night-track/` | `running-goc-01` (fb-126) 14,8 s selfie liền cảnh | sân vận động ban đêm | áo thun chạy + short navy | **chốt** 2026-12-28, 19,6 s, nhạc gốc; mặt 0,69/0,62 |
 | EP02 Lakeside Run | `ep02-lakeside-run/` | `running-goc-02` (fb-235) 12,2 s quay chậm, liền cảnh | công viên ven hồ, liễu | áo lửng trắng phối đen + quần ôm trắng (`mina-running-white-*`, chân đã kéo dài) | **chốt** 2026-12-29, 9,4 s, nhạc gốc: 1 clip đạt ngay lượt 1, chạy mềm; mặt 0,46; mẫu nét `scripts/net_ep02.py` nguyên tốc độ, không lặp |
 | EP03 Mountain Run Day | `ep03-mountain-run-day/` | `running-goc-03` (fb-234) 5 cảnh riêng | đường đèo buổi sáng, có người chạy/đạp xe mờ xa | áo lửng đen dài tay cổ cao + legging đen viền phản quang (`mina-running-black-*`) | **CHỐT 2026-12-29**, 14,75 s; 3/3 clip đạt lượt đầu, mặt 0,69 / nghiêng / 0,57 |
+| ~~Foggy Track Sprint~~ | — | fb-229, đoạn nước rút | đường chạy sương sớm | bộ A (`mina-running-zip-*`) | **BỎ** 2026-12-30: đầu to, nhìn ảo |
 | ~~Run Like You Fly~~ | — | fb-223 làm lại | đường ven sông hoàng hôn | áo trắng tay lỡ + biker hồng (`mina-running-pink-*`) | **BỎ** 2026-12-29: dáng không có điểm nhấn, cảnh vắng người, ghép đoạn tệ |
 | ~~6 Running Drills~~ | — | fb-223, 6 bài bổ trợ quay ngang | công viên ven sông bình minh | áo trắng + biker hồng (`mina-running-blush-*`) | **BỎ** 2026-12-29, động tác cứng |
 
@@ -22,9 +23,17 @@ Series này Mina phải có **đôi chân dài, thon, săn**, nhìn ra ngay ở 
 - **Đo:** đáy quần → gót ≥ ~54 % chiều cao (không đo từ cạp quần: cạp cao thì lúc nào cũng "đạt"). Soi lại tỉ lệ ở khung đầu và clip.
 - Ảnh mẫu cũ (`mina-running-blue-*`, `mina-running-blush-*`) làm trước luật này → muốn dùng lại đồ thì gen lại bản chân dài.
 
+## ĐẦU KHÔNG ĐƯỢC TO — kiểm ngay ở ảnh mẫu (chủ dự án bỏ Foggy Track: "đầu to nhìn ảo thật", 2026-12-30)
+- **Nguyên nhân nghi ngờ (chủ dự án chỉ ra 2026-12-30, chưa thử đối chứng):** khóa mặt bằng ảnh cận `mina-mat-chuan.png` (mặt đầy khung) đứng đầu → GPT/Muse vẽ đầu to. `mina-dang-chuan-*` và mọi ảnh mẫu đồ đều đã đầu to sẵn, nên lỗi truyền tiếp. `chan_dai.py` không gây ra (không đổi tỉ lệ đầu/thân) nhưng làm lộ rõ hơn.
+- **Đã thử (EP04 Run Club Night, 2026-12-30, `scripts/tao_do_clubnight.py`):** kiểu cũ ~7,1 đầu, cằm→rốn ~1,65 đầu; kiểu mới ~7,6 đầu, ~1,8 đầu; điểm mặt bằng nhau 0,83. Kiểu mới = chỉ gửi `mina-mat-nho.png` (mặt thu nhỏ trên nền xám), bỏ `mina-dang-chuan-*`, tả tỉ lệ người thật. Đổi cả ba thứ cùng lúc nên chưa biết riêng thứ nào quyết định. Mới thử trên ảnh mẫu, chưa thử khung đầu và Muse.
+- **Cách đang dùng (chủ dự án chọn dáng EP01, 2026-12-30; ảnh chờ duyệt, chưa qua Muse):** dáng chuẩn Running = `models/anh/mina-running-dang-chuan.png` (dáng EP01, đầu thu 0,92). Đồ mới: GPT thay đồ trên ảnh này, rồi đo. Đầu còn to → ảnh nền trơn: `scripts/thu_dau.py`; khung cảnh thật: `scripts/thu_dau_canh.py` rồi GPT "Recreate EXACTLY, repair ONLY the background" (nắn xong nền bị vệt). EP04: 6,7 → ~7,4 đầu, mặt 0,78. Vẽ khung mới thẳng từ ảnh mẫu đầu nhỏ chỉ được ~7,0 đầu, mặt 0,71.
+- **Đo trên ảnh mẫu đứng thẳng** (đầu = đỉnh sọ, không tính búi tóc, tới cằm): cả người ≥ ~7,3 đầu; **cằm → rốn ≥ ~1,8 đầu** (Foggy Track chỉ ~1,3); vai rộng ≥ ~1,8 đầu. Không đạt thì sửa ảnh, chưa gửi duyệt.
+- **Prompt ảnh + video thêm:** "small head in natural adult proportion to the shoulders and torso, about 7.5 heads tall, normal-length torso, natural shoulder width"; NEGATIVE "big head, oversized head, doll proportions, short torso, narrow shoulders".
+- Kéo chân xong phải đo lại đầu/thân; hệ số 1.27 là mức tối đa, đầu đã to thì gen lại ảnh thay vì kéo thêm. (Các ngưỡng này là chuẩn dáng người thật, chưa thử qua một tập.)
+
 ## Tủ đồ chủ dự án đã chọn lưu (2026-12-29) — `content/mina-running/models/anh/`, đủ trước/sau, chân đã kéo dài, dùng ngay
-- **`mina-running-zip-*`** (bộ A): áo lửng trắng dài tay khóa kéo + legging đen viền trắng. Dùng ở EP04. Nền sau lưng phải tối hơn áo.
-- **`mina-running-yellow-*`** (bộ C): áo thun lửng vàng chanh + quần biker đen. Để dành tập chạy nhẹ; tránh nước rút/nâng gối cao vì quần dễ co lên.
+- **`mina-running-zip-*`** (bộ A): áo lửng trắng dài tay khóa kéo + legging đen viền trắng. **Ảnh này đầu to** (tập Foggy Track bị bỏ) → giữ kiểu đồ, vẽ lại dáng trước khi dùng. Nền sau lưng phải tối hơn áo.
+- **`mina-running-yellow-*`** (bộ C): áo thun lửng vàng chanh + quần biker đen. Để dành tập chạy nhẹ; tránh nước rút/nâng gối cao vì quần dễ co lên. Đo lại tỉ lệ đầu trước khi dùng.
 - Prompt đồ: `scripts/tao_do_ep04.py`. **Bài học:** cả bộ một màu (cobalt) bị chê "đồ nhìn không ổn lắm" → phối hai màu, có đường may và nếp vải; gửi 3 phương án đồ mặt trước cho chọn rồi mới vẽ khung đầu.
 
 ## CÔNG THỨC ĐANG TỐT NHẤT (EP02 Lakeside, chủ dự án khen "ổn đấy", 1 clip đạt ngay lượt 1)

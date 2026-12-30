@@ -21,9 +21,18 @@ Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist
 | EP15 | `style-goc-15` 21 s một cảnh | áo đen trễ vai viền bèo cổ trái tim + quần đen ôm ống loe, đuôi ngựa cao (bỏ túi xích) | đồng lúa chín vàng chiều | chốt, 18,13 s, nhạc EP01, mặt 0,74/0,68; d1 cuối quay lưng → cắt 8,3 s cho `@cuoi` thấy mặt |
 | EP16 | `style-goc-16` 24,3 s máy đứng yên | áo corset ngà hai dây cổ trái tim peplum + chân váy đuôi cá dài xẻ cao (bỏ túi, kính cài đầu) | phòng khách căn hộ | chốt, 18,2 s, nhạc EP02, mặt 0,72/0,64 |
 | EP17 | `style-goc-17` 10,1 s góc thấp, có chữ | đầm ren gân nude ôm ngắn, tay bồng trễ vai + dây mảnh, cao gót nude | cầu thang xoắn sảnh khách sạn | chốt, 18,13 s, nhạc EP01, mặt 0,63/0,59; vòng 1 tự nhiên lần đầu; profile-5 |
+| EP18 | `style-goc-18` 11,6 s một cảnh | váy maxi lụa xanh xô thơm cổ đổ lót đệm, xẻ tà, áo len kem vắt tay | đồi thông Đà Lạt hoàng hôn | chốt 19,25 s, nhạc 02, mặt 0,57/0,62; dáng mới 170 cm; ảnh nối sửa mặt; profile-5 chat mới 30/12 |
+| EP19 | `style-goc-19` (fb/274) 18,2 s một cảnh | blazer đen lửng trễ vai + corset đỏ rượu chấm bi cổ tim + chân váy đen ngắn xẻ, cao gót đen; bỏ kính/túi/hộp | cầu thang inox nhà phố | chốt 17,67 s, nhạc reel, mặt 0,55/0,71; d1 nét thô; ảnh nối trùng khung → xfade 0,08 |
 
 ## Vòng 1 TỰ NHIÊN (chủ dự án 2026-12-25; CHỈ series Style — series khác giữ câu BUST cũ của SKILL.md)
 "v1 hơi to quá mất tự nhiên, tập 1 khá ổn, các tập sau không ổn". Từ EP17: KHÔNG viết "VERY large / heavy / most striking / very large full round bust / deep cleavage". Viết: "full but NATURAL and in proportion, EXACTLY the same size as in the SECOND reference photo, never bigger, never exaggerated"; cổ khoét = "a soft natural hint of cleavage". Ảnh dáng chuẩn `mina-dang-chuan-truoc` đã vừa phải, chỉ cần bám đúng nó. Mẫu: `scripts/tao_anh_ep16.py` + `tao_gen_ep16.py` (đã sửa câu). "Cháy hơn" thì cháy bằng kiểu đồ (xẻ, trễ vai, hở eo, corset), không bằng phóng to vòng 1.
+
+## Dáng cao 170 cm, chân dài, đầu nhỏ (chủ dự án 2026-12-30, từ EP18; mọi ảnh Style)
+"Đầu có vẻ to hơn so với thân… do body bé quá so với đầu" → "body đồng hồ cát đầy đặn", "cao tầm 1 m 7, chân dài". Đo (`do_dau`: cao toàn thân ÷ đỉnh đầu→cằm) ảnh dáng chuẩn chung chỉ ~6,5 đầu và GPT chép đúng tỷ lệ đó — thêm câu prompt không ăn (6,3–6,7).
+- Ảnh dáng gửi GPT = **`models/anh/mina-dang-dai-truoc.png` / `-sau.png`** (bản `mina-chung` kéo dài từ hông xuống ×1,34, đầu giữ nguyên ≈ 7,4 đầu), thay `mina-dang-chuan-*`.
+- Câu BODY: "Body curves and fullness EXACTLY like … SECOND reference, including her SMALL head relative to her tall body and her very long legs … a FULL, voluptuous, curvy hourglass (never slim or skinny) … VERY LONG legs … about 170 cm, about 7.5 head-lengths tall (a small head, never big-headed or doll-like)". Mẫu: `scripts/tao_anh_ep20.py`.
+- Chỉ gửi ảnh mặt (bỏ ảnh dáng) thì đầu nhỏ hơn chút nhưng thân gầy đi → không dùng.
+- Ảnh mẫu đồ mới đo lại ≥ ~7 đầu (tính cả giày) mới gửi duyệt.
 
 ## Khác các series khác
 - **Ít cảnh: 2 clip Muse 10 s** (d1 + d2 `@cuoi:1`), video ~14–19 s. **Chép reel vào `goc/` xong thì xóa bản trong `content/video-mau/fb/`** (chủ dự án 2026-12-25), so `cmp` trước khi xóa, **rồi xóa dòng `NN` khỏi `fb/links.txt` và ghi 1 dòng vào `fb/DA-DUNG.md`** — thiếu bước này thì tool `tai_video_fb.py` tải lại reel về fb (EP08–17 bị tải lại ngày 2026-12-25, đã dọn 2026-12-28). Đoạn reel dài thì bỏ bớt (cận tay, cảnh không người).
@@ -39,6 +48,7 @@ Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist
   Khi đó tả động tác bằng lời + CAMERA "KEEPING THIS SAME DISTANCE AND FRAMING THE WHOLE TIME … never moves closer, never a face close-up".
   Chỉ gửi nét vẽ khi reel quay xa thấy cả người và gần như liền cảnh (EP07, EP08). Reel có mũ mà bỏ mũ → cũng không gửi (nét vẽ có vành mũ). EP09 bản 2 + EP10 không mẫu đều đạt lượt đầu.
 - **Chấm mặt `soi_mat.py` (skill mina §6) chạy mọi clip, nhưng KHÔNG quá khắt khe** (chủ dự án 2026-12-25): Style hay quay toàn thân xa, mặt nhỏ → điểm 0,45–0,55 vẫn chấp nhận nếu soi mắt thấy ra Mina; chỉ làm lại khi rõ ràng thành người khác (< 0,40 nhiều khung không do tay che/nhắm mắt) hoặc chủ dự án chỉ ra. Tối đa 1 lần làm lại rồi báo.
+- **Váy lụa satin ôm** (EP18): GPT hay vẽ hằn đầu ngực qua lụa → dùng cổ đổ (cowl) có nếp phủ ngực + "double-layered, lined, padded cups, smooth, never clinging, no nipple outline"; soi ảnh phóng to trước khi gửi duyệt.
 - Chủ dự án thích đồ "cháy hơn" reel (EP10): cổ V sâu, corset bó eo, xẻ đùi cao — vẫn kín, không xuyên.
 
 ## Dựng

@@ -65,3 +65,12 @@ Mina tập lại **trọn bài, đúng thứ tự** reel gym/tập tại nhà, c
 - **Máy tập lạ: cắt 1 khung máy (ít người) từ reel làm ảnh ref cho GPT** ("SAME machine as the reference") — EP21 GPT tự vẽ máy squat thường thay cho máy hip abduction, chủ dự án chê "2 máy khác hẳn". Góc máy bám reel (trừ góc cận soi mông thì lùi ra toàn thân).
 
 > **2026-12-29 — KHÓA MẶT qua chuỗi clip:** chỗ nào ghi `@cuoi` trong file này, từ nay clip thứ 2 trở đi dùng **ảnh nối sửa mặt** (GPT dựng lại khung cuối clip trước, chỉ sửa mặt về `mina-mat-chuan.png`) + khối FACE LOCK — xem SKILL.md §2 "KHÓA MẶT qua chuỗi clip".
+
+- **THỬ từ EP22 (chủ dự án 2026-12-30: "thử lấy video mẫu ko lấy nét nữa cho chuẩn"):** video mẫu = REEL MÀU, không làm nét vẽ. Chữ/logo nằm ở phần trần → CẮT hẳn vùng đó (`crop`) thay vì làm mờ (dải mờ lộ rõ, Muse dễ chép). Prompt thêm khối REFERENCE VIDEO: chỉ chép động tác + nhịp, không chép mặt/tóc/đồ/da/phòng/góc máy gần của reel; "never becoming the woman of the reference video". Soi mặt kỹ hơn (rủi ro chép mặt người reel), ghi kết quả vào bảng tập.
+
+## LUẬT CẢ SERIES: MINA MỚI ĐẦY ĐẶN (chủ dự án 2026-12-30, từ EP22; lấy từ Style)
+- Ảnh dáng gửi GPT = `models/anh/mina-dang-dai-truoc.png` / `-sau.png` (chép từ `mina-style/models/anh/`, ~7,4 đầu) THAY `mina-dang-chuan-*`.
+- Câu BODY: "FULL, voluptuous, curvy hourglass (never slim or skinny) … VERY wide full rounded hips, full round lifted glutes, full soft shapely thighs, VERY LONG legs … about 170 cm, about 7.5 head-lengths tall (a small head)" + câu CURVE vòng 3 nổi bật (EP22 "v3 chưa wow"). Mẫu: `scripts/tao_anh_ep24.py`.
+- Prompt Muse: "A tall (about 170 cm), full, voluptuous … very long legs and a small head" + NEGATIVE "hips and glutes never become smaller or flatter, legs never get shorter". Soi vòng 3 + chân từng clip so với khung đầu.
+- Vải đồ tập: "soft stretchy … smooth matte, fully opaque" (chủ dự án hỏi "sao phải vải dày" ở EP24), không cần chữ thick.
+- **KẾT QUẢ THỬ (2026-12-30):** EP22 mẫu màu (đã crop, khung khác reel) → đạt, không chép người. EP23 d2 mẫu màu, khung đầu giống góc reel → Muse CHÉP NGUYÊN người reel (tóc búi, ~8 s) + nhát cắt → làm lại bằng nét vẽ. Từ EP24 quay về NÉT VẼ; chỉ dùng mẫu màu khi khung đầu khác hẳn góc reel.
