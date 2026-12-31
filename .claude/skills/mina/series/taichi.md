@@ -26,8 +26,9 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP18 | `ep18-moon-gate/` | 34,3 s liền cảnh máy cầm tay, thái cực nhanh, chữ TaiChi tô trắng 0–7,7 s (fb 330) | vườn Tô Châu cửa trăng, hồ sen | v17 = dáng v14 màu xanh ngọc nhạt; 4 clip 0–8/8–17/17–25,5/25,5–34,3, mỗi clip 1 lượt, d2–d4 ảnh nối sửa mặt; d1 0–9,5 (từ 9,7 s tay hiện que đỏ lạ → cắt, ảnh nối thêm câu "hands empty"), d2/d3/d4 0,04–9,5/9,3/9,9; ×1,09; Muse profile-10 đổi tài khoản 2 lần giữa tập → chat mới; **chốt 2026-12-31** |
 | EP19 | `ep19-four-seasons/` | 22,8 s reel GHÉP 4 cảnh 4 người 4 bộ đồ (fb 335) | hoa cải vàng · nhà gỗ cổ · tường đỏ ngân hạnh · rừng trúc | 4 bộ đồ mới v18 trắng / v19 Hán phục xanh ngọc + quần đỏ / v20 áo dài xám nâu / v21 tunic be + quần navy; 4 clip mỗi clip khung GPT riêng, lấy đúng độ dài đoạn reel ở tốc độ thật (0–8 / 0–3,5 / 0–6 / 0–5,6, mờ chuyển); d2 lượt 1 Muse đổi sang cô khác + đứng im → làm lại 1 lần đạt; **chốt 2026-12-31** |
 | EP20 | `ep20-glacier-lake/` | 18,7 s liền cảnh, thái cực trước thác, đồ trắng (fb 363) | bậc đá lan can gỗ bên hồ băng xanh ngọc, núi tuyết | v22 bộ LỤA tím oải hương (chủ dự án đổi từ vải sang lụa); 2 clip mỗi clip 1 lượt, d2 ảnh nối; d1 0–9,3, d2 0,04–9,9; ×1,02; **chốt 2026-12-31** |
+| EP21 | `ep21-li-river/` | 17,4 s: cận rồi cảnh xa, thái cực bờ sông (fb 338), bỏ hiệu ứng khói mực cuối | bờ đá sông Ly Giang, núi đá vôi sương sớm, bè tre | v23 áo choàng lụa ngà in tre thủy mặc; 3 clip mỗi clip 1 lượt (d1 cận, d2 xa khung riêng, d3 ảnh nối); d1 0–4,3, d2 0–8,9, d3 0,04–6,0; ×1,07; **chốt 2026-12-31** |
 
-Bối cảnh chưa dùng (gợi ý 2026-12-29): thuyền tre sông Ly Giang núi đá vôi. Không lặp bối cảnh đã có trong bảng.
+Bối cảnh đã dùng hết danh sách gợi ý; tập mới tự chọn bối cảnh chưa có trong bảng.
 Đăng: `dang/mina-taichi-epNN-<tên>.mp4`; đăng xong chuyển `content/mina-da-dang/taichi/`.
 
 ## CÔNG THỨC CHUẨN (rà toàn series 2026-12-29 — chủ dự án: "ghép bản nào cũng khá tốt", giữ nguyên, không sửa vụn)
@@ -57,7 +58,7 @@ Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đ�
 
 ## Khác các series khác
 - Ảnh mẫu đồ (`models/anh/`): v4 lụa ngà đai đỏ · v5b trắng palazzo · v6 áo dài xẻ tà + quần đen · v7 kem vạt chéo · v8 đen · v9 trắng cổ tàu ·
-  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt · v13 trắng cổ lọ ôm + quần loe · v14 khoác dài ombre xanh xám + trắng · v15 áo choàng dài đen chấm gót xẻ tà · v16 sơ mi trắng sọc cổ tàu + quần đen đai đen · v17 = dáng v14 màu xanh ngọc nhạt · v18–v21 (EP19, 4 bộ) · v22 bộ lụa tím oải hương. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
+  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt · v13 trắng cổ lọ ôm + quần loe · v14 khoác dài ombre xanh xám + trắng · v15 áo choàng dài đen chấm gót xẻ tà · v16 sơ mi trắng sọc cổ tàu + quần đen đai đen · v17 = dáng v14 màu xanh ngọc nhạt · v18–v21 (EP19, 4 bộ) · v22 bộ lụa tím oải hương · v23 áo choàng lụa ngà in tre · v24 bộ lụa đen nút trắng. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
 - Tóc đuôi ngựa cao chun xám.
 
 ## Muse
