@@ -5,7 +5,7 @@
 Mina tập lại tư thế/bài yoga từ reel mẫu, mặc định KHÔNG chữ (xem luật dưới). Phần chung: [../SKILL.md](../SKILL.md);
 gần nhất là [gym.md](gym.md) (bối cảnh nhà thật, chữ, thư viện nhạc). Trạng thái: `content/mina-yoga/STATUS.md`.
 
-## LUẬT CẢ SERIES: KHÔNG CHỮ TRÊN VIDEO (chủ dự án 2026-12-31)
+## LUẬT CẢ SERIES: KHÔNG CHỮ TRÊN VIDEO (chủ dự án 2026-12-31, áp từ EP19; EP01–18 giữ nguyên chữ)
 Bỏ hết chữ chèn (tiêu đề hook, nhãn 01/02/03, SAVE TO TRY, ô GOAL). Chỉ thêm chữ khi reel mẫu có chữ và chủ dự án hỏi/yêu cầu. Plan vẫn ghi nhịp giây nhưng không có cột chữ; caption đăng vẫn viết như cũ.
 
 ## LUẬT CẢ SERIES: VÒNG 3 NỔI BẬT (chủ dự án 2026-12-30)
