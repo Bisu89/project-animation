@@ -18,6 +18,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP07 | `ep07-cream-ruffle/` | `affiliate-goc-07` (fb-255) 8,3 s | set peplum bèo kem tay loe + short phồng | shop quần áo, nhảy tay | chốt 8,3 s, 1 clip, đạt lượt đầu |
 | EP08 | `ep08-pink-satin/` | `affiliate-goc-08` (fb-42) 11,9 s | váy maxi satin hồng suông, yếm trắng thêu tua ngọc | shop váy, xoay + hất tóc | chốt 10 s, 1 clip, vá tóc + kéo cao 9 % |
 | EP09 | `ep09-sage-knit/` | `affiliate-goc-09` (fb-66) 24,8 s | bộ len vặn thừng sage: áo lửng + chân váy ôm cạp gập | showroom túi, giữ tóc + xoay nghiêng + thả tóc | chốt 10 s, 1 clip đạt lượt đầu; **mẫu chuẩn cho cách làm khung đầu tự nhiên** |
+| EP10 | `ep10-purple-bodycon/` | `affiliate-goc-10` (fb-284) 12,4 s | đầm body tím dài hai dây | selfie gương vòm trong phòng ngủ | chốt 12,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -70,6 +71,13 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Lấy dáng từ khung reel: tách người + nét vẽ + xóa mặt, gửi làm ảnh tham chiếu thứ 3 "chỉ lấy dáng và khung hình" (`scripts/khung_tu_nhien_ep08.py`, `_ep09.py`). Nhờ vậy mẫu nét cũng trùng người sẵn.
 - Câu cần có: "unposed frame from a casual phone video, not retouched"; giữa chừng một động tác; dồn hông, vai nghiêng, không đối xứng; ngón tay luồn thật vào tóc; môi hé, không cười mẫu; tóc rối vài sợi; vải nhăn, chùng; da có lỗ chân lông; ánh sáng không đều.
 - Máy reel đứng yên → mẫu nét tách người bằng pphumanseg, sạch nền hoàn toàn (`scripts/net_ep08.py`, `net_ep09.py`).
+
+## Bài học EP10 — reel selfie gương cắt liên tục
+- 2 clip 10 s (1 cận, 1 toàn thân) dựng xen kẽ 6 cảnh theo nhịp nhạc là đủ; tả lời từng động tác, không gửi mẫu nét (`scripts/tao_gen_ep10.py`, `dung_ep10.sh`).
+- Gen khung toàn thân trước, rồi gửi nó làm ảnh tham chiếu cho khung cận: cùng phòng, cùng khung gương, điện thoại CÙNG TAY, túi cùng bên.
+- Tả mọi thứ là hình phản chiếu trong gương; điện thoại không đổi tay, không lướt qua tóc/mặt.
+- Không cho cúi/ngả sát gương: cổ váy trễ, hở quá → phải bỏ đoạn đó. Muốn nháy mắt thì để đứng thẳng.
+- Bước tới gương làm chân ra khỏi khung → động tác khoe trọn váy và giày đặt ở 2–3 s đầu clip.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
