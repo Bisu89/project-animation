@@ -2,8 +2,11 @@
 
 **Dáng chung (2026-12-30):** dùng BODY + CURVE + câu CHARACTER/NEGATIVE ở SKILL.md §2 — đồng hồ cát đầy đặn, cao 170 cm, chân dài, đầu nhỏ ~7,5 đầu, EO THẬT (không "tiny/cinched waist"), ảnh dáng `mina-dang-dai-*`. Luật riêng bên dưới (chân dài, vòng 1…) cộng thêm, không được ép eo bé.
 
-Mina tập lại tư thế/bài yoga từ reel mẫu, chữ tên tư thế/cấp độ. Phần chung: [../SKILL.md](../SKILL.md);
+Mina tập lại tư thế/bài yoga từ reel mẫu, mặc định KHÔNG chữ (xem luật dưới). Phần chung: [../SKILL.md](../SKILL.md);
 gần nhất là [gym.md](gym.md) (bối cảnh nhà thật, chữ, thư viện nhạc). Trạng thái: `content/mina-yoga/STATUS.md`.
+
+## LUẬT CẢ SERIES: KHÔNG CHỮ TRÊN VIDEO (chủ dự án 2026-12-31)
+Bỏ hết chữ chèn (tiêu đề hook, nhãn 01/02/03, SAVE TO TRY, ô GOAL). Chỉ thêm chữ khi reel mẫu có chữ và chủ dự án hỏi/yêu cầu. Plan vẫn ghi nhịp giây nhưng không có cột chữ; caption đăng vẫn viết như cũ.
 
 ## LUẬT CẢ SERIES: VÒNG 3 NỔI BẬT (chủ dự án 2026-12-30)
 Mọi tập Yoga: hông rộng + mông đầy, tròn, cao phải là **điểm nhấn số 1** của dáng, ở ảnh mẫu, khung đầu lẫn mọi clip Muse.
@@ -20,7 +23,7 @@ Chủ dự án thấy các tập gần đây Mina "hơi bị thấp". Từ EP14 
 ## Cách series chạy (mở 2026-12-24)
 Chủ dự án gửi reel yoga (thường `content/video-mau/fb/NN_<id>.mp4`) → chép vào `goc/yoga-goc-0N.mp4`,
 tách nhạc vào `nhac/nhac-goc-0N.m4a` **và** vào thư viện chung `content/mina-gym/nhac/thu-vien/fb-NN.m4a` (+1 dòng bảng).
-1. Lưới 2 khung/giây + dò nhát cắt → viết plan (bảng giây/tư thế/clip, đồ, bối cảnh, nhạc, chữ) → **chờ duyệt**.
+1. Lưới 2 khung/giây + dò nhát cắt → viết plan (bảng giây/tư thế/clip, đồ, bối cảnh, nhạc; không chữ) → **chờ duyệt**.
 2. Gen ảnh mẫu đồ (chính diện + 3/4 sau, `models/gen-anh.csv`) + khung đầu d1 (`ep0N-<tên>/gen-anh.csv`) → gửi duyệt.
 3. Muse: d1 có mẫu nét vẽ; clip sau `@cuoi:N`, không gửi mẫu (tả bằng lời) nếu là cảnh liền.
 4. Dựng ffmpeg một lệnh → `video/ep0N-thu.mp4` → chủ dự án "chốt" → `dang-mina-yoga/mina-yoga-ep0N-<tên>.mp4`, dọn `video/` + `anh/`.
