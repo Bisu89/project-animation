@@ -19,6 +19,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP08 | `ep08-pink-satin/` | `affiliate-goc-08` (fb-42) 11,9 s | váy maxi satin hồng suông, yếm trắng thêu tua ngọc | shop váy, xoay + hất tóc | chốt 10 s, 1 clip, vá tóc + kéo cao 9 % |
 | EP09 | `ep09-sage-knit/` | `affiliate-goc-09` (fb-66) 24,8 s | bộ len vặn thừng sage: áo lửng + chân váy ôm cạp gập | showroom túi, giữ tóc + xoay nghiêng + thả tóc | chốt 10 s, 1 clip đạt lượt đầu; **mẫu chuẩn cho cách làm khung đầu tự nhiên** |
 | EP10 | `ep10-purple-bodycon/` | `affiliate-goc-10` (fb-284) 12,4 s | đầm body tím dài hai dây | selfie gương vòm trong phòng ngủ | chốt 12,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
+| EP11 | `ep11-khaki-officer/` | `affiliate-goc-11` (fb-256) 9,9 s | set khaki áo khoác lửng + váy xếp ly | shop, múa tay tại chỗ | chốt 10 s, 1 clip đạt lượt đầu, có mẫu nét |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -78,6 +79,12 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Tả mọi thứ là hình phản chiếu trong gương; điện thoại không đổi tay, không lướt qua tóc/mặt.
 - Không cho cúi/ngả sát gương: cổ váy trễ, hở quá → phải bỏ đoạn đó. Muốn nháy mắt thì để đứng thẳng.
 - Bước tới gương làm chân ra khỏi khung → động tác khoe trọn váy và giày đặt ở 2–3 s đầu clip.
+
+## Bài học EP11 — múa tay, reel cắt ngang đùi
+- Mẫu nét: pphumanseg làm mất bàn tay khi vươn xa thân → tách thêm lần hai trên vùng thân 720×720 + cộng pixel màu da đang động (`scripts/net_ep11.py`). Đừng trừ nền thuần: máy rung nhẹ là dính cả giá treo đồ.
+- Reel không thấy chân: thu mẫu nét theo đỉnh đầu + gấu váy của Mina trong khung đầu (không theo cỡ mặt), prompt ghi "cut off at the thighs, legs and boots continue as in the start frame".
+- Reel mặc đồ lót làm áo trong → thay bằng corset lửng satin dày, kín; xóa cả nét ren trong mẫu nét.
+- Ảnh mẫu đồ lệch chi tiết so với reel: sửa bằng một lượt "Edit this photo, change ONLY…" thay vì gen lại từ đầu.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
