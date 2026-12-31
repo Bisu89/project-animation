@@ -27,6 +27,15 @@ Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist
 | EP19 | `style-goc-19` (fb/274) 18,2 s một cảnh | blazer đen lửng trễ vai + corset đỏ rượu chấm bi cổ tim + chân váy đen ngắn xẻ, cao gót đen; bỏ kính/túi/hộp | cầu thang inox nhà phố | chốt 17,67 s, nhạc reel, mặt 0,55/0,71; d1 nét thô; ảnh nối trùng khung → xfade 0,08 |
 | EP20 | `style-goc-20` (fb/169) 29,1 s, cắt cảnh | đầm ren kem ôm dài qua gối + cardigan đen lửng trễ vai, cao gót nude; bỏ túi/đồng hồ | sân hiên cà phê ghế đỏ | chốt 17,4 s (bỏ 2 s đầu), nhạc reel, mặt 0,78/0,64; ảnh nối → xfade 0,08 |
 | EP21 | `style-goc-21` (fb/177) 12,2 s một cảnh | áo hai dây satin đen hở lưng + quần lụa đen ống rộng cạp cao, búi thấp; bỏ kính/túi đỏ/đồng hồ | phố hàng cây Sài Gòn nắng | chốt 18,1 s, nhạc 01 (nhạc reel 12 s), mặt 0,55/0,48 (xa); d1 nét thô, d2 từ khung cuối d1 quay lưng → xfade 0,08 |
+| EP22 | `style-goc-22` (fb/150) 24,9 s, 3 cảnh | áo len mỏng xanh xám trễ vai mặc như váy, dây buộc eo + short cùng màu, bốt trắng, đuôi ngựa cao, ô trong suốt | vườn Sa Pa sương mù | chốt 18,6 s, nhạc reel từ 6,2 s, mặt 0,46/0,45 (nháy mắt, ô che, ngước — soi mắt vẫn Mina); 2 khung GPT riêng, xfade 0,3 |
+| EP23 | `style-goc-23` (fb/303) 15,1 s một cảnh, máy thấp | đầm cổ yếm voan kem hoa tím, búi thấp, chân trần | sofa sân hiên resort hàng cọ | chốt 17,67 s, nhạc 07, mặt 0,74/0,66; d1 lần 1 nét thô chép cú dí máy → gen lại không mẫu; d2 từ khung thô d1 (ảnh nối GPT sai tư thế) |
+| EP24 | `style-goc-24` (fb/321) 12,2 s, 7 cảnh cắt | áo hai dây lửng ngà viền đen chữ U + quần ngà ống loe 2 sọc đen, đuôi ngựa buộc khăn nâu, cốc matcha; bỏ số trên đồ/túi/logo xe | tựa xe trắng + lề phố nhiều cây | chốt 12,2 s theo nhịp reel, nhạc reel, mặt 0,68/0,63 lượt đầu; 2 khung GPT riêng, không mẫu; profile-11 |
+
+## Bài học EP24 — reel cắt nhanh, có cảnh sau lưng
+- Reel ~12 s cắt nhiều cảnh: giữ độ dài reel, không kéo lên 18 s. 2 clip khung riêng, dựng xen kẽ 6 đoạn theo nhịp nhạc; đoạn xen giữa cắt khung 0,75 thành cảnh gần. Mẫu `scripts/dung_ep24.sh`.
+- Cảnh sau lưng: khung đầu cho Mina 3/4 sau **ngoái mặt về máy**, rồi tả quay đi và quay lại → mặt giữ được (0,63); khung đầu quay lưng hẳn thì mặt lệch (Affiliate EP13 0,43).
+- Ảnh mẫu đồ thân trên phẳng: sửa một lượt "Edit the FIRST photo… change ONLY", kèm ảnh cắt cận đồ reel.
+- Đồ cầm tay: ghi rõ tay nào giữ cốc suốt clip, tay kia mới chống hông/vuốt tóc → không đổi tay. Khung mở đầu tránh đúng lúc chớp mắt.
 
 ## Vòng 1 TỰ NHIÊN (chủ dự án 2026-12-25; CHỈ series Style — series khác giữ câu BUST cũ của SKILL.md)
 "v1 hơi to quá mất tự nhiên, tập 1 khá ổn, các tập sau không ổn". Từ EP17: KHÔNG viết "VERY large / heavy / most striking / very large full round bust / deep cleavage". Viết: "full but NATURAL and in proportion, EXACTLY the same size as in the SECOND reference photo, never bigger, never exaggerated"; cổ khoét = "a soft natural hint of cleavage". Ảnh dáng chuẩn `mina-dang-chuan-truoc` đã vừa phải, chỉ cần bám đúng nó. Mẫu: `scripts/tao_anh_ep16.py` + `tao_gen_ep16.py` (đã sửa câu). "Cháy hơn" thì cháy bằng kiểu đồ (xẻ, trễ vai, hở eo, corset), không bằng phóng to vòng 1.
