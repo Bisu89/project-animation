@@ -20,6 +20,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP09 | `ep09-sage-knit/` | `affiliate-goc-09` (fb-66) 24,8 s | bộ len vặn thừng sage: áo lửng + chân váy ôm cạp gập | showroom túi, giữ tóc + xoay nghiêng + thả tóc | chốt 10 s, 1 clip đạt lượt đầu; **mẫu chuẩn cho cách làm khung đầu tự nhiên** |
 | EP10 | `ep10-purple-bodycon/` | `affiliate-goc-10` (fb-284) 12,4 s | đầm body tím dài hai dây | selfie gương vòm trong phòng ngủ | chốt 12,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
 | EP11 | `ep11-khaki-officer/` | `affiliate-goc-11` (fb-256) 9,9 s | set khaki áo khoác lửng + váy xếp ly | shop, múa tay tại chỗ | chốt 10 s, 1 clip đạt lượt đầu, có mẫu nét |
+| EP12 | `ep12-taupe-street/` | `affiliate-goc-12` (fb-102) 26,7 s | bodysuit tím xám + chân váy đuôi cá taupe | lối đi lát gạch, hàng cọ, cầm ly nước | chốt 14,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -85,6 +86,13 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Reel không thấy chân: thu mẫu nét theo đỉnh đầu + gấu váy của Mina trong khung đầu (không theo cỡ mặt), prompt ghi "cut off at the thighs, legs and boots continue as in the start frame".
 - Reel mặc đồ lót làm áo trong → thay bằng corset lửng satin dày, kín; xóa cả nét ren trong mẫu nét.
 - Ảnh mẫu đồ lệch chi tiết so với reel: sửa bằng một lượt "Edit this photo, change ONLY…" thay vì gen lại từ đầu.
+
+## Bài học EP12 — da phải sáng, đồ phải so cận với reel (chủ dự án: "sao đen thế", "áo không giống mẫu")
+- Cảnh nắng ngoài trời: KHÔNG viết "hard midday sun / tree shade across her body / sheen from the heat" → da rám, tối, bóng mồ hôi. Viết: da trắng sáng như ảnh mẫu, nắng dịu, sáng đều từ phía trước, bóng lá chỉ ở mặt đất.
+- Trước khi gen ảnh mẫu: phóng to đồ trong reel ở 3–4 khung, ghi chất vải (trơn/gân), màu, độ rộng cổ, vị trí dây, đường cắt eo, cạp. Gửi luôn ảnh cắt cận đồ (cắt bỏ mặt) làm ảnh tham chiếu, đừng chỉ tả lời.
+- Gửi duyệt kèm một ảnh ghép đồ reel cạnh đồ Mina.
+- Đồ cầm tay (ly, túi): đừng cho tay kia vén tóc khi đang xoay nghiêng → Muse đổi ly sang tay khác. Giày bệt lúc quay lưng dễ cong méo → cắt khung 0,88 phía trên ở đoạn xoay.
+- `chan_dai.py` nhận tọa độ theo TỈ LỆ 0–1, không phải pixel.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
