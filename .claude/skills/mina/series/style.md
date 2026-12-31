@@ -30,12 +30,15 @@ Mina mặc lại bộ đồ + làm lại dáng đi/tạo dáng reel OOTD/stylist
 | EP22 | `style-goc-22` (fb/150) 24,9 s, 3 cảnh | áo len mỏng xanh xám trễ vai mặc như váy, dây buộc eo + short cùng màu, bốt trắng, đuôi ngựa cao, ô trong suốt | vườn Sa Pa sương mù | chốt 18,6 s, nhạc reel từ 6,2 s, mặt 0,46/0,45 (nháy mắt, ô che, ngước — soi mắt vẫn Mina); 2 khung GPT riêng, xfade 0,3 |
 | EP23 | `style-goc-23` (fb/303) 15,1 s một cảnh, máy thấp | đầm cổ yếm voan kem hoa tím, búi thấp, chân trần | sofa sân hiên resort hàng cọ | chốt 17,67 s, nhạc 07, mặt 0,74/0,66; d1 lần 1 nét thô chép cú dí máy → gen lại không mẫu; d2 từ khung thô d1 (ảnh nối GPT sai tư thế) |
 | EP24 | `style-goc-24` (fb/321) 12,2 s, 7 cảnh cắt | áo hai dây lửng ngà viền đen chữ U + quần ngà ống loe 2 sọc đen, đuôi ngựa buộc khăn nâu, cốc matcha; bỏ số trên đồ/túi/logo xe | tựa xe trắng + lề phố nhiều cây | chốt 12,2 s theo nhịp reel, nhạc reel, mặt 0,68/0,63 lượt đầu; 2 khung GPT riêng, không mẫu; profile-11 |
+| EP25 | `style-goc-25` (fb/336) 17,4 s | set thun đỏ rượu: áo hai dây cổ V dây rút thắt nơ + cardigan lửng mở vạt, jeans bạc ống suông, tóc xõa; bỏ kẹp micro | hiên nhà gỗ đèn vàng buổi tối + ghế bành hoa ôm gối tim (bỏ quà/quả châu Noel) | chốt 16,8 s, nhạc reel, mặt 0,49 (nghiêng đầu)/0,74 lượt đầu; 2 khung GPT riêng, dựng xen kẽ 6 đoạn; profile-11 |
 
 ## Bài học EP24 — reel cắt nhanh, có cảnh sau lưng
 - Reel ~12 s cắt nhiều cảnh: giữ độ dài reel, không kéo lên 18 s. 2 clip khung riêng, dựng xen kẽ 6 đoạn theo nhịp nhạc; đoạn xen giữa cắt khung 0,75 thành cảnh gần. Mẫu `scripts/dung_ep24.sh`.
 - Cảnh sau lưng: khung đầu cho Mina 3/4 sau **ngoái mặt về máy**, rồi tả quay đi và quay lại → mặt giữ được (0,63); khung đầu quay lưng hẳn thì mặt lệch (Affiliate EP13 0,43).
 - Ảnh mẫu đồ thân trên phẳng: sửa một lượt "Edit the FIRST photo… change ONLY", kèm ảnh cắt cận đồ reel.
 - Đồ cầm tay: ghi rõ tay nào giữ cốc suốt clip, tay kia mới chống hông/vuốt tóc → không đổi tay. Khung mở đầu tránh đúng lúc chớp mắt.
+
+- EP25: khung buổi tối GPT hay vẽ sáng như ban ngày → ghi rõ "it is dark outside", đèn dây sáng, kèm ảnh khung kia cùng buổi tối làm ref; đồ trang trí theo mùa đã qua thì bỏ. Điểm mặt tụt khi nghiêng đầu nhiều không phải lỗi, soi mắt trước khi gen lại.
 
 ## Vòng 1 TỰ NHIÊN (chủ dự án 2026-12-25; CHỈ series Style — series khác giữ câu BUST cũ của SKILL.md)
 "v1 hơi to quá mất tự nhiên, tập 1 khá ổn, các tập sau không ổn". Từ EP17: KHÔNG viết "VERY large / heavy / most striking / very large full round bust / deep cleavage". Viết: "full but NATURAL and in proportion, EXACTLY the same size as in the SECOND reference photo, never bigger, never exaggerated"; cổ khoét = "a soft natural hint of cleavage". Ảnh dáng chuẩn `mina-dang-chuan-truoc` đã vừa phải, chỉ cần bám đúng nó. Mẫu: `scripts/tao_anh_ep16.py` + `tao_gen_ep16.py` (đã sửa câu). "Cháy hơn" thì cháy bằng kiểu đồ (xẻ, trễ vai, hở eo, corset), không bằng phóng to vòng 1.
