@@ -21,6 +21,7 @@ Trạng thái: `content/mina-affiliate/STATUS.md`.
 | EP10 | `ep10-purple-bodycon/` | `affiliate-goc-10` (fb-284) 12,4 s | đầm body tím dài hai dây | selfie gương vòm trong phòng ngủ | chốt 12,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
 | EP11 | `ep11-khaki-officer/` | `affiliate-goc-11` (fb-256) 9,9 s | set khaki áo khoác lửng + váy xếp ly | shop, múa tay tại chỗ | chốt 10 s, 1 clip đạt lượt đầu, có mẫu nét |
 | EP12 | `ep12-taupe-street/` | `affiliate-goc-12` (fb-102) 26,7 s | bodysuit tím xám + chân váy đuôi cá taupe | lối đi lát gạch, hàng cọ, cầm ly nước | chốt 14,3 s, 2 clip đạt lượt đầu, dựng xen kẽ |
+| EP13 | `ep13-brown-zip/` | `affiliate-goc-13` (fb-325, quay ngang) 9 s | áo khoác len lửng nâu khóa kéo + áo cổ V nâu rêu + jeans cạp cao | phòng tranh tường xanh cổ vịt | chốt 9 s, 2 clip đạt lượt đầu, dựng xen kẽ |
 
 ## Giai đoạn 1 — XÂY FOLLOWER, chưa bán (chủ dự án chốt 2026-12-28)
 "Tạm thời chưa chú trọng, tập trung xây follower đã."
@@ -93,6 +94,11 @@ Reel ≤ 10 s một cảnh liền → 1 clip. Reel cắt ngang đùi mà cần t
 - Gửi duyệt kèm một ảnh ghép đồ reel cạnh đồ Mina.
 - Đồ cầm tay (ly, túi): đừng cho tay kia vén tóc khi đang xoay nghiêng → Muse đổi ly sang tay khác. Giày bệt lúc quay lưng dễ cong méo → cắt khung 0,88 phía trên ở đoạn xoay.
 - `chan_dai.py` nhận tọa độ theo TỈ LỆ 0–1, không phải pixel.
+
+## Bài học EP13 — đừng tự nâng cổ áo (chủ dự án: "không tôn được v1")
+- Giữ đúng dáng cổ áo của reel (cổ V thì vẫn cổ V). Nâng cổ cao hơn reel làm phần thân trên thành mảng phẳng. Kín là do vải dày, che đủ, không phải do cổ cao.
+- Clip bắt đầu bằng cảnh quay lưng: Muse không có mặt trong khung đầu nên lúc xoay lại hay ra người khác (0,28–0,53). Chỉ dùng phần quay lưng; cảnh xoay lại nhìn máy lấy từ clip có mặt ở khung đầu → tả sẵn một cú xoay người trong clip đó.
+- Hai đoạn liền nhau cùng cỡ khung thì cắt khung 0,85 một đoạn để khỏi giật hình.
 
 ## Khác Mina Style thế nào (để hai kênh không ra cùng một thứ)
 | | Mina Style | Mina Affiliate |
