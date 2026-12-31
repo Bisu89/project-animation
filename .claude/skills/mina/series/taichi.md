@@ -22,9 +22,9 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP14 | `ep14-stone-pillars/` | 19,2 s: 0–4,2 tạo dáng cận, cắt, 4,2–19,2 võ toàn thân (fb 33) | đài ngắm Trương Gia Giới, cột đá + biển mây | v13 trắng cổ lọ ôm + quần loe (kiểu reel); 3 clip mỗi clip 1 lượt: d1 cận tạo dáng 0–5,5 (mặt 0,75), d2 khung riêng 0–9,2, d3 ảnh nối sửa mặt 0,04–9,8→8,8; ×1,21; **chốt 2026-12-30** |
 | EP15 | `ep15-great-wall/` | 15,1 s liền cảnh, thái cực nhanh, chữ TaiChi 0,5–3,5 s tô trắng (fb 73) | Vạn Lý Trường Thành mùa thu lá đỏ | v14 áo khoác dài mở ombre xanh xám + áo trong trắng ôm + quần trắng ống rộng; 2 clip mỗi clip 1 lượt: d1 0–9,9, d2 ảnh nối sửa mặt 0,04–8,5; ×1,21; **chốt 2026-12-30** |
 | EP16 | `ep16-maple-temple/` | 18,4 s, reel đổi góc 5,3/10,3/13,4 (fb 74) | sân chùa núi rừng phong đỏ | v15 áo choàng đen dài chấm gót + quần đen, giày trắng; d1 0–9,9 (Muse chép nhát đổi góc, giữ); d2 sau nhát Muse tự cắt 5,0 s thành cô khác → giữ 0–4,1; d3 khung GPT riêng cho reel 13,4–18,4, 0–7,5 (mặt 0,60); ×1,15; **chốt 2026-12-30** |
+| EP17 | `ep17-wudang-snow/` | 21,6 s võ tạo dáng, reel tự cắt 7,3/10,4/12,8/14,3/17,3, kết cận cười (fb 329) | sân đá chùa Võ Đang tuyết đọng mái | v16 sơ mi trắng sọc cổ tàu ôm + quần đen ống rộng đai đen (kiểu reel); 3 clip mỗi clip khung GPT riêng, đều đạt lượt đầu (mặt 0,68/0,78/0,57), mỗi clip 0–9,9; ×1,36; Muse profile-10 chat mới (lần đầu kẹt "Still sending", gửi lại được); **chốt 2026-12-31** |
 
-Bối cảnh chưa dùng (gợi ý 2026-12-29): Trương Gia Giới cột đá + biển mây; Vạn Lý Trường Thành thu lá đỏ; thuyền tre sông Ly Giang núi đá vôi;
-rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
+Bối cảnh chưa dùng (gợi ý 2026-12-29): thuyền tre sông Ly Giang núi đá vôi; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
 Đăng: `dang/mina-taichi-epNN-<tên>.mp4`; đăng xong chuyển `content/mina-da-dang/taichi/`.
 
 ## CÔNG THỨC CHUẨN (rà toàn series 2026-12-29 — chủ dự án: "ghép bản nào cũng khá tốt", giữ nguyên, không sửa vụn)
@@ -49,14 +49,15 @@ rừng phong đỏ sân chùa; sân đá Võ Đang tuyết nhẹ; bãi hoa cải
 dùng ảnh GPT sửa mặt: gửi `mina-mat-chuan.png;<tap>-clipN-cuoi.png`, prompt "Recreate the SECOND photo EXACTLY … change ONLY her face to the FIRST"
 (mẫu: `ep13-river-town/gen-anh-noi.csv`; script dùng dict `KD`), + khối FACE LOCK. Luật đầy đủ: SKILL.md §2 "KHÓA MẶT qua chuỗi clip".
 **Muse chép nhát đổi góc của reel → sau nhát cắt dễ thành cô khác (EP16 d2)**: soi mặt riêng phần sau nhát cắt; hỏng thì giữ phần trước, đoạn sau làm clip mới có khung GPT riêng (reel cắt góc ở đó thì liền nhịp).
+**Reel trùng tập cũ**: thư mục fb/taichi có reel đã làm (2026-12-31: 327=EP03, 331=EP02, 341=EP01, 366=EP09) → trước khi nhận reel so nhạc với `nhac/nhac-goc-*.m4a` (corrcoef ~1 + cùng độ dài = trùng; cùng bài nhạc khác độ dài thì không trùng).
 Lỗi đã chấp nhận (không gen lại): Muse chèn cận cảnh ở cú đá (EP10), thoáng 2 quạt 0,5 s (EP12), nhòe mặt khi xoay.
 
 ## Khác các series khác
 - Ảnh mẫu đồ (`models/anh/`): v4 lụa ngà đai đỏ · v5b trắng palazzo · v6 áo dài xẻ tà + quần đen · v7 kem vạt chéo · v8 đen · v9 trắng cổ tàu ·
-  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt · v13 trắng cổ lọ ôm + quần loe · v14 khoác dài ombre xanh xám + trắng · v15 áo choàng dài đen chấm gót xẻ tà. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
+  v10 lanh xanh nhạt sơ mi · v11 trắng áo choàng bay (+quạt) · v12 = v11 lụa hồng nhạt · v13 trắng cổ lọ ôm + quần loe · v14 khoác dài ombre xanh xám + trắng · v15 áo choàng dài đen chấm gót xẻ tà · v16 sơ mi trắng sọc cổ tàu + quần đen đai đen · v17 = dáng v14 màu xanh ngọc nhạt. Ảnh v8 trở đi theo bộ mặt chuẩn mina-chung.
 - Tóc đuôi ngựa cao chun xám.
 
 ## Muse
-Mọi tập dùng **chung một chat Tai Chi**; lấy `muse-chat.json` của tập gần nhất. Hiện: **profile-5/9340** (từ 2026-12-30, profile-8 bị đăng xuất), chat mới tạo mỗi lần đổi tài khoản — xem `muse-chat.json` của tập gần nhất
+Mọi tập dùng **chung một chat Tai Chi**; lấy `muse-chat.json` của tập gần nhất. Hiện: **profile-10/9345** (từ 2026-12-31, chat aed30a18; trước đó profile-5/9340), chat mới tạo mỗi lần đổi tài khoản — xem `muse-chat.json` của tập gần nhất
 (profile-5/-7 đổi tài khoản/bị xóa nhiều lần; chat cũ chết thì để `url` trống cho tool tạo chat mới — "ss mới" = chat Muse mới).
 `upload_wait_ms` 90000 (5 file/tin). Profile đổi tài khoản → tin gửi báo "0/5 không gửi", không mất lượt.

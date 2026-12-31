@@ -33,6 +33,7 @@ Mina tập lại **trọn bài, đúng thứ tự** reel gym/tập tại nhà, c
 - **PROP** luôn có mục riêng: dây kháng lực (một vòng liền, giữ màu/độ dài), tạ tay, tạ đòn (một thanh, hai bánh, không cong/nhân đôi).
   PHYSICS: lưng thẳng khi gập hông, gối theo mũi chân, ~1,5–2 s/rep.
 - Video mẫu: nét mịn cho mọi clip (kể cả clip `@cuoi`), khác Style.
+- **KHÔNG CHỮ từ EP30** (chủ dự án 2026-12-31: "từ tập sau bỏ text ko cần đi"): bản dựng chỉ hình + nhạc, không drawtext. Dòng dưới là cách cũ EP01–29.
 - Chữ: tên bài 70 px y=48, dòng hiệp 46 px y=130 (tên dài như "BULGARIAN SPLIT SQUAT" 50 px); 2 s đầu hook ("NO GYM NEEDED / 5 moves · 1 band").
 - Nhạc: nhạc gốc reel; muốn thay thì bài ⭐ trong `nhac/THU-VIEN-NHAC.md` (squat/row ~100–120 BPM, cardio ~130–145), ghi cột "Đã dùng".
 
