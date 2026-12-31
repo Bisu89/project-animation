@@ -23,8 +23,9 @@ Mina tập lại trọn bài thái cực ở một bối cảnh Trung Hoa mới,
 | EP15 | `ep15-great-wall/` | 15,1 s liền cảnh, thái cực nhanh, chữ TaiChi 0,5–3,5 s tô trắng (fb 73) | Vạn Lý Trường Thành mùa thu lá đỏ | v14 áo khoác dài mở ombre xanh xám + áo trong trắng ôm + quần trắng ống rộng; 2 clip mỗi clip 1 lượt: d1 0–9,9, d2 ảnh nối sửa mặt 0,04–8,5; ×1,21; **chốt 2026-12-30** |
 | EP16 | `ep16-maple-temple/` | 18,4 s, reel đổi góc 5,3/10,3/13,4 (fb 74) | sân chùa núi rừng phong đỏ | v15 áo choàng đen dài chấm gót + quần đen, giày trắng; d1 0–9,9 (Muse chép nhát đổi góc, giữ); d2 sau nhát Muse tự cắt 5,0 s thành cô khác → giữ 0–4,1; d3 khung GPT riêng cho reel 13,4–18,4, 0–7,5 (mặt 0,60); ×1,15; **chốt 2026-12-30** |
 | EP17 | `ep17-wudang-snow/` | 21,6 s võ tạo dáng, reel tự cắt 7,3/10,4/12,8/14,3/17,3, kết cận cười (fb 329) | sân đá chùa Võ Đang tuyết đọng mái | v16 sơ mi trắng sọc cổ tàu ôm + quần đen ống rộng đai đen (kiểu reel); 3 clip mỗi clip khung GPT riêng, đều đạt lượt đầu (mặt 0,68/0,78/0,57), mỗi clip 0–9,9; ×1,36; Muse profile-10 chat mới (lần đầu kẹt "Still sending", gửi lại được); **chốt 2026-12-31** |
+| EP18 | `ep18-moon-gate/` | 34,3 s liền cảnh máy cầm tay, thái cực nhanh, chữ TaiChi tô trắng 0–7,7 s (fb 330) | vườn Tô Châu cửa trăng, hồ sen | v17 = dáng v14 màu xanh ngọc nhạt; 4 clip 0–8/8–17/17–25,5/25,5–34,3, mỗi clip 1 lượt, d2–d4 ảnh nối sửa mặt; d1 0–9,5 (từ 9,7 s tay hiện que đỏ lạ → cắt, ảnh nối thêm câu "hands empty"), d2/d3/d4 0,04–9,5/9,3/9,9; ×1,09; Muse profile-10 đổi tài khoản 2 lần giữa tập → chat mới; **chốt 2026-12-31** |
 
-Bối cảnh chưa dùng (gợi ý 2026-12-29): thuyền tre sông Ly Giang núi đá vôi; bãi hoa cải vàng; vườn Tô Châu cửa trăng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
+Bối cảnh chưa dùng (gợi ý 2026-12-29): thuyền tre sông Ly Giang núi đá vôi; bãi hoa cải vàng; hồ băng núi tuyết. Không lặp bối cảnh đã có trong bảng.
 Đăng: `dang/mina-taichi-epNN-<tên>.mp4`; đăng xong chuyển `content/mina-da-dang/taichi/`.
 
 ## CÔNG THỨC CHUẨN (rà toàn series 2026-12-29 — chủ dự án: "ghép bản nào cũng khá tốt", giữ nguyên, không sửa vụn)
